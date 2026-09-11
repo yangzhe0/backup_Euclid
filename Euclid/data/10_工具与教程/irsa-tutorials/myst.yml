@@ -1,0 +1,43 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  title: IRSA Tutorials
+  subject: IRSA Tutorials
+  description: IRSA Python Notebook tutorials to demostrate accessing data served by the NASA/IPAC Infrared Science Archive (IRSA)
+  keywords: [astronomy]
+  github: https://github.com/Caltech-IPAC/irsa-tutorials/
+  license:
+    id: BSD-3-Clause
+    url: https://github.com/Caltech-IPAC/irsa-tutorials/blob/main/LICENSE
+  jupyter:
+    binder:
+      repo: https://github.com/Caltech-IPAC/irsa-tutorials/
+      url: https://mybinder.org
+  settings:
+    output_matplotlib_strings: remove
+  error_rules:
+     - rule: reference-target-resolves
+       severity: error
+     - rule: link-resolves
+       severity: ignore
+       keys:
+         # These link resolve in the browser but generates did not resolve and 403 for the build
+         - https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-scan?projshort=SPITZER
+         # GH is rather flaky for CI right now, temporarily measure
+         - 'https://github.com/**'
+  plugins:
+    # note: we need to use the built plugin bundle here so make sure to build it with
+    # `cd plugins && npm install && npm run build` after any changes to the plugins/src/
+    - plugins/dist/notebook-gallery.mjs
+    
+extends:
+  - toc.yml
+site:
+  template: book-theme
+  options:
+    favicon: _static/irsa-favicon.ico
+    logo: _static/irsa_logo.png
+    style: _static/custom.css
+    outline_maxdepth: 1
+    # Keep the footer links hidden at least until https://github.com/jupyter-book/mystmd/issues/2589 is resolved
+    hide_footer_links: true

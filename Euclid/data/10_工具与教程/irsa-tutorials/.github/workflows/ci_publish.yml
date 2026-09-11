@@ -1,0 +1,104 @@
+name: Build and Publish HTML and update deploy_to_fornax
+
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    - cron: '0 8 * * 5'
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # `BASE_URL` determines, relative to the root of the domain, the URL that your site is served from.
+  # E.g., if your site lives at `https://mydomain.org/myproject`, set `BASE_URL=/myproject`.
+  # If, instead, your site lives at the root of the domain, at `https://mydomain.org`, set `BASE_URL=''`.
+  BASE_URL: /${{ github.event.repository.name }}
+
+jobs:
+
+  publish_html:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      github.repository == 'Caltech-IPAC/irsa-tutorials'
+
+    name: Publish HTML
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0  # v7.0.0
+
+      - name: Setup Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6.3.0
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade tox
+
+      # We use the cache conditionally dependencing on the trigger event, keep it read only for cron
+      - name: Using execution-output cache
+        if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
+        with:
+          path: _build/execute
+          key: JB-output-${{ github.run_id }}
+          restore-keys: |
+            JB-output-
+
+      - name: Using execution-output cache for cron
+        if: (github.event_name == 'schedule' )
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
+        with:
+          path: _build/execute
+          restore-keys: |
+            JB-output-
+
+      - name: Execute notebooks while building HTMLs
+        run: tox -e py312-buildhtml
+
+      - name: Upload full book artifact
+        uses: actions/upload-artifact@v7
+        # Run this even if previous step fails, so we can preview the run output
+        if: always()
+        with:
+          name: full-built-book
+          path: ./_build
+
+      - name: Publish
+        if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+        uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453  # v4.1.0
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./_build/html/
+          commit_message: ${{ github.event.head_commit.message }}
+
+  deploy_notebooks:
+    if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'Caltech-IPAC/irsa-tutorials' }}
+    name: Deploy deploy_to_fornax branch
+    runs-on: ubuntu-latest
+    needs: publish_html
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0  # v7.0.0
+
+      - name: Deploy to deploy_to_fornax branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          gith=$(git rev-parse HEAD)
+          git checkout --orphan deploy_to_fornax
+          git rm --cached -r .
+          git add --pathspec-from-file=deploy_to_fornax_manifest.in --force
+          git commit -m "Deploy for fornax for commit ${gith}"
+          # Do Fornax preferred renaming
+          git mv tutorials irsa-tutorials
+          git mv tutorial_requirements.txt irsa-tutorials/requirements-irsa-tutorials.txt
+          git commit -m "Restructuring to help fornax deployment"
+          # This is somewhat hacky, but does the job for now.
+          for i in $(grep .md deploy_to_fornax_manifest.in); do grep "file: ${i}" notebook_metadata.yml -A 1 | gawk -F : 'NR==1 {printf $2": "} NR!= 1 {print $2}' | cut -c 12-; done > notebook_manifest_descriptions.txt
+          git add notebook_metadata.yml
+          git add notebook_manifest_descriptions.txt
+          git commit -m "Adding notebook metadata and manifest with one liner descriptions"
+          git push origin deploy_to_fornax --force

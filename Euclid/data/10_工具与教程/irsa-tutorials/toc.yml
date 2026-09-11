@@ -1,0 +1,98 @@
+version: 1
+project:
+  toc:
+    - title: IRSA Tutorials
+      file: index.md
+    - title: SPHEREx
+      file: tutorials/spherex/spherex.md
+      children:
+        - title: Data Overview
+          file: tutorials/spherex/spherex_intro.md
+        - title: Spectral Image Cutouts
+          file: tutorials/spherex/spherex_cutouts.md
+        - title: PSF Models
+          file: tutorials/spherex/spherex_psf.md
+        - title: Source Discovery Tool
+          file: tutorials/spherex/spherex_source_discovery/spherex_source_discovery_tool_demo.md
+        - title: Mosaic Cubes
+          file: tutorials/spherex/spherex_mosaic.md
+    - title: Euclid
+      file: tutorials/euclid/euclid.md
+      children:
+        - title: MER Mosaics
+          file: tutorials/euclid/1_Euclid_intro_MER_images.md
+        - title: SIR 1D Spectra
+          file: tutorials/euclid/3_Euclid_intro_1D_spectra.md
+        - title: MER Catalogs
+          file: tutorials/euclid/2_Euclid_intro_MER_catalog.md
+        - title: PHZ Catalogs
+          file: tutorials/euclid/4_Euclid_intro_PHZ_catalog.md
+        - title: SPE Catalogs
+          file: tutorials/euclid/5_Euclid_intro_SPE_catalog.md
+        - title: Galaxy Clusters
+          file: tutorials/euclid/euclid_clusters_tutorial.md
+        - title: Merged Objects HATS Catalog
+          children:
+            - title: Introduction
+              file: tutorials/euclid/merged-objects-hats-catalog/1-euclid-q1-hats-intro.md
+            - title: Magnitudes
+              file: tutorials/euclid/merged-objects-hats-catalog/4-euclid-q1-hats-magnitudes.md
+        - title: Cloud Access
+          file: tutorials/euclid/euclid-cloud-access.md
+        - title: ERO Star Clusters
+          file: tutorials/euclid/Euclid_ERO.md
+    - title: WISE
+      file: tutorials/wise/wise.md
+      children:
+        - title: AllWISE Images
+          file: tutorials/wise/sia_allwise_atlas.md
+        - title: AllWISE Catalog
+          file: tutorials/wise/wise-allwise-catalog-demo.md
+        - title: NEOWISE Firefly
+          file: tutorials/wise/NEOWISE_light_curve_demo.md
+        - title: NEOWISE Strategies
+          file: tutorials/wise/neowise-source-table-strategies.md
+        - title: NEOWISE Light Curves
+          file: tutorials/wise/neowise-source-table-lightcurves.md
+    - title: COSMOS
+      children:
+        - file: tutorials/cosmos/sia_v1_cosmos.md
+    - title: Spitzer
+      children:
+        - file: tutorials/spitzer/plot_Spitzer_IRS_spectra.md
+    - title: ZTF
+      children:
+        - title: DR24 Light Curves (HATS)
+          file: tutorials/ztf/ztf_lightcurves.md
+    - title: Simulated Data
+      file: tutorials/simulated-data/simulated.md
+      children:
+        - title: Roman HLSS Number Density
+          file: tutorials/simulated-data/roman_hlss_number_density.md
+        - title: OpenUniverse2024 Roman Coadds
+          file: tutorials/simulated-data/OpenUniverse2024/openuniverse2024_roman_simulated_wideareasurvey.md
+        - title: OpenUniverse2024 Visualization
+          file: tutorials/simulated-data/OpenUniverse2024/OpenUniverse2024Preview_Firefly.md
+        - title: OpenUniverse2024 Time Domain
+          file: tutorials/simulated-data/OpenUniverse2024/openuniverse2024_roman_simulated_timedomainsurvey.md
+        - title: CosmoDC2 Data Access
+          file: tutorials/simulated-data/cosmoDC2_TAP_access.md
+        - title: OpenUniverse2024 Quickstart
+          file: tutorials/simulated-data/OpenUniverse2024/openuniverse2024_quickstart.md
+        - title: OpenUniverse2024 TDE Light Curve
+          file: tutorials/simulated-data/OpenUniverse2024/openuniverse2024_TDE_light_curve.md
+        - title: OpenUniverse2024 SED Fitting
+          file: tutorials/simulated-data/OpenUniverse2024/openuniverse2024_SED_fit.md
+    - title: Techniques & Tools
+      file: tutorials/techniques-and-tools/techniques.md
+      children:
+        - title: Cloud Access
+          file: tutorials/techniques-and-tools/cloud-access-intro.md
+        - title: LSDB HATS
+          file: tutorials/techniques-and-tools/irsa-hats-with-lsdb.md
+        - title: Moving Object Searches
+          file: tutorials/techniques-and-tools/MOST_queries.md
+        - title: Parallelization
+          file: tutorials/techniques-and-tools/Parallelize_Convolution.md
+        - title: SED Visualization
+          file: tutorials/techniques-and-tools/SEDs_in_Firefly.md

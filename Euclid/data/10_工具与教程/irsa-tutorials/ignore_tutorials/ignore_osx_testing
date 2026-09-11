@@ -1,0 +1,2 @@
+# The way the notebooks use the multiprocessing module is known to not work on non-Linux
+tutorials/techniques-and-tools/Parallelize_Convolution
