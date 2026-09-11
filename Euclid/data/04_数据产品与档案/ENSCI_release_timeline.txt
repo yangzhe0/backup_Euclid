@@ -1,0 +1,143 @@
+Source URL: https://euclid.caltech.edu/page/data-release-timeline
+Title: Euclid Data Release Timeline | Euclid
+
+Euclid Data Release Timeline | Euclid
+Skip to content
+Main Navigation
+About
+Mission Overview
+Euclid in a Nutshell
+About the Euclid Mission
+What Will Euclid Study?
+Introduction to Euclid Science
+Euclid-US Collaboration
+US Participation in Euclid
+Euclid Consortium
+(opens in new tab)
+Euclid@ESA
+(opens in new tab)
+Euclid@NASA
+(opens in new tab)
+ENSCI
+ENSCI: Euclid NASA Science Center
+ENSCI newsletters
+Sign Up for ENSCI Newsletter
+(opens in new tab)
+Opportunities
+NASA Euclid Funding
+Mission
+Mission Details
+Overview of the Euclid Mission
+Euclid Instruments
+Euclid Surveys
+Euclid Filters
+Euclid Mission Status
+(opens in new tab)
+Frequently Asked Questions
+Science
+Euclid Science
+Euclid Science Overview
+Galaxy Clustering
+Weak Lensing
+Other Science Enabled by Euclid
+Observations
+Euclid Wide Survey
+Euclid Deep Fields
+Spitzer Observations of the Euclid Deep Fields
+Data
+Euclid Data Release Timeline
+Euclid Data Products
+Euclid DR1
+Euclid Q2 data release
+Euclid Q1 data release
+Euclid Q1 Webinar
+Euclid Early Release Observations
+References
+Euclid Key References
+Euclid Publications
+Astrophysical Backgrounds at L2
+Euclid in Astro2020
+Euclid Archival Science
+Acronym List
+Support
+IRSA Resources
+(opens in new tab)
+ENSCI Notebooks, Tutorials, & Webinars
+ENSCI Help Desk
+ENSCI User Panel
+ENSCI User Survey
+NASA Proposal Support for Euclid Funding
+Opportunities
+NASA Euclid Funding
+Gallery
+Recent Images
+View All Images
+Infographic explaining Euclid’s galactic bulge survey
+Location of Euclid’s galactic bulge survey
+Euclid’s galactic bulge survey
+Euclid Peers through a Dark Cloud’s Dusty Veil
+Euclid Deep Field Fornax – Preview
+Location of Euclid Deep Fields on Gaia and Planck Sky Map
+Recent Videos
+View All Videos
+Euclid captures the Milky Way’s crowded heart
+Cosmic jingles: listen to Euclid’s image of M78
+Euclid’s 208-Gigapixel glimpse into the Universe
+News
+News
+ENSCI Newsletters
+Help
+Search
+Search
+Science
+Data
+Euclid Data Release Timeline
+Current data releases:
+May 23, 2024:
+Early Release Observations (ERO) data release
+March 19, 2025:
+Quick Data Release 1 (Q1)
+June 24, 2026:
+Quick Data Release 2 (Q2)
+Future data releases with known dates:
+November 2026:
+Data Release 1 (DR1)
+Foundation
+Mid 2027:
+Data Release 1 (DR1)
+Complete
+March 2029: Data Release 2 (DR2)
+October 2031: Data Release 3 (DR3)
+Data release plan
+(click
+here
+for the most up-to-date Euclid data release timeline from ESA):
+Three main data releases (DR1, DR2, DR3), phased with the survey progress, with the final DR3 a year after the end of the main survey.
+Preceding each major DR are public “quick releases” (Q1, Q2, Q3, Q4) of selected areas and data-products, to demonstrate the data to be expected, and to allow scientists to sharpen their data analysis tools.
+ESA will release well characterized and validated data to the world wide community in each of the major Data Releases and Quick releases. The overall active mission duration for Euclid is planned to be at least 6.5 years, with main survey operations lasting 6 years after an initial commissioning phase of 3 months following launch. If Euclid continues to be operational after this time, a mission extension could follow with additional surveys. Click
+here
+for the most up-to-date Euclid timeline.
+Tentative timeline for the Euclid data deliveries to the general scientific community.
+Visual Description
+Visual Description
+A graph showing dates for Euclid public data releases, with time axis running horizontally from left to right, and key points in the mission marked.
+The main component of the Q1 data contains Level 2 data of a single visit (at the depth of the
+Euclid Wide Survey
+) over the
+Euclid Deep Fields
+(EDFs): 20 deg
+2
+of the EDF North, 10 deg
+2
+of EDF Fornax, and 23 deg
+2
+of the EDF South. The deep fields will be visited multiple times during the mission. Click
+here
+for the scope, content, and data product definition of Q1.
+Footer
+The Euclid NASA Science Center is part of IPAC, on the campus of the California Institute of Technology.
+Contact Us
+Privacy Policy
+Image Use Policy
+Website made by
+SELab

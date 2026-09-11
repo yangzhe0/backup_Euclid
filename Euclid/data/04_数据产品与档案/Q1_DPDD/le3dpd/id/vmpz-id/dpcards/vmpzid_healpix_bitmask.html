@@ -1,0 +1,445 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>Output Product: HEALPix Bit Mask &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/classic.css" />
+    
+    <script data-url_root="../../../../" id="documentation_options" src="../../../../_static/documentation_options.js"></script>
+    <script src="../../../../_static/jquery.js"></script>
+    <script src="../../../../_static/underscore.js"></script>
+    <script src="../../../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../../../../_static/doctools.js"></script>
+    <script src="../../../../_static/sphinx_highlight.js"></script>
+    
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+    <link rel="next" title="Output Product: HEALPix Coverage Mask" href="vmpzid_healpix_coverage.html" />
+    <link rel="prev" title="Introduction" href="../vmpz-idintro.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../../../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="vmpzid_healpix_coverage.html" title="Output Product: HEALPix Coverage Mask"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="../vmpz-idintro.html" title="Introduction"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../../../le3index.html" >LE3 Data Products</a> &#187;</li>
+          <li class="nav-item nav-item-2"><a href="../../idindex.html" >Internal Data Data Products</a> &#187;</li>
+          <li class="nav-item nav-item-3"><a href="../vmpz-idindex.html" accesskey="U">VMPZ-ID Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Output Product: HEALPix Bit Mask</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="output-product-healpix-bit-mask">
+<span id="vmpzidhealpixbitmask"></span><h1>Output Product: HEALPix Bit Mask<a class="headerlink" href="#output-product-healpix-bit-mask" title="Permalink to this heading">¶</a></h1>
+<section id="data-product-name">
+<h2>Data Product Name<a class="headerlink" href="#data-product-name" title="Permalink to this heading">¶</a></h2>
+<p>DpdHealpixBitMaskVMPZ</p>
+</section>
+<section id="data-product-custodian">
+<h2>Data Product Custodian<a class="headerlink" href="#data-product-custodian" title="Permalink to this heading">¶</a></h2>
+<p>IDVMPZ</p>
+</section>
+<section id="name-of-the-schema-file">
+<h2>Name of the Schema File<a class="headerlink" href="#name-of-the-schema-file" title="Permalink to this heading">¶</a></h2>
+<a href="https://gitlab.euclid-sgs.uk/ST-DM/ST_DataModel/-/blob/10.0.4/ST_DM_Schema/auxdir/ST_DM_Schema/dpd/le3/id/vmpz/out/euc-le3-id-vmpz-HealpixBitMask.xsd" target="_blank">euc-le3-id-vmpz-HealpixBitMask.xsd</a></section>
+<section id="last-edited-for-dpdd-version">
+<h2>Last Edited for DPDD Version<a class="headerlink" href="#last-edited-for-dpdd-version" title="Permalink to this heading">¶</a></h2>
+<p>2.0</p>
+</section>
+<section id="processing-elements-creating-updating-using-the-product">
+<h2>Processing Elements Creating / Updating / Using the Product<a class="headerlink" href="#processing-elements-creating-updating-using-the-product" title="Permalink to this heading">¶</a></h2>
+<p><strong>Creators:</strong></p>
+<ul class="simple">
+<li><p>VMPZ_Main (LE3_VMPZ_ID_Main)</p></li>
+</ul>
+<p><strong>Consumers:</strong></p>
+<ul class="simple">
+<li><p>VMPZ_Visibility (LE3_VMPZ_ID_Visibility)</p></li>
+</ul>
+</section>
+<section id="processing-function-using-the-data-product">
+<h2>Processing function using the data product<a class="headerlink" href="#processing-function-using-the-data-product" title="Permalink to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>2PCF-WL, PK-WL, 2PCF-GC, 3PCF-GC, PK-GC, DET-CL, PROF-CL, VMSP-ID</p></li>
+<li><p>SWG-GC, SWG-WL, SWG-CL</p></li>
+</ul>
+</section>
+<section id="proposed-for-inclusion-in-eas-sas">
+<h2>Proposed for inclusion in EAS/SAS<a class="headerlink" href="#proposed-for-inclusion-in-eas-sas" title="Permalink to this heading">¶</a></h2>
+<p>This product is proposed for inclusion in SAS: yes</p>
+<p>This product is used by different PFs in OU-LE3 and expected to be used in scientific analysis in SWG-GC, SWG-WL and SWG-CL.</p>
+</section>
+<section id="data-product-elements">
+<h2>Data Product Elements<a class="headerlink" href="#data-product-elements" title="Permalink to this heading">¶</a></h2>
+<dl class="field-list simple">
+<dt class="field-odd">Header<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type sys:genericHeader</p>
+</dd>
+<dt class="field-even">Data<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type vmpzid:bitMaskHealpixVMPZ</p>
+</dd>
+<dt class="field-odd">QualityFlags<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type dqc:sqfPlaceHolder</p>
+</dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type ppr:genericKeyValueParameters</p>
+</dd>
+</dl>
+</section>
+<section id="detailed-description-of-the-data-product">
+<h2>Detailed Description of the Data Product<a class="headerlink" href="#detailed-description-of-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>This output product contains essentially a container for a map for one or more flags in the bitmask as defined in the
+<a class="reference external" href="https://euclid.roe.ac.uk/projects/eucrma/wiki/ImageBitMasks?parent=20120410UserStories">MER definition</a>.</p>
+<p>It includes in <strong>BitMaskHealpix</strong> a container with a FITS file (of type le3.id.vmpz.healpixbitmask)
+describing the flag(s) selected, in partial HEALPix format (one bit per column),
+for a given observed band/instrument (Euclid/EXT), and a raw description with polygons
+of the envelope of the sky covered is added as well to ease future queries on the
+product (<strong>SpatialCoverage</strong> metadata, see <a class="reference external" href="https://gitlab.euclid-sgs.uk/ST-DM/ST_DataModel/-/blob/develop/ST_DM_Schema/auxdir/ST_DM_Schema/dictionary/bas/cot/euc-cot.xsd">spatialFootprint</a>).  The bit selected is also indicated in the product.
+Finally, the mask parameters <strong>BitMaskHealpixParams</strong> can optionally be associated to the product.</p>
+<section id="keywords-primary-hdu">
+<h3>Keywords (Primary HDU)<a class="headerlink" href="#keywords-primary-hdu" title="Permalink to this heading">¶</a></h3>
+<p>The primary HDU is expected to contain the following keywords, characterizing
+important parameters of the input product:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>PRIMARY</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="17"><p>Keywords</p></td>
+<td><p>SIMPLE</p></td>
+<td></td>
+<td><p>logical</p></td>
+</tr>
+<tr class="row-even"><td><p>BITPIX</p></td>
+<td></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS</p></td>
+<td></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>EXTEND</p></td>
+<td></td>
+<td><p>logical</p></td>
+</tr>
+<tr class="row-odd"><td><p>DATE-OBS</p></td>
+<td><p>e.g. Start date for observations considered</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>DATE-END</p></td>
+<td><p>e.g. End date for observations considered</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>TELESCOP</p></td>
+<td><p>e.g. Euclid or -1</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>INSTRUME</p></td>
+<td><p>e.g. VIS or -1</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>FILTER</p></td>
+<td><p>e.g. VIS or -1</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>FILTLST</p></td>
+<td><p>index for combination of filters if intersection of footprints</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>TILEID</p></td>
+<td><p>e.g. 5237, or -1 if not single tile</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>LISTID</p></td>
+<td><p>Product ID for a MER list of tiles</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>NSIDE_WK</p></td>
+<td><p>Nside used for mosaic frame to HEALPix</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>BITSEL</p></td>
+<td><p>e.g. Bit mask selection applied based on MER binary values</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>SOFTNAME</p></td>
+<td></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>SOFTVERS</p></td>
+<td></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>SOFTINST</p></td>
+<td></td>
+<td><p>string</p></td>
+</tr>
+</tbody>
+</table>
+<p>Time use format as ‘yyyy-mm-ddThh:mm:ss.sss’ and basic software parameters are:</p>
+<ul class="simple">
+<li><p><strong>SOFTNAME</strong>: name of software used [StringKeyword]</p></li>
+<li><p><strong>SOFTVERS</strong>: version of software used [StringKeyword]</p></li>
+<li><p><strong>SOFTINST</strong>: institute developing the software [StringKeyword]</p></li>
+</ul>
+</section>
+<section id="partial-healpix-footprint-table-first-extension-binary-table">
+<h3>Partial HEALPix Footprint Table (First Extension, Binary Table)<a class="headerlink" href="#partial-healpix-footprint-table-first-extension-binary-table" title="Permalink to this heading">¶</a></h3>
+<p>The following keywords are used to describe what HEALPix conventions are followed:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>BIT_MASK</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="20"><p>Keywords</p></td>
+<td><p>XTENSION</p></td>
+<td></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>BITPIX</p></td>
+<td></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS</p></td>
+<td></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS1</p></td>
+<td></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS2</p></td>
+<td></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>PCOUNT</p></td>
+<td></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>GCOUNT</p></td>
+<td></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TFIELDS</p></td>
+<td></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE1</p></td>
+<td></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM1</p></td>
+<td></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE2</p></td>
+<td></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM2</p></td>
+<td></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE3</p></td>
+<td></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM3</p></td>
+<td></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PIXTYPE</p></td>
+<td></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>ORDERING</p></td>
+<td></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>COORDSYS</p></td>
+<td></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>EXTNAME</p></td>
+<td></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>NSIDE</p></td>
+<td></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>INDXSCHM</p></td>
+<td></td>
+<td><p>string</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="5"><p><strong>HDU</strong> <em>BIT_MASK</em>: 3 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="3"><p>Columns</p></td>
+<td><p>PIXEL</p></td>
+<td><p>Index of the HEALPix pixel cell</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>WEIGHT</p></td>
+<td><p>Mask value, ranging from O to 2^32-1</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>J</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>ERROR</p></td>
+<td><p>Mask error value</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+</tbody>
+</table>
+<ol class="arabic simple">
+<li><p><strong>TTYPE1</strong>  (= ‘PIXEL’) [StringKeyword]</p></li>
+<li><p><strong>TFORM1</strong>  (= ‘K’) [StringKeyword]</p></li>
+<li><p><strong>TTYPE2</strong>  (= ‘WEIGHT’) [StringKeyword]</p></li>
+<li><p><strong>TFORM2</strong>  (= ‘E’) [StringKeyword]</p></li>
+<li><p><strong>PIXTYPE</strong> (= ‘HEALPIX’) [StringKeyword]</p></li>
+<li><p><strong>ORDERING</strong> (= ‘RING’ or ‘NESTED’) [StringKeyword]</p></li>
+<li><p><strong>COORDSYS</strong> (= ‘C’=celestial, ‘E’=ecliptic or ‘G’=galactic) [StringKeyword]</p></li>
+<li><p><strong>EXTNAME</strong> (= ‘BIT_MASK’) [StringKeyword]</p></li>
+<li><p><strong>NSIDE</strong> [IntegerKeyword]</p></li>
+<li><p><strong>INDEXSCHM</strong> (= ‘EXPLICIT’) [StringKeyword]</p></li>
+</ol>
+<p>The table is then expected to contain the following columns:</p>
+<ol class="arabic simple">
+<li><p><strong>PIXEL</strong>: index of pixel [K, int64]</p></li>
+<li><p><strong>WEIGHT</strong>: (unsigned integer) value associated to pixel in [0,2^32-1] indicating one or more flags in the bitmask [J, uint32]</p></li>
+</ol>
+</section>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../../../../index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Output Product: HEALPix Bit Mask</a><ul>
+<li><a class="reference internal" href="#data-product-name">Data Product Name</a></li>
+<li><a class="reference internal" href="#data-product-custodian">Data Product Custodian</a></li>
+<li><a class="reference internal" href="#name-of-the-schema-file">Name of the Schema File</a></li>
+<li><a class="reference internal" href="#last-edited-for-dpdd-version">Last Edited for DPDD Version</a></li>
+<li><a class="reference internal" href="#processing-elements-creating-updating-using-the-product">Processing Elements Creating / Updating / Using the Product</a></li>
+<li><a class="reference internal" href="#processing-function-using-the-data-product">Processing function using the data product</a></li>
+<li><a class="reference internal" href="#proposed-for-inclusion-in-eas-sas">Proposed for inclusion in EAS/SAS</a></li>
+<li><a class="reference internal" href="#data-product-elements">Data Product Elements</a></li>
+<li><a class="reference internal" href="#detailed-description-of-the-data-product">Detailed Description of the Data Product</a><ul>
+<li><a class="reference internal" href="#keywords-primary-hdu">Keywords (Primary HDU)</a></li>
+<li><a class="reference internal" href="#partial-healpix-footprint-table-first-extension-binary-table">Partial HEALPix Footprint Table (First Extension, Binary Table)</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="../vmpz-idintro.html"
+                          title="previous chapter">Introduction</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="vmpzid_healpix_coverage.html"
+                          title="next chapter">Output Product: HEALPix Coverage Mask</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../../../../_sources/le3dpd/id/vmpz-id/dpcards/vmpzid_healpix_bitmask.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../../../../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../../../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="vmpzid_healpix_coverage.html" title="Output Product: HEALPix Coverage Mask"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="../vmpz-idintro.html" title="Introduction"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../../../le3index.html" >LE3 Data Products</a> &#187;</li>
+          <li class="nav-item nav-item-2"><a href="../../idindex.html" >Internal Data Data Products</a> &#187;</li>
+          <li class="nav-item nav-item-3"><a href="../vmpz-idindex.html" >VMPZ-ID Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Output Product: HEALPix Bit Mask</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

@@ -1,0 +1,368 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>MER Morphology Cookbook &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/classic.css" />
+    
+    <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+    <script src="../_static/jquery.js"></script>
+    <script src="../_static/underscore.js"></script>
+    <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
+    <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Background-Subtracted Mosaic Product" href="dpcards/mer_bksmosaic.html" />
+    <link rel="prev" title="MER Photometry Cookbook" href="merphotometrycookbook.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="dpcards/mer_bksmosaic.html" title="Background-Subtracted Mosaic Product"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="merphotometrycookbook.html" title="MER Photometry Cookbook"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="merindex.html" accesskey="U">MER Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">MER Morphology Cookbook</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="mer-morphology-cookbook">
+<span id="mermorphologycookbook"></span><h1>MER Morphology Cookbook<a class="headerlink" href="#mer-morphology-cookbook" title="Permalink to this heading">¶</a></h1>
+<section id="introduction">
+<h2>Introduction<a class="headerlink" href="#introduction" title="Permalink to this heading">¶</a></h2>
+<p>The <a class="reference internal" href="dpcards/mer_finalcatalog.html#merfinalcatalog"><span class="std std-ref">MER final catalog</span></a> contains a wealth of
+morphological information collected for all objects and across all bands
+(VIS, NIR and EXT). In this cookbook we document the various flavors of
+morphological information available.</p>
+</section>
+<section id="detection-morphology">
+<h2>Detection morphology<a class="headerlink" href="#detection-morphology" title="Permalink to this heading">¶</a></h2>
+<p>As part of the detection process we calculate rather simple morphological
+parameters. These parameters are computed from the light distribution within
+the <span class="xref std std-ref">detection mosaic</span> area (either in the VIS band
+or in the NIR-stack band).</p>
+<p>The relevant columns in the
+<a class="reference internal" href="dpcards/mer_finalcatalog.html#mer-main-catalog-fits"><span class="std std-ref">MER main catalog FITS file</span></a> are:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">SEMIMAJOR_AXIS</span></code>: the semi-major axis of the ellipse describing the object
+shape, in pixel units;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">POSITION_ANGLE</span></code>: the position angle of the ellipse describing the object
+shape, in degrees and using a counter-clockwise NE-SW convention;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ELLIPTICITY</span></code>: the ellipticity of the ellipse describing the object shape.</p></li>
+</ul>
+<p>The information content of those columns corresponds to the parameters
+<code class="docutils literal notranslate"><span class="pre">A_IMAGE</span></code>, <code class="docutils literal notranslate"><span class="pre">B_IMAGE</span></code>, <code class="docutils literal notranslate"><span class="pre">THETA_IMAGE</span></code>, as provided by SExtractor, or
+<code class="docutils literal notranslate"><span class="pre">ellipse_a</span></code>, <code class="docutils literal notranslate"><span class="pre">ellipse_b</span></code>, <code class="docutils literal notranslate"><span class="pre">ellipse_theta</span></code>, as provided by
+SourceXtractor++.</p>
+<figure class="align-center" id="id1">
+<span id="morphology-cookbook-fig1"></span><img alt="../_images/morphology_cookbook_fig1.png" src="../_images/morphology_cookbook_fig1.png" />
+<figcaption>
+<p><span class="caption-number">Fig. 32 </span><span class="caption-text">A cutout of a VIS detection mosaic (size ~ 50’’ x 30’’) with the ellipses
+associated to each detected object.</span><a class="headerlink" href="#id1" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+</section>
+<section id="extended-cas-morphology">
+<h2>Extended CAS morphology<a class="headerlink" href="#extended-cas-morphology" title="Permalink to this heading">¶</a></h2>
+<p>The parameters Concentration, Asymmetry and Clumpiness (CAS) correlate with
+important modes of galaxy evolution: star formation and major merging activity.
+In the MER pipeline these parameters are computed for VIS detected objects
+following
+<a class="reference external" href="https://ui.adsabs.harvard.edu/abs/2003ApJS..147....1C">Conselice 2003</a> (and
+references given therein). In addition, we compute
+the Gini coefficient and the <span class="math notranslate nohighlight">\(M_{20}\)</span> coefficient described in
+<a class="reference external" href="https://ui.adsabs.harvard.edu/abs/2004AJ....128..163L">Lotz, Primack &amp; Madau 2004</a>.</p>
+<p>The extended CAS values are stored in the
+<a class="reference internal" href="dpcards/mer_finalcatalog.html#mer-morphology-catalog-fits"><span class="std std-ref">MER morphology catalog FITS file</span></a>
+in the following columns:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">CONCENTRATION</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ASYMMETRY</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SMOOTHNESS</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">GINI</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">MOMENT_20</span></code></p></li>
+</ul>
+</section>
+<section id="zoobot-morphology">
+<h2>Zoobot morphology<a class="headerlink" href="#zoobot-morphology" title="Permalink to this heading">¶</a></h2>
+<p>Zoobot is a deep learning model trained to measure detailed morphology (bars,
+spiral arms, mergers, etc) using labels from
+<a class="reference external" href="https://www.zooniverse.org/projects/zookeeper/galaxy-zoo">Galaxy Zoo</a>
+citizen scientists.</p>
+<p>The <a class="reference internal" href="dpcards/mer_finalcatalog.html#merfinalcatalog"><span class="std std-ref">MER final catalog</span></a>
+includes columns with these predictions for galaxies which are either bright
+enough (VIS &lt; 20.5 mag) or extended enough (<code class="docutils literal notranslate"><span class="pre">SEGMENTATION_AREA</span></code> &gt; 1200
+pixels) that detailed morphology measurement makes sense. This is roughly 2% of
+all MER sources.</p>
+<p>Zoobot columns are named like <em>{question}_{answer}</em>. For example, the column
+<code class="docutils literal notranslate"><span class="pre">SMOOTH_OR_FEATURED_SMOOTH</span></code> measures the prediction for how many volunteers
+would answer <em>“smooth”</em> to the question: <em>“is this galaxy smooth or featured?”</em></p>
+<p>The <a class="reference internal" href="dpcards/mer_finalcatalog.html#mer-morphology-catalog-fits"><span class="std std-ref">MER morphology catalog FITS file</span></a>
+contains the following Zoobot columns:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">BAR_NO</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">BAR_STRONG</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">BAR_WEAK</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">BULGE_SIZE_DOMINANT</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">BULGE_SIZE_LARGE</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">BULGE_SIZE_MODERATE</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">BULGE_SIZE_NONE</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">BULGE_SIZE_SMALL</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">CLUMP_COUNT_ANY_THRESHOLD</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">CLUMP_COUNT_ABOVE_THRESHOLD</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">CLUMP_COUNT_UNUSUAL_ANY_THRESHOLD</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">CLUMP_COUNT_UNUSUAL_ABOVE_THRESHOLD</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">DISK_EDGE_ON_NO</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">DISK_EDGE_ON_YES</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">EDGE_ON_BULGE_BOXY</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">EDGE_ON_BULGE_NONE</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">EDGE_ON_BULGE_ROUNDED</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">LOPSIDED_NO</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">LOPSIDED_YES</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">HAS_SPIRAL_ARMS_NO</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">HAS_SPIRAL_ARMS_YES</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">HOW_ROUNDED_CIGAR_SHAPED</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">HOW_ROUNDED_COMPLETELY</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">HOW_ROUNDED_IN_BETWEEN</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">MERGING_MAJOR_DISTURBANCE</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">MERGING_MERGER</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">MERGING_MINOR_DISTURBANCE</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">MERGING_NONE</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SMOOTH_OR_FEATURED_ARTIFACT_STAR_ZOOM</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SMOOTH_OR_FEATURED_FEATURED_OR_DISK</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SMOOTH_OR_FEATURED_SMOOTH</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SPIRAL_ARM_COUNT_1</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SPIRAL_ARM_COUNT_2</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SPIRAL_ARM_COUNT_3</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SPIRAL_ARM_COUNT_4</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SPIRAL_ARM_COUNT_CANT_TELL</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SPIRAL_ARM_COUNT_MORE_THAN_4</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SPIRAL_WINDING_LOOSE</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SPIRAL_WINDING_MEDIUM</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SPIRAL_WINDING_TIGHT</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">DWARF_YES</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">DWARF_NO</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">PECULIAR_YES</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">PECULIAR_NO</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">RING_YES</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">RING_NO</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">AGN_YES</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">AGN_NO</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ETG_OR_LTG</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">T_TYPE</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">MAJOR_MERGER</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">MAJOR_MERGER_UNCERTAINTY</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">MAJOR_MERGER_STAGE</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">MAJOR_MERGER_STAGE_PROBABILITY</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">MAJOR_MERGER_STAGE_UNCERTAINTY</span></code></p></li>
+</ul>
+<p>The column values encode a posterior distribution for the answers to each
+question. They are Dirichlet concentrations. The most common way to use these
+is to convert them to <em>“the fraction of volunteers expected to select this
+morphology answer”</em> with the formula:</p>
+<div class="math notranslate nohighlight" id="equation-morph-cookbook-equ-1">
+<span class="eqno">(8)<a class="headerlink" href="#equation-morph-cookbook-equ-1" title="Permalink to this equation">¶</a></span>\[\frac{\text{answer}}{\text{sum for all answers to that question}}\]</div>
+<p>For example, the fraction of volunteers expected to answer <em>“smooth”</em> is:
+<code class="docutils literal notranslate"><span class="pre">SMOOTH_OR_FEATURED_SMOOTH</span></code> / (<code class="docutils literal notranslate"><span class="pre">SMOOTH_OR_FEATURED_SMOOTH</span></code> +
+<code class="docutils literal notranslate"><span class="pre">SMOOTH_OR_FEATURED_FEATURED_OR_DISK</span></code> +
+<code class="docutils literal notranslate"><span class="pre">SMOOTH_OR_FEATURED_ARTIFACT_STAR_ZOOM</span></code>).</p>
+<p>For more details consult the
+<a class="reference external" href="https://github.com/mwalmsley/zoobot">Zoobot github page</a> and the
+<a class="reference external" href="https://zoobot.readthedocs.io/en/latest/">online documentation</a>.</p>
+</section>
+<section id="parametric-morphology">
+<h2>Parametric morphology<a class="headerlink" href="#parametric-morphology" title="Permalink to this heading">¶</a></h2>
+<p>The MER pipeline performs a Sersic fit to all Euclid data. The actual fitting
+is done with SourceXtractor++
+(<a class="reference external" href="https://ui.adsabs.harvard.edu/abs/2022arXiv221202428K">Kümmel et al. 2022</a>,
+<a class="reference external" href="https://ui.adsabs.harvard.edu/abs/2020ASPC..527..461B">Bertin et al. 2020</a>)
+in no-detection mode. This fitting mode allows to perform model fits based
+totally on positions and fitting areas provided in the program input, and is
+independent of the SourceXtractor++ internal detection mechanism.</p>
+<p>The fitting method is based on an iterative approach which takes into account
+the differences in the resolution of the Euclid VIS and NIR bands. First a
+Sersic model is fitted to the combined VIS and NIR (Y/J/H) data.
+In a second Sersic fitting process the parameters determined on the VIS data
+are used as a constant input to determine flux values on all available EXT
+bands.</p>
+<p>This fitting procedure was validated using Euclid data taken in the COSMOS
+field.</p>
+<figure class="align-center" id="id2">
+<span id="morphology-cookbook-fig2"></span><img alt="../_images/morphology_cookbook_fig2.png" src="../_images/morphology_cookbook_fig2.png" />
+<figcaption>
+<p><span class="caption-number">Fig. 33 </span><span class="caption-text">An illustration of the Sersic fitting result showing a cutout of the original
+VIS mosaic (top), the Sersic model image (middle), and the residual image
+(bottom).</span><a class="headerlink" href="#id2" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<p>In order to keep the processing time in a reasonable range we implemented a
+few limitations:</p>
+<ul class="simple">
+<li><p>A large amount of processing time is usually spent on the bright stars in the
+FoV, since the fitting area, which is derived from the segmentation area, is
+usually very large and thus involves a large data volume. Since these objects
+are often saturated and do not promise reasonable fitting results, we have
+set the fitting box to 50 x 50 pixels for all objects that, according to their
+segmentation imprint, have a fitting area &gt; 300 x 300 pixels.</p></li>
+<li><p>All objects that descended from the same parent object via deblending are
+collected into a single fitting group, which means that the minimization of
+their Sersic parameters is done together. Also in this area bright stars
+usually result into a fitting group with many members since the deblending
+tends to generate multiple objects along the diffraction spikes and in the
+saturated core. Since this again would result in a long processing time for
+one group only, we limit the number of objects in a group to 150.</p></li>
+</ul>
+<p>The flux values from the Sersic fitting procedure for all photometric bands are
+stored in the <a class="reference internal" href="dpcards/mer_finalcatalog.html#mer-main-catalog-fits"><span class="std std-ref">MER main catalog FITS file</span></a>
+(see the <a class="reference internal" href="merphotometrycookbook.html#merphotometrycookbook"><span class="std std-ref">MER photometry cookbok</span></a> for more details)
+with column names:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">FLUX_&lt;band&gt;_SERSIC</span></code></p></li>
+</ul>
+<p>The <a class="reference internal" href="dpcards/mer_finalcatalog.html#mer-morphology-catalog-fits"><span class="std std-ref">MER morphology catalog FITS file</span></a>
+contains the parameters and qualitative results from the Sersic fits:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">SERSIC_SERSIC_VIS_{RADIUS,</span> <span class="pre">AXIS_RATIO,</span> <span class="pre">INDEX}</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SERSIC_SERSIC_NIR_{RADIUS,</span> <span class="pre">AXIS_RATIO,</span> <span class="pre">INDEX}</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SERSIC_ANGLE</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SERSIC_VISNIR_{REDUCED_CHI2,</span> <span class="pre">ITERATIONS,</span> <span class="pre">FLAGS,</span> <span class="pre">DURATION}</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SERSIC_EXT_{REDUCED_CHI2,</span> <span class="pre">ITERATIONS,</span> <span class="pre">FLAGS,</span> <span class="pre">DURATION}</span></code></p></li>
+</ul>
+</section>
+<section id="point-like-probability">
+<h2>Point-like probability<a class="headerlink" href="#point-like-probability" title="Permalink to this heading">¶</a></h2>
+<p>A simple Star-Galaxy (S/G) classifier has been historically implemented in the
+MER pipeline in order to identify the point-like detected objects on which the
+PSF characterization could be performed by SHE. In addition to the
+<code class="docutils literal notranslate"><span class="pre">POINT_LIKE_FLAG</span></code>, a point-like probability (<code class="docutils literal notranslate"><span class="pre">POINT_LIKE_PROB</span></code>) was also
+requested in the output catalog. Both values are stored in the
+<a class="reference internal" href="dpcards/mer_finalcatalog.html#mer-main-catalog-fits"><span class="std std-ref">MER main catalog FITS file</span></a> for VIS-detected
+objects. Notice that this classifier is heavily biased towards a high purity,
+and thus has a low completeness.</p>
+<p>The method is inspired from the <code class="docutils literal notranslate"><span class="pre">SPREAD_MODEL</span></code> method provided by
+SExtractor which is used in
+<a class="reference external" href="https://ui.adsabs.harvard.edu/abs/2012ApJ...757...83D">Desai et al. 2012</a> and
+<a class="reference external" href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.481.5451S">Sevilla-Noarbe et al. 2018</a>.</p>
+<p>Our method uses <code class="docutils literal notranslate"><span class="pre">MU_MAX</span></code> - <code class="docutils literal notranslate"><span class="pre">MAG_AUTO</span></code> as a proxy of <code class="docutils literal notranslate"><span class="pre">SPREAD_MODEL</span></code>;
+<code class="docutils literal notranslate"><span class="pre">MU_MAX</span></code> being the peak surface brightness above the background. Thus, our
+estimator <code class="docutils literal notranslate"><span class="pre">MU_MAX</span></code> - <code class="docutils literal notranslate"><span class="pre">MAG_AUTO</span></code> is related to the concentration of light
+at the peak versus the total magnitude.</p>
+<p>As shown in <a class="reference internal" href="#morphology-cookbook-fig3"><span class="std std-numref">Fig. 34</span></a>, the S/G separation is only
+performed in VIS-detected objects. The current rule-of-thumb to select stars in
+the MER catalog is: select very bright (even saturated) sources at VIS AB
+magnitudes &lt; 17, and to add all detections with <code class="docutils literal notranslate"><span class="pre">POINT_LIKE_PROB</span></code> &gt; 0.96.</p>
+<p>Notice that <code class="docutils literal notranslate"><span class="pre">POINT_LIKE_FLAG</span></code> is defined as <code class="docutils literal notranslate"><span class="pre">POINT_LIKE_PROB</span></code> &gt; 0.96
+AND <code class="docutils literal notranslate"><span class="pre">DET_QUALITY_FLAG</span></code> = 0, so this flag can also be used.</p>
+<p>For a more complete selection of stars, please use in addition the color and
+SED fitting information provided by PHZ.</p>
+<figure class="align-center" id="id3">
+<span id="morphology-cookbook-fig3"></span><img alt="../_images/Point_like_proba_SG_separation.png" src="../_images/Point_like_proba_SG_separation.png" />
+<figcaption>
+<p><span class="caption-number">Fig. 34 </span><span class="caption-text">VIS and NIR detections in the <code class="docutils literal notranslate"><span class="pre">MU_MAX</span></code> - <code class="docutils literal notranslate"><span class="pre">MAG_AUTO</span></code> plane for real
+data from tile 102021495. Stars are prominently present in the bottom
+horizontal branch. Black cross: sources identified as stars. Colors code the
+probability of being a point source.</span><a class="headerlink" href="#id3" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">MER Morphology Cookbook</a><ul>
+<li><a class="reference internal" href="#introduction">Introduction</a></li>
+<li><a class="reference internal" href="#detection-morphology">Detection morphology</a></li>
+<li><a class="reference internal" href="#extended-cas-morphology">Extended CAS morphology</a></li>
+<li><a class="reference internal" href="#zoobot-morphology">Zoobot morphology</a></li>
+<li><a class="reference internal" href="#parametric-morphology">Parametric morphology</a></li>
+<li><a class="reference internal" href="#point-like-probability">Point-like probability</a></li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="merphotometrycookbook.html"
+                          title="previous chapter">MER Photometry Cookbook</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="dpcards/mer_bksmosaic.html"
+                          title="next chapter">Background-Subtracted Mosaic Product</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../_sources/merdpd/mermorphologycookbook.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="dpcards/mer_bksmosaic.html" title="Background-Subtracted Mosaic Product"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="merphotometrycookbook.html" title="MER Photometry Cookbook"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="merindex.html" >MER Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">MER Morphology Cookbook</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

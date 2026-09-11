@@ -1,0 +1,1438 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>Background-Subtracted Mosaic Product &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/classic.css" />
+    
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/sphinx_highlight.js"></script>
+    <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="Final Catalog Product" href="mer_finalcatalog.html" />
+    <link rel="prev" title="MER Morphology Cookbook" href="../mermorphologycookbook.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="mer_finalcatalog.html" title="Final Catalog Product"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="../mermorphologycookbook.html" title="MER Morphology Cookbook"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../merindex.html" accesskey="U">MER Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Background-Subtracted Mosaic Product</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="background-subtracted-mosaic-product">
+<span id="merbksmosaic"></span><h1>Background-Subtracted Mosaic Product<a class="headerlink" href="#background-subtracted-mosaic-product" title="Permalink to this heading">¶</a></h1>
+<section id="data-product-name">
+<h2>Data Product Name<a class="headerlink" href="#data-product-name" title="Permalink to this heading">¶</a></h2>
+<p>DpdMerBksMosaic</p>
+</section>
+<section id="data-product-custodian">
+<h2>Data Product Custodian<a class="headerlink" href="#data-product-custodian" title="Permalink to this heading">¶</a></h2>
+<p>MER</p>
+</section>
+<section id="name-of-the-schema-file">
+<h2>Name of the Schema File<a class="headerlink" href="#name-of-the-schema-file" title="Permalink to this heading">¶</a></h2>
+<a href="https://gitlab.euclid-sgs.uk/ST-DM/ST_DataModel/-/blob/10.0.4/ST_DM_Schema/auxdir/ST_DM_Schema/dpd/mer/euc-mer-BksMosaic.xsd" target="_blank">euc-mer-BksMosaic.xsd</a></section>
+<section id="last-edited-for-dpdd-version">
+<h2>Last Edited for DPDD Version<a class="headerlink" href="#last-edited-for-dpdd-version" title="Permalink to this heading">¶</a></h2>
+<p>2.0</p>
+</section>
+<section id="processing-elements-creating-updating-using-the-product">
+<h2>Processing Elements Creating / Updating / Using the Product<a class="headerlink" href="#processing-elements-creating-updating-using-the-product" title="Permalink to this heading">¶</a></h2>
+<p><strong>Creators:</strong></p>
+<ul class="simple">
+<li><p>MER_Background</p></li>
+<li><p>MER_CatalogPsfCalculation</p></li>
+<li><p>MER_Compression</p></li>
+</ul>
+<p><strong>Consumers:</strong></p>
+<ul class="simple">
+<li><p>MER_Detection</p></li>
+<li><p>MER_CatalogPsfCalculation</p></li>
+<li><p>MER_PsfExtraction</p></li>
+<li><p>MER_LowResPsfExtraction</p></li>
+<li><p>MER_Kernel</p></li>
+<li><p>MER_Morphology</p></li>
+<li><p>MER_Photometry</p></li>
+<li><p>MER_CatalogAssembly</p></li>
+<li><p>MER_Compression</p></li>
+<li><p>MER_MorphoFitting</p></li>
+<li><p>MER_Validation</p></li>
+</ul>
+</section>
+<section id="processing-function-using-the-product">
+<h2>Processing Function Using the Product<a class="headerlink" href="#processing-function-using-the-product" title="Permalink to this heading">¶</a></h2>
+<p>MER, SIR, SHE</p>
+</section>
+<section id="proposed-for-inclusion-in-eas-sas">
+<h2>Proposed for Inclusion in EAS/SAS<a class="headerlink" href="#proposed-for-inclusion-in-eas-sas" title="Permalink to this heading">¶</a></h2>
+<p>This product is proposed for inclusion in the SAS: yes.</p>
+<p>These products combine all the imaging data that overlap the
+<span class="xref std std-ref">MER tiles</span>, so they will be very useful for any scientific
+studies that require image data.</p>
+</section>
+<section id="data-product-elements">
+<h2>Data Product Elements<a class="headerlink" href="#data-product-elements" title="Permalink to this heading">¶</a></h2>
+<dl class="field-list simple">
+<dt class="field-odd">Header<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type sys:genericHeader</p>
+</dd>
+<dt class="field-even">Data<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type mer:merBksMosaic</p>
+</dd>
+<dt class="field-odd">QualityFlags<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type dqc:sqfDpdMerBksMosaic</p>
+</dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type ppr:genericKeyValueParameters</p>
+</dd>
+</dl>
+</section>
+<section id="detailed-description-of-the-data-product">
+<h2>Detailed Description of the Data Product<a class="headerlink" href="#detailed-description-of-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>This product is the result of applying the MER mosaicing and
+MER background subtraction <a class="reference internal" href="../../acronyms.html#term-Processing-Element"><span class="xref std std-term">Processing Element</span></a>s to the
+<a class="reference internal" href="../../visdpd/dpcards/vis_calibratedquadframe.html#viscalibratedquadframe"><span class="std std-ref">VIS calibrated quad frames</span></a>, the
+<a class="reference internal" href="../../nirdpd/dpcards/nir_calibratedframe.html#nircalibratedframe"><span class="std std-ref">NIR calibrated frames</span></a>, and the
+<span class="xref std std-ref">EXT stacked frames</span>.</p>
+<p>MER mosaics are built using the <span class="xref std std-ref">MER tile</span> outer spatial
+footprint as a reference, and share the same field of view and pixel scale
+(0.1’’ x 0.1’’) for all bands. Their size is typically 32’ x 32’ for WIDE tiles,
+and 17’ x 17’ for DEEP tiles.</p>
+<p>Before coaddition, the background models calculated in the VIS and NIR
+pipelines are subtracted to the input images. The EXT stacked frames habe been
+already background-subtracted and the MER pipeline just rebins them to the
+target 0.1’’ x 0.1’’ pixel size. These background models are not propagated
+by the MER pipeline and cannot be added again to the MER mosaics.</p>
+<p>A second background subtraction step is applied in the MER pipeline to remove
+any remaining background in the mosaiced images. The background model
+calculated in this step is stored in the
+<a class="reference internal" href="#mer-mosaic-background-fits"><span class="std std-ref">background FITS file</span></a>.</p>
+<p>MER receives the Point Spread Functions (PSFs) measured by the VIS, NIR and
+EXT pipelines and propagates them to the MER mosaic grid to calculate a
+different PSF stamp for each individual source and band. The propagated PSF
+stamps are stored in the mosaic <a class="reference internal" href="#mer-mosaic-psf-fits"><span class="std std-ref">PSF FITS file</span></a>.</p>
+<p>The imaging and rms data have, depending on the provenience, different units
+with:</p>
+<ul class="simple">
+<li><p>VIS in [ADU/sec]</p></li>
+<li><p>NIR in [electrons]</p></li>
+<li><p>EXT in arbitrary units</p></li>
+</ul>
+<p>In all cases, image units can be translated to physical units using the
+mosaic Zero Point and the well known formula:</p>
+<div class="math notranslate nohighlight" id="equation-mag-ab-equ-1">
+<span class="eqno">(9)<a class="headerlink" href="#equation-mag-ab-equ-1" title="Permalink to this equation">¶</a></span>\[m_\text{AB} = -2.5 \times \log_{10}\left(\text{image_value}\right) + \text{ZeroPoint}\]</div>
+<p>The main elements inside the MER background-subtracted mosaic product are:</p>
+<ul class="simple">
+<li><p><strong>Instrument</strong>: The instrument name (VIS, NIR, DECAM) and the
+telescope name (Euclid, NOAO, LSST).</p></li>
+<li><p><strong>Filter</strong>: The filter name (e.g., VIS, NIR_Y, NIR_J, NIR_H, DECAM_g,
+LSST_u).</p></li>
+<li><p><strong>WCS</strong>: The mosaic astrometric parameters (e.g., CTYPE1, CRVAL2, CRPIX1,
+CD1_1)</p></li>
+<li><p><strong>ZeroPoint</strong>: The photometric reference zero point to convert the image untis
+to AB-magnitudes.</p></li>
+<li><p><strong>ImgSpatialFootprint</strong>: The mosaic spatial footprint.</p></li>
+<li><p><strong>TileIndex</strong>: The MER tile index.</p></li>
+<li><p><strong>PatchIdList</strong>: The sky patch ids associated to the product.</p></li>
+<li><p><strong>ObservationIdList</strong>: List of unique IDs identifying the Euclid
+observations that were used to generate the product.</p></li>
+<li><p><strong>CalblockIdList</strong>: The calibration block ids associated to the
+product.</p></li>
+<li><p><strong>CalblockVariantList</strong>: The calibration block variants associated to the
+product.</p></li>
+<li><p><strong>ProcessingMode</strong>: The MER pipeline processing mode (e.g. WIDE, DEEP) used to
+generate the product.</p></li>
+<li><p><strong>ReferenceObservationDateTime</strong>: Reference observation date time for GAIA
+proper motion correction (only applicable to Euclid observations).</p></li>
+<li><p><strong>FirstObservationDateTime</strong>: Observation date time of the first Euclid
+observation used to generate the product.</p></li>
+<li><p><strong>LastObservationDateTime</strong>: Observation date time of the last Euclid
+observation used to generate the product.</p></li>
+<li><p><a class="reference internal" href="#mer-mosaic-image-fits"><span class="std std-ref">DataStorage</span></a>: Element that links to a FITS file
+containing the mosaic signal data set.</p></li>
+<li><p><a class="reference internal" href="#mer-mosaic-rms-fits"><span class="std std-ref">RmsStorage</span></a>: Element that links to a FITS file
+containing the mosaic rms data set.</p></li>
+<li><p><a class="reference internal" href="#mer-mosaic-flag-fits"><span class="std std-ref">FlagStorage</span></a>: Element that links to a FITS file
+containing the mosaic flag data set.</p></li>
+<li><p><a class="reference internal" href="#mer-mosaic-psf-fits"><span class="std std-ref">PsfModelStorage</span></a>: Element that links to a FITS
+file containing the mosaic catalog PSF.</p></li>
+<li><p><a class="reference internal" href="#mer-mosaic-filter-transmission-fits"><span class="std std-ref">FilterTransmissionStorage</span></a>:
+Element that links to a FITS file containing the mosaic average filter
+transmission wavelength data set.</p></li>
+<li><p><a class="reference internal" href="#mer-mosaic-layers-fits"><span class="std std-ref">LayersStorage</span></a>: Element that links to a FITS
+file containing the mosaic input layers information (only provided for the
+Euclid bands).</p></li>
+<li><p><a class="reference internal" href="#mer-bright-star-masks-json"><span class="std std-ref">BrightStarMasksStorage</span></a>: Element that links
+to a json file containing the mosaic bright star spatial masks.</p></li>
+<li><p><a class="reference internal" href="#mer-mosaic-background-fits"><span class="std std-ref">BackgroundStorage</span></a>: Element that links to
+a FITS file containing the subtracted background model.</p></li>
+<li><p><a class="reference internal" href="#mer-mosaic-image-quality-parameters"><span class="std std-ref">QualityParams</span></a>: The mosaic image
+quality parameters.</p></li>
+<li><p><a class="reference internal" href="#mer-mosaic-background-quality-parameters"><span class="std std-ref">BackgroundQualityParams</span></a>: The
+mosaic background quality parameters.</p></li>
+</ul>
+<section id="image-fits-file">
+<span id="mer-mosaic-image-fits"></span><h3>Image FITS file<a class="headerlink" href="#image-fits-file" title="Permalink to this heading">¶</a></h3>
+<p>This FITS file contains the background-subtracted mosaic image.</p>
+<p>PRIMARY extension header keywords:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>PRIMARY</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="42"><p>Keywords</p></td>
+<td><p>AUTHOR</p></td>
+<td><p>Who ran the software (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>BITPIX</p></td>
+<td><p>array data type</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>CD1_1</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CD1_2</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CD2_1</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CD2_2</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CENTERT1</p></td>
+<td><p>CENTER_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CENTERT2</p></td>
+<td><p>CENTER_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>COMBINET</p></td>
+<td><p>COMBINE_TYPE config parameter for SWarp (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CRPIX1</p></td>
+<td><p>Reference pixel on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRPIX2</p></td>
+<td><p>Reference pixel on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CRVAL1</p></td>
+<td><p>World coordinate on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRVAL2</p></td>
+<td><p>World coordinate on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CTYPE1</p></td>
+<td><p>WCS projection type for this axis</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CTYPE2</p></td>
+<td><p>WCS projection type for this axis</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CUNIT1</p></td>
+<td><p>Axis unit</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CUNIT2</p></td>
+<td><p>Axis unit</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>DATASETR</p></td>
+<td><p>The pipeline data set release</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>DATE</p></td>
+<td><p>When it was started (GMT) (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>EQUINOX</p></td>
+<td><p>Mean equinox</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>FILTER</p></td>
+<td><p>The filter name</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>MAGZERO</p></td>
+<td><p>AB zeropoint</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS</p></td>
+<td><p>number of array dimensions</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS1</p></td>
+<td><p>NUMBER OF ELEMENTS ALONG THIS AXIS</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS2</p></td>
+<td><p>NUMBER OF ELEMENTS ALONG THIS AXIS</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>ORIGIN</p></td>
+<td><p>Where it was done (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PIPDEFID</p></td>
+<td><p>The pipeline definition id</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>PPLANID</p></td>
+<td><p>The parent plan id</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PPOID</p></td>
+<td><p>The pipeline processing order id</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>PSCALET1</p></td>
+<td><p>PIXELSCALE_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PSCALET2</p></td>
+<td><p>PIXELSCALE_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>PSWNAME</p></td>
+<td><p>The pipeline software name</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PSWREL</p></td>
+<td><p>The pipeline software release</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>RADESYS</p></td>
+<td><p>Astrometric system</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>RESAMPT1</p></td>
+<td><p>RESAMPLING_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>RESAMPT2</p></td>
+<td><p>RESAMPLING_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>SIMPLE</p></td>
+<td><p>conforms to FITS standard</p></td>
+<td><p>logical</p></td>
+</tr>
+<tr class="row-even"><td><p>SOFTAUTH</p></td>
+<td><p>Maintainer of the software (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>SOFTDATE</p></td>
+<td><p>Release date of the software (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>SOFTINST</p></td>
+<td><p>Institute (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>SOFTNAME</p></td>
+<td><p>The software that processed those data (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>SOFTVERS</p></td>
+<td><p>Version of the software (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="rms-fits-file">
+<span id="mer-mosaic-rms-fits"></span><h3>RMS FITS file<a class="headerlink" href="#rms-fits-file" title="Permalink to this heading">¶</a></h3>
+<p>This FITS file contains the propagated rms associated to the mosaic. Note that
+the VIS and NIR rms values contain a Poisson noise contribution that could be
+significant for bright sources, while the EXT rms values currently do not
+include this contribution.</p>
+<p>PRIMARY extension header keywords:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>PRIMARY</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="42"><p>Keywords</p></td>
+<td><p>AUTHOR</p></td>
+<td><p>Who ran the software (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>BITPIX</p></td>
+<td><p>array data type</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>CD1_1</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CD1_2</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CD2_1</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CD2_2</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CENTERT1</p></td>
+<td><p>CENTER_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CENTERT2</p></td>
+<td><p>CENTER_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>COMBINET</p></td>
+<td><p>COMBINE_TYPE config parameter for SWarp (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CRPIX1</p></td>
+<td><p>Reference pixel on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRPIX2</p></td>
+<td><p>Reference pixel on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CRVAL1</p></td>
+<td><p>World coordinate on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRVAL2</p></td>
+<td><p>World coordinate on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CTYPE1</p></td>
+<td><p>WCS projection type for this axis</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CTYPE2</p></td>
+<td><p>WCS projection type for this axis</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CUNIT1</p></td>
+<td><p>Axis unit</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CUNIT2</p></td>
+<td><p>Axis unit</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>DATASETR</p></td>
+<td><p>The pipeline data set release</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>DATE</p></td>
+<td><p>When it was started (GMT) (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>EQUINOX</p></td>
+<td><p>Mean equinox</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>FILTER</p></td>
+<td><p>The filter name</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>MAGZERO</p></td>
+<td><p>AB zeropoint</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS</p></td>
+<td><p>number of array dimensions</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS1</p></td>
+<td><p>NUMBER OF ELEMENTS ALONG THIS AXIS</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS2</p></td>
+<td><p>NUMBER OF ELEMENTS ALONG THIS AXIS</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>ORIGIN</p></td>
+<td><p>Where it was done (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PIPDEFID</p></td>
+<td><p>The pipeline definition id</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>PPLANID</p></td>
+<td><p>The parent plan id</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PPOID</p></td>
+<td><p>The pipeline processing order id</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>PSCALET1</p></td>
+<td><p>PIXELSCALE_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PSCALET2</p></td>
+<td><p>PIXELSCALE_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>PSWNAME</p></td>
+<td><p>The pipeline software name</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PSWREL</p></td>
+<td><p>The pipeline software release</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>RADESYS</p></td>
+<td><p>Astrometric system</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>RESAMPT1</p></td>
+<td><p>RESAMPLING_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>RESAMPT2</p></td>
+<td><p>RESAMPLING_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>SIMPLE</p></td>
+<td><p>conforms to FITS standard</p></td>
+<td><p>logical</p></td>
+</tr>
+<tr class="row-even"><td><p>SOFTAUTH</p></td>
+<td><p>Maintainer of the software (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>SOFTDATE</p></td>
+<td><p>Release date of the software (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>SOFTINST</p></td>
+<td><p>Institute (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>SOFTNAME</p></td>
+<td><p>The software that processed those data (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>SOFTVERS</p></td>
+<td><p>Version of the software (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="flag-fits-file">
+<span id="mer-mosaic-flag-fits"></span><h3>Flag FITS file<a class="headerlink" href="#flag-fits-file" title="Permalink to this heading">¶</a></h3>
+<p>MER propagates the image bit flags from their input products, and these products
+can have different flag definitions. That means that the MER
+image bit flag values will have a different meaning depending on the filter
+assotiated to the mosaic. Read the
+<a class="reference internal" href="../../visdpd/dpcards/vis_calibratedquadframe.html#viscalibratedquadframe"><span class="std std-ref">VIS calibrated quad frame</span></a>,
+<a class="reference internal" href="../../nirdpd/dpcards/nir_calibratedframe.html#nircalibratedframe"><span class="std std-ref">NIR calibrated frame</span></a>, and
+<span class="xref std std-ref">EXT stacked frame</span> product documentation for more
+details about their specific image flag values.</p>
+<p>Flags are propagated using an OR operation: it is enough that one of the input
+images had the flag switched on at the mosaic pixel position, to switch on
+the mosaic bit flag at that position.</p>
+<p>PRIMARY extension header keywords:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>PRIMARY</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="42"><p>Keywords</p></td>
+<td><p>AUTHOR</p></td>
+<td><p>Who ran the software (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>BITPIX</p></td>
+<td><p>array data type</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>CD1_1</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CD1_2</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CD2_1</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CD2_2</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CENTERT1</p></td>
+<td><p>CENTER_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CENTERT2</p></td>
+<td><p>CENTER_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>COMBINET</p></td>
+<td><p>COMBINE_TYPE config parameter for SWarp (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CRPIX1</p></td>
+<td><p>Reference pixel on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRPIX2</p></td>
+<td><p>Reference pixel on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CRVAL1</p></td>
+<td><p>World coordinate on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRVAL2</p></td>
+<td><p>World coordinate on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CTYPE1</p></td>
+<td><p>WCS projection type for this axis</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CTYPE2</p></td>
+<td><p>WCS projection type for this axis</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CUNIT1</p></td>
+<td><p>Axis unit</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CUNIT2</p></td>
+<td><p>Axis unit</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>DATASETR</p></td>
+<td><p>The pipeline data set release</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>DATE</p></td>
+<td><p>When it was started (GMT) (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>EQUINOX</p></td>
+<td><p>Mean equinox</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXTEND</p></td>
+<td><p>This file may contain FITS extensions</p></td>
+<td><p>logical</p></td>
+</tr>
+<tr class="row-even"><td><p>FILTER</p></td>
+<td><p>The filter name</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS</p></td>
+<td><p>number of array dimensions</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS1</p></td>
+<td><p>NUMBER OF ELEMENTS ALONG THIS AXIS</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS2</p></td>
+<td><p>NUMBER OF ELEMENTS ALONG THIS AXIS</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>ORIGIN</p></td>
+<td><p>Where it was done (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PIPDEFID</p></td>
+<td><p>The pipeline definition id</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>PPLANID</p></td>
+<td><p>The parent plan id</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PPOID</p></td>
+<td><p>The pipeline processing order id</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>PSCALET1</p></td>
+<td><p>PIXELSCALE_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PSCALET2</p></td>
+<td><p>PIXELSCALE_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>PSWNAME</p></td>
+<td><p>The pipeline software name</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PSWREL</p></td>
+<td><p>The pipeline software release</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>RADESYS</p></td>
+<td><p>Astrometric system</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>RESAMPT1</p></td>
+<td><p>RESAMPLING_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>RESAMPT2</p></td>
+<td><p>RESAMPLING_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>SIMPLE</p></td>
+<td><p>conforms to FITS standard</p></td>
+<td><p>logical</p></td>
+</tr>
+<tr class="row-even"><td><p>SOFTAUTH</p></td>
+<td><p>Maintainer of the software (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>SOFTDATE</p></td>
+<td><p>Release date of the software (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>SOFTINST</p></td>
+<td><p>Institute (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>SOFTNAME</p></td>
+<td><p>The software that processed those data (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>SOFTVERS</p></td>
+<td><p>Version of the software (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="psf-fits-file">
+<span id="mer-mosaic-psf-fits"></span><h3>PSF FITS file<a class="headerlink" href="#psf-fits-file" title="Permalink to this heading">¶</a></h3>
+<p>This FITS file stores the propagated PSF stamps for most of the sources
+in the <a class="reference internal" href="mer_finalcatalog.html#merfinalcatalog"><span class="std std-ref">MER final catalog</span></a>.</p>
+<p>The file consists of an image extension with all the PSF stamps distributed on a
+regular grid, and a table extension with the PSF stamps coordinates (<code class="docutils literal notranslate"><span class="pre">RA</span></code>,
+<code class="docutils literal notranslate"><span class="pre">Dec</span></code>), their central pixel position on the image extention (<code class="docutils literal notranslate"><span class="pre">x_center</span></code>,
+<code class="docutils literal notranslate"><span class="pre">y_center</span></code>) and on the mosaic image (<code class="docutils literal notranslate"><span class="pre">x</span></code>, <code class="docutils literal notranslate"><span class="pre">y</span></code>). The stamp size in pixel
+units, <code class="docutils literal notranslate"><span class="pre">STMPSIZE</span></code>, is stored in the header of the PSF image extension.</p>
+<p>PRIMARY extension header keywords:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>PRIMARY</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="4"><p>Keywords</p></td>
+<td><p>BITPIX</p></td>
+<td><p>array data type</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>EXTEND</p></td>
+<td></td>
+<td><p>logical</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS</p></td>
+<td><p>number of array dimensions</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>SIMPLE</p></td>
+<td><p>conforms to FITS standard</p></td>
+<td><p>logical</p></td>
+</tr>
+</tbody>
+</table>
+<p>PSF image extension header keywords:</p>
+<p>Stamps information table columns:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>Catalog</strong>: 7 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p>x_center</p></td>
+<td></td>
+<td><p>pix</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>y_center</p></td>
+<td></td>
+<td><p>pix</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>x</p></td>
+<td></td>
+<td><p>pix</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>y</p></td>
+<td></td>
+<td><p>pix</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>RA</p></td>
+<td></td>
+<td><p>deg</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>Dec</p></td>
+<td></td>
+<td><p>deg</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FWHM</p></td>
+<td></td>
+<td><p>arcsec</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="filter-transmission-fits-file">
+<span id="mer-mosaic-filter-transmission-fits"></span><h3>Filter transmission FITS file<a class="headerlink" href="#filter-transmission-fits-file" title="Permalink to this heading">¶</a></h3>
+<p>This FITS file contains the average filter transmission wavelength for each
+pixel in the mosaic.</p>
+<p>PRIMARY extension header keywords:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>PRIMARY</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="41"><p>Keywords</p></td>
+<td><p>AUTHOR</p></td>
+<td><p>Who ran the software (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>BITPIX</p></td>
+<td><p>array data type</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>CD1_1</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CD1_2</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CD2_1</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CD2_2</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CENTERT1</p></td>
+<td><p>CENTER_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CENTERT2</p></td>
+<td><p>CENTER_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>COMBINET</p></td>
+<td><p>COMBINE_TYPE config parameter for SWarp (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CRPIX1</p></td>
+<td><p>Reference pixel on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRPIX2</p></td>
+<td><p>Reference pixel on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CRVAL1</p></td>
+<td><p>World coordinate on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRVAL2</p></td>
+<td><p>World coordinate on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CTYPE1</p></td>
+<td><p>WCS projection type for this axis</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CTYPE2</p></td>
+<td><p>WCS projection type for this axis</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CUNIT1</p></td>
+<td><p>Axis unit</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CUNIT2</p></td>
+<td><p>Axis unit</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>DATASETR</p></td>
+<td><p>The pipeline data set release</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>DATE</p></td>
+<td><p>When it was started (GMT) (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>EQUINOX</p></td>
+<td><p>Mean equinox</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>FILTER</p></td>
+<td><p>The filter name</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td><p>number of array dimensions</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS1</p></td>
+<td><p>NUMBER OF ELEMENTS ALONG THIS AXIS</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS2</p></td>
+<td><p>NUMBER OF ELEMENTS ALONG THIS AXIS</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>ORIGIN</p></td>
+<td><p>Where it was done (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>PIPDEFID</p></td>
+<td><p>The pipeline definition id</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PPLANID</p></td>
+<td><p>The parent plan id</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>PPOID</p></td>
+<td><p>The pipeline processing order id</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PSCALET1</p></td>
+<td><p>PIXELSCALE_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>PSCALET2</p></td>
+<td><p>PIXELSCALE_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PSWNAME</p></td>
+<td><p>The pipeline software name</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>PSWREL</p></td>
+<td><p>The pipeline software release</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>RADESYS</p></td>
+<td><p>Astrometric system</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>RESAMPT1</p></td>
+<td><p>RESAMPLING_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>RESAMPT2</p></td>
+<td><p>RESAMPLING_TYPE config parameter (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>SIMPLE</p></td>
+<td><p>conforms to FITS standard</p></td>
+<td><p>logical</p></td>
+</tr>
+<tr class="row-odd"><td><p>SOFTAUTH</p></td>
+<td><p>Maintainer of the software (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>SOFTDATE</p></td>
+<td><p>Release date of the software (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>SOFTINST</p></td>
+<td><p>Institute (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>SOFTNAME</p></td>
+<td><p>The software that processed those data (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>SOFTVERS</p></td>
+<td><p>Version of the software (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="layers-fits-file">
+<span id="mer-mosaic-layers-fits"></span><h3>Layers FITS file<a class="headerlink" href="#layers-fits-file" title="Permalink to this heading">¶</a></h3>
+<p>This FITS file stores relevant information (exposure time, observation date,
+spatial footprint) about all the VIS and NIR input images that contributed to
+the mosaic.</p>
+<p>PRIMARY extension header keywords:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>PRIMARY</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="4"><p>Keywords</p></td>
+<td><p>BITPIX</p></td>
+<td><p>array data type</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>EXTEND</p></td>
+<td><p>This file may contain FITS extensions</p></td>
+<td><p>logical</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS</p></td>
+<td><p>number of array dimensions</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>SIMPLE</p></td>
+<td><p>conforms to FITS standard</p></td>
+<td><p>logical</p></td>
+</tr>
+</tbody>
+</table>
+<p>Table columns:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>Catalog</strong>: 8 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p>CALIB_IMAGE</p></td>
+<td><p>Calibrated image file name</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>80A</em></p></td>
+</tr>
+<tr class="row-even"><td><p>EXTNAME</p></td>
+<td><p>Calibrated image extension name</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>15A</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>EXPTIME</p></td>
+<td><p>Exposure time</p></td>
+<td><p>s</p></td>
+<td><p>FITS <em>1E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>POLYGON</p></td>
+<td><p>Detector or quadrand spatial polygon</p></td>
+<td><p>rad</p></td>
+<td><p>FITS <em>8D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>ALPHA</p></td>
+<td><p>Alpha angle</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>1E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>BETA</p></td>
+<td><p>Beta angle</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>1E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SAA</p></td>
+<td><p>Solar Aspect Angle</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>1E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>MJD-OBS</p></td>
+<td><p>Instrument sequence start time in MJD</p></td>
+<td><p>d</p></td>
+<td><p>FITS <em>1E</em></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="bright-star-masks-json-file">
+<span id="mer-bright-star-masks-json"></span><h3>Bright star masks json file<a class="headerlink" href="#bright-star-masks-json-file" title="Permalink to this heading">¶</a></h3>
+<p>File containing the Gaia bright star masks point (RA, Dec) coordinates.</p>
+</section>
+<section id="background-fits-file">
+<span id="mer-mosaic-background-fits"></span><h3>Background FITS file<a class="headerlink" href="#background-fits-file" title="Permalink to this heading">¶</a></h3>
+<p>FITS file containing the background model calculated in the MER background
+subtraction step.</p>
+<p>This background has been subtracted to the mosaic
+<a class="reference internal" href="#mer-mosaic-image-fits"><span class="std std-ref">image FITS file</span></a>.</p>
+<p>PRIMARY extension header keywords:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>PRIMARY</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="27"><p>Keywords</p></td>
+<td><p>BITPIX</p></td>
+<td><p>array data type</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>CD1_1</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CD1_2</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CD2_1</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CD2_2</p></td>
+<td><p>Linear projection matrix</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CRPIX1</p></td>
+<td><p>Reference pixel on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRPIX2</p></td>
+<td><p>Reference pixel on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CRVAL1</p></td>
+<td><p>World coordinate on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRVAL2</p></td>
+<td><p>World coordinate on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CTYPE1</p></td>
+<td><p>WCS projection type for this axis</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CTYPE2</p></td>
+<td><p>WCS projection type for this axis</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CUNIT1</p></td>
+<td><p>Axis unit</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CUNIT2</p></td>
+<td><p>Axis unit</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>DATASETR</p></td>
+<td><p>The pipeline data set release</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>EQUINOX</p></td>
+<td><p>Mean equinox</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>EXTEND</p></td>
+<td><p>This file may contain FITS extensions</p></td>
+<td><p>logical</p></td>
+</tr>
+<tr class="row-odd"><td><p>FILTER</p></td>
+<td><p>The filter name</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td><p>number of array dimensions</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS1</p></td>
+<td><p>NUMBER OF ELEMENTS ALONG THIS AXIS</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS2</p></td>
+<td><p>NUMBER OF ELEMENTS ALONG THIS AXIS</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>PIPDEFID</p></td>
+<td><p>The pipeline definition id</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>PPLANID</p></td>
+<td><p>The parent plan id</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PPOID</p></td>
+<td><p>The pipeline processing order id</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>PSWNAME</p></td>
+<td><p>The pipeline software name</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PSWREL</p></td>
+<td><p>The pipeline software release</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>RADESYS</p></td>
+<td><p>Astrometric system</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>SIMPLE</p></td>
+<td><p>conforms to FITS standard</p></td>
+<td><p>logical</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="image-quality-parameters">
+<span id="mer-mosaic-image-quality-parameters"></span><h3>Image quality parameters<a class="headerlink" href="#image-quality-parameters" title="Permalink to this heading">¶</a></h3>
+<p>The following list of quality parameters is calculated for each MER mosaic
+image. Their values can be used to select an specific subset of
+background-subtracted mosaics, to study global trends, or to detect potencial
+problems in the MER pipeline or its input products.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Quality parameter</p></th>
+<th class="head"><p>Descriptiom</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Mean</p></td>
+<td><p>Average image level (mean of all image pixel values)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Median</p></td>
+<td><p>Median image level (estimated median of all image pixel values)</p></td>
+</tr>
+<tr class="row-even"><td><p>StDev</p></td>
+<td><p>Sample standard deviation of the image pixel values</p></td>
+</tr>
+<tr class="row-odd"><td><p>Min</p></td>
+<td><p>Minimum image pixel value</p></td>
+</tr>
+<tr class="row-even"><td><p>Max</p></td>
+<td><p>Maximum image pixel value</p></td>
+</tr>
+<tr class="row-odd"><td><p>MaskedPixelFraction</p></td>
+<td><p>The fraction of masked pixels</p></td>
+</tr>
+<tr class="row-even"><td><p>CoverageFraction</p></td>
+<td><p>The fraction of the image covered with data</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="background-quality-parameters">
+<span id="mer-mosaic-background-quality-parameters"></span><h3>Background quality parameters<a class="headerlink" href="#background-quality-parameters" title="Permalink to this heading">¶</a></h3>
+<p>The following list of quality parameters is calculated for each MER
+mosaic backgroun map.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Quality parameter</p></th>
+<th class="head"><p>Descriptiom</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Mean</p></td>
+<td><p>Average background level (mean of all background pixel values)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Median</p></td>
+<td><p>Median background level (estimated median of all background pixel values)</p></td>
+</tr>
+<tr class="row-even"><td><p>StDev</p></td>
+<td><p>Sample standard deviation of the background pixel values</p></td>
+</tr>
+<tr class="row-odd"><td><p>Min</p></td>
+<td><p>Minimum background pixel value</p></td>
+</tr>
+<tr class="row-even"><td><p>Max</p></td>
+<td><p>Maximum background pixel value</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../../index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Background-Subtracted Mosaic Product</a><ul>
+<li><a class="reference internal" href="#data-product-name">Data Product Name</a></li>
+<li><a class="reference internal" href="#data-product-custodian">Data Product Custodian</a></li>
+<li><a class="reference internal" href="#name-of-the-schema-file">Name of the Schema File</a></li>
+<li><a class="reference internal" href="#last-edited-for-dpdd-version">Last Edited for DPDD Version</a></li>
+<li><a class="reference internal" href="#processing-elements-creating-updating-using-the-product">Processing Elements Creating / Updating / Using the Product</a></li>
+<li><a class="reference internal" href="#processing-function-using-the-product">Processing Function Using the Product</a></li>
+<li><a class="reference internal" href="#proposed-for-inclusion-in-eas-sas">Proposed for Inclusion in EAS/SAS</a></li>
+<li><a class="reference internal" href="#data-product-elements">Data Product Elements</a></li>
+<li><a class="reference internal" href="#detailed-description-of-the-data-product">Detailed Description of the Data Product</a><ul>
+<li><a class="reference internal" href="#image-fits-file">Image FITS file</a></li>
+<li><a class="reference internal" href="#rms-fits-file">RMS FITS file</a></li>
+<li><a class="reference internal" href="#flag-fits-file">Flag FITS file</a></li>
+<li><a class="reference internal" href="#psf-fits-file">PSF FITS file</a></li>
+<li><a class="reference internal" href="#filter-transmission-fits-file">Filter transmission FITS file</a></li>
+<li><a class="reference internal" href="#layers-fits-file">Layers FITS file</a></li>
+<li><a class="reference internal" href="#bright-star-masks-json-file">Bright star masks json file</a></li>
+<li><a class="reference internal" href="#background-fits-file">Background FITS file</a></li>
+<li><a class="reference internal" href="#image-quality-parameters">Image quality parameters</a></li>
+<li><a class="reference internal" href="#background-quality-parameters">Background quality parameters</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="../mermorphologycookbook.html"
+                          title="previous chapter">MER Morphology Cookbook</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="mer_finalcatalog.html"
+                          title="next chapter">Final Catalog Product</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../../_sources/merdpd/dpcards/mer_bksmosaic.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="mer_finalcatalog.html" title="Final Catalog Product"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="../mermorphologycookbook.html" title="MER Morphology Cookbook"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../merindex.html" >MER Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Background-Subtracted Mosaic Product</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

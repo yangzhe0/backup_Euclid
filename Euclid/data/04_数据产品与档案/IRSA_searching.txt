@@ -1,0 +1,239 @@
+Source URL: https://irsa.ipac.caltech.edu/onlinehelp/euclid/euclid/searching.html
+Title: Euclid Data Explorer at IRSA: Searching
+
+Euclid Data Explorer at IRSA: Searching
+Euclid Data Explorer at IRSA: Searching
+This section is an overview of how to search in the Euclid Data Explorer at
+IRSA. There are basically four different ways to search. In all cases,
+after entering your search parameters, click on the blue "Submit" or
+"Search" button to actually launch the search.
+Contents of page/chapter:
++
+Frequent Searching Options
++
+Images
++
+Inspect Objects
++
+Search by ID
++
+Euclid Catalogs
++
+Results
+Frequent Searching Options
+Several kinds of input or options are common to more than one search
+option, so we summarize these items here.
+Coordinates or Object Name
+.
+You may enter a target name, and have either NED-then-Simbad or
+Simbad-then-NED resolve the target name into coordinates. After it
+resolves the name, it will tell you which resolver service it used,
+and also what that service has for the object type:
+Alternatively, you may enter coordinates directly. These coordinates
+can be in decimal degrees or in hh:mm:ss dd:mm:ss format, or
+Jhhmmss+ddmmss format. By default, it assumes you are working in J2000
+coordinates; you can also specify galactic, ecliptic, or B1950
+coordinates as follows:
+'46.53, -0.251 gal' means 46.53, -0.251 degrees in galactic
+coordinates
+'12.7, +4.3 ecl' means 12.7, +4.3 degrees in ecliptic coordinates
+'19h17m 11d58m b1950' means 19h17m 11d58m in B1950 coordinates
+a source name like 'J140320.67+542028.6' is parsed as 14h03m20.67s
++54d20m28.6s.
+a source name like 'G102.0360+59.7715' is parsed as 102.0360
++59.7715 in galactic coordinates
+Examples are given below the text entry box before you start typing in
+the box.
+As you are completing a valid coordinate entry, the tool echoes
+back to you what it thinks you are entering. Look right below the box
+in which you are typing the coordinates to see it dynamically change.
+Search Radius
+This choice does not always appear
+.
+Enter the search radius for a cone search centered on the target
+you have entered. You can specify arcseconds, arcminutes, or degrees.
+There are both upper and lower limits to your search radius; the tool
+will tell you if you request something too big or too small.
+⚠
+Tips and
+Troubleshooting
+Pick your units from the drop-down first, and
+then enter a number; if you enter a number and then select from the
+drop-down, it will convert your number from the old units to the new
+units.
+Polygon
+.
+You may enter the coordinates of a series of vertices that
+delineate a polygon, up to 15 vertices. Each point should be in J2000
+RA and Dec. Each vertex need not be separated by commas, but for
+clarity in specifying the vertices, you may wish to do so. Example:
+both "20.7 21.5, 20.5 20.5, 21.5 20.5, 21.5 21.5" and "20.7 21.5  20.5
+20.5  21.5 20.5  21.5 21.5" work just as well, but one is more
+human-readable.
+Search Type (Region
+Intersection)
+.
+This choice does not always appear
+.
+You can specify exactly which kind of search type (region
+intersection) you would like, and the subsequent options change
+accordingly. (NB: By default, all the searches that do not have this
+option as a choice include the specified target in the retrieved
+images.)
+Image contatins target
+(default)
+You are requesting that the images meeting your search criteria
+include the target you are requesting. Note that it's possible that
+your target may be on the extreme edge of some returned tiles.
+Image covers entire search region
+You are requesting that the images meeting your search criteria
+cover the entire region you are requesting. Note that if you make the
+search region very large, you may be left with no images matching your
+criteria.
+Image is entirely enclosed by the search region
+You are requesting that the images meeting your search criteria
+are entirely encompassed by your search region. Note that, because
+Euclid images are very large, if you specify a small search region, it
+is very easy to have no image results matching your criteria.
+Any pixel overlaps the search region
+You are requesting any images that have any pixels that overlap
+your requested search region at all.
+Multi-Object
+.
+This choice does not always appear
+. You can submit a
+list of targets to search. When you select this choice, you may be
+able to select a table that is already loaded in the tool,  you may
+automatically get a pop-up window asking you to upload a list of
+targets, or you may have to click on a button to upload a file. The
+chapter on uploading
+covers file formats and
+syntax. In some cases, you may need to help the tool understand the
+positions by specifying what the position columns are -- if there are
+ra/dec columns, it will likely guess those properly.
+When you do a multi-object search, it asks for a search radius, and it
+is doing a cone search on each of your submitted targets, effectively
+an "any pixel overlaps search region" search. If you require the
+search center to lie on the image, specify radius=0.
+Searching on a HiPS image
+.
+This method appears in two of the most common searches
+.
+When you start some searches, you have a
+HiPS image
+loaded that takes up
+most of the browser area.  Overlaid on top of the HiPS image, there
+are colorful regions.   These colored regions represent the regions
+where there are data (red) or are planned (yellow) to be data (as of
+March 19, 2025, with multiple updates expected as the survey
+progresses). As you zoom in, the opacity of these regions change such
+that it becomes easier to see through them; once your entire field of
+view is entirely in a region where there are data, the overlay
+disappears to make it easier to place your target on top of the
+background. These representations are also called a
+multi-order coverage map (MOC)
+.
+Because of the way these are calculated, on HEALPixels, the polygon
+shapes as shown may be complicated, especially near the edges of the
+sky coverage.
+You can click, pan, and zoom in the image, and even define a region
+for certain searches, to select a search location; many of the same
+visualization tools are available for this image as for any other
+image in this tool.  (
+Interacting with
+images
+is covered in another chapter.) In order to get a more
+complete view of the sky, you can collapse or expand the target
+specification window in the lower left by clicking on the collapse
+arrow in the upper right of the box.
+Title
+All of these searches will be managed in the
+Job Monitor
+. If you are submitting a
+lot of jobs, keeping track of which job is which in list in the Job
+Monitor can be difficult. Using this "Title" field, you can change the
+title by which the search will be listed in the Job Monitor. You don't
+have to change it from the default to be able to search, however.
+(Once you change it, though, all subsequent searches you make
+will still have that same title.)
+Doing it!
+To launch any search, click on the blue "Search" button. All of
+your results will be collected in the "
+Results
+" tab.
+Images
+This is what an "Image" search can look like. This search retrieves
+images from the available data. As mentioned above, this is
+searching on a HiPS image
+, the yellow is the planned
+coverage, and the red is the currently available coverage. As you zoom
+in, the opacity of these regions change such that it becomes easier to
+see through them; once your entire field of view is entirely in a
+region where there are data, the overlay disappears to make it easier
+to place your target on top of the background.  In this case you need
+to specify whether you want a cone,
+polygon
+, or
+multiple-target
+search, and  the
+relationship you want the specified target to have
+to the the returned images
+(see more specifics above).
+Inspect Objects
+This is what an "Inspect Objects" search can look like. This search
+retrieves a list of objects from the MER final catalog. As mentioned
+above, this is
+searching on a HiPS image
+, the
+yellow is the planned coverage, and the red is the currently available
+coverage. As you zoom in, the opacity of these regions change such
+that it becomes easier to see through them; once your entire field of
+view is entirely in a region where there are data, the overlay
+disappears to make it easier to place your target on top of the
+background. In this case you need to specify whether you want a cone,
+polygon
+, or
+multiple-target
+search, and, for cone searches,
+the
+radius
+around the specified position (see
+more specifics above).
+Search by ID
+You can search for an individual Tile ID or Object ID, or a list of
+IDs. At the time of writing, you can request a maximum of 20 IDs at a
+time, whether the list is manually input or
+uploaded
+via a file.
+Euclid Catalogs
+You can also use this interface to search all of the Euclid catalogs.
+This interface is identical to a
+TAP
+search
+, just one that is limited to a search of Euclid tables, so head
+over to
+that section
+to read
+more about it.
+Results
+Results are described in detail in
+another
+section
+.
+The
+Visualization section
+has
+much more information about interacting with images.
+The
+Tables section
+has
+much more information about interacting with tables in general.
+The
+Catalogs section
+has much more
+information about searching for IRSA catalogs. You can do
+many other searches as well
+.
+When you load a table, you get an x-y plot displayed as well. See the
+Plots section
+for lots more information.

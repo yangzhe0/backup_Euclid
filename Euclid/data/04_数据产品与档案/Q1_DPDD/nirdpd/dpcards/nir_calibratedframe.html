@@ -1,0 +1,876 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>NIR Calibrated Frame &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/classic.css" />
+    
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/sphinx_highlight.js"></script>
+    
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="NIR Calibrated Frame Catalog" href="nir_calibratedframecatalog.html" />
+    <link rel="prev" title="Introduction" href="../nirintro.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="nir_calibratedframecatalog.html" title="NIR Calibrated Frame Catalog"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="../nirintro.html" title="Introduction"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../nirindex.html" accesskey="U">NIR Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">NIR Calibrated Frame</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="nir-calibrated-frame">
+<span id="nircalibratedframe"></span><h1>NIR Calibrated Frame<a class="headerlink" href="#nir-calibrated-frame" title="Permalink to this heading">¶</a></h1>
+<section id="data-product-name">
+<h2>Data product name<a class="headerlink" href="#data-product-name" title="Permalink to this heading">¶</a></h2>
+<p>DpdNirCalibratedFrame</p>
+</section>
+<section id="data-product-custodian">
+<h2>Data product custodian<a class="headerlink" href="#data-product-custodian" title="Permalink to this heading">¶</a></h2>
+<p>NIR</p>
+</section>
+<section id="name-of-the-schema-file">
+<h2>Name of the Schema File<a class="headerlink" href="#name-of-the-schema-file" title="Permalink to this heading">¶</a></h2>
+<a href="https://gitlab.euclid-sgs.uk/ST-DM/ST_DataModel/-/blob/10.0.4/ST_DM_Schema/auxdir/ST_DM_Schema/dpd/nir/euc-nir-CalibratedFrame.xsd" target="_blank">euc-nir-CalibratedFrame.xsd</a></section>
+<section id="last-edited-for-dpdd-version">
+<h2>Last Edited for DPDD Version<a class="headerlink" href="#last-edited-for-dpdd-version" title="Permalink to this heading">¶</a></h2>
+<p>1.1</p>
+</section>
+<section id="processing-elements-creating-updating-using-the-product">
+<h2>Processing Elements Creating / Updating / Using the Product<a class="headerlink" href="#processing-elements-creating-updating-using-the-product" title="Permalink to this heading">¶</a></h2>
+<p><strong>Creators:</strong></p>
+<ul class="simple">
+<li><p>The full <a class="reference internal" href="../nirintro.html#nirpipeline"><span class="std std-ref">NIR Pipeline</span></a></p></li>
+</ul>
+<p><strong>Consumers:</strong></p>
+<ul class="simple">
+<li><p>NIR_Resampling</p></li>
+</ul>
+</section>
+<section id="processing-function-using-the-products">
+<h2>Processing Function using the products<a class="headerlink" href="#processing-function-using-the-products" title="Permalink to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>PF-NIR, PF-MER, PF-SIR</p></li>
+</ul>
+</section>
+<section id="proposed-for-inclusion-in-eas-sas">
+<h2>Proposed for inclusion in EAS/SAS<a class="headerlink" href="#proposed-for-inclusion-in-eas-sas" title="Permalink to this heading">¶</a></h2>
+<p>This product is proposed for inclusion in the SAS: <strong>yes</strong></p>
+<p>This is one of the main PF-NIR products and represents a single <a class="reference internal" href="../../le1dpd/dpcards/le1_nisprawframe.html#le1nisprawframe"><span class="std std-ref">NISP Raw Frame Product</span></a> image fully calibrated.</p>
+</section>
+<section id="data-product-elements">
+<h2>Data Product Elements<a class="headerlink" href="#data-product-elements" title="Permalink to this heading">¶</a></h2>
+<dl class="field-list simple">
+<dt class="field-odd">Header<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type sys:genericHeader</p>
+</dd>
+<dt class="field-even">Data<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type nir:nirCalibratedFrame</p>
+</dd>
+<dt class="field-odd">QualityFlags<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type dqc:sqfPlaceHolder</p>
+</dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type ppr:genericKeyValueParameters</p>
+</dd>
+</dl>
+</section>
+<section id="detailed-description-of-the-data-product">
+<h2>Detailed Description of the Data Product<a class="headerlink" href="#detailed-description-of-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>The <strong>DpdNirCalibratedFrame</strong> is the OU-NIR Data Product produced by the execution of PF-NIR scientific pipeline on a <a class="reference internal" href="../../le1dpd/dpcards/le1_nisprawframe.html#le1nisprawframe"><span class="std std-ref">NISP Raw Frame Product</span></a> image. Pipeline tasks correct and flag the image for instrumental signatures and provides a fully astrometric and photometric calibrated image.</p>
+<p>This Data Product is used by the <a class="reference internal" href="../../acronyms.html#term-Processing-Function"><span class="xref std std-term">Processing Function</span></a> MER as input for its pipeline.</p>
+<p>As most of the other Euclid Dpds, the <strong>DpdNirCalibratedFrame</strong> <code class="docutils literal notranslate"><span class="pre">Data</span></code> section is designed extending base classes with increasing specificity on the data product.
+Because of the DpdNirCalibratedFrame represents an image, the base class, on top of the data product (see image <a class="reference internal" href="#nir-calibrated-frame-1"><span class="std std-numref">Fig. 15</span></a>), is the generic class <code class="docutils literal notranslate"><span class="pre">imgBaseFrame</span></code>.</p>
+<figure class="align-center" id="id3">
+<span id="nir-calibrated-frame-1"></span><a class="reference internal image-reference" href="../../_images/nirCalibratedFrame1.png"><img alt="../../_images/nirCalibratedFrame1.png" src="../../_images/nirCalibratedFrame1.png" style="width: 443.0px; height: 934.0px;" /></a>
+<figcaption>
+<p><span class="caption-number">Fig. 15 </span><span class="caption-text">: Graphical representation of first section of  <code class="docutils literal notranslate"><span class="pre">Data</span></code>  section: the <code class="docutils literal notranslate"><span class="pre">imgBaseFrame</span></code>.</span><a class="headerlink" href="#id3" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<p>This class collects all metadata relative to the image parameters itself.</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">ImgType</span></code>  contains metadata describing the type of Image (i.e. photometric or spectroscopic, calibration).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">AxisNumber</span></code> and <code class="docutils literal notranslate"><span class="pre">AxisLengths</span></code>  describe the FITS file structure axis</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">DataSize</span></code> and <code class="docutils literal notranslate"><span class="pre">DataLength</span></code> refers to the size of file itself.</p></li>
+</ul>
+<figure class="align-center" id="id4">
+<span id="nir-calibrated-frame-2"></span><a class="reference internal image-reference" href="../../_images/nirCalibratedFrame2.png"><img alt="../../_images/nirCalibratedFrame2.png" src="../../_images/nirCalibratedFrame2.png" style="width: 443.0px; height: 426.0px;" /></a>
+<figcaption>
+<p><span class="caption-number">Fig. 16 </span><span class="caption-text">: Graphical representation of second section of  <code class="docutils literal notranslate"><span class="pre">Data</span></code>  section: the <code class="docutils literal notranslate"><span class="pre">img:singleExposure</span></code>.</span><a class="headerlink" href="#id4" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<p>The higher class structure <code class="docutils literal notranslate"><span class="pre">img:singleExposure</span></code> (see fig <a class="reference internal" href="#nir-calibrated-frame-2"><span class="std std-numref">Fig. 16</span></a>) stores metadata needed for the description of an Euclid single exposure image.</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">Instrument</span></code> is the name of Euclid instrument used for the exposure.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Filter</span></code> hosts the name and some basic information of filter used.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ImgSpatialFootprint</span></code> contains the polygon coordinates of image sky coverage.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Masks</span></code> is the name of bit mask adopted.</p></li>
+<li><dl class="simple">
+<dt><code class="docutils literal notranslate"><span class="pre">DetectorList</span></code> contains a list of <code class="docutils literal notranslate"><span class="pre">Detector</span></code>, a structure dedicated to each detector metadata as:</dt><dd><ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">DetectorId</span></code>: the single detector coordinates on grid  (i.e. <cite>11</cite>,`12`, … ,`34`, <cite>44</cite>) used as unique identifier</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">WCS</span></code>: single detector WCS</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ZeroPoint</span></code>: the photometric Zeropoint value in AB mag</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+</ul>
+<figure class="align-center" id="id5">
+<span id="nir-calibrated-frame-3"></span><a class="reference internal image-reference" href="../../_images/nirCalibratedFrame3.png"><img alt="../../_images/nirCalibratedFrame3.png" src="../../_images/nirCalibratedFrame3.png" style="width: 443.0px; height: 642.0px;" /></a>
+<figcaption>
+<p><span class="caption-number">Fig. 17 </span><span class="caption-text">: Graphical representation of third section of  <code class="docutils literal notranslate"><span class="pre">Data</span></code>  section: the <code class="docutils literal notranslate"><span class="pre">nir:nirCalibratedFrame</span></code>.</span><a class="headerlink" href="#id5" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<p>Metadata dedicated exclusively to the DpdNirCalibratedFrame are contained in the <code class="docutils literal notranslate"><span class="pre">nir:nirCalibratedFrame</span></code> structure (see fig <a class="reference internal" href="#nir-calibrated-frame-3"><span class="std std-numref">Fig. 17</span></a>).</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">ObservationDateTime</span></code> is the date and the time of the observation according the on-board clock, on UTC time and in julian date</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ObservationSequence</span></code> is a set of metadata needed to identify the single observation</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ReadoutMode</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">TargetPointing</span></code></p></li>
+</ul>
+<dl class="simple">
+<dt>Metadata in the <code class="docutils literal notranslate"><span class="pre">nir:nirCalibratedFrame</span></code> structure (see fig <a class="reference internal" href="#nir-calibrated-frame-3"><span class="std std-numref">Fig. 17</span></a>) contain:</dt><dd><ul class="simple">
+<li><p>the <code class="docutils literal notranslate"><span class="pre">Observation</span> <span class="pre">Sequence</span></code>, that are numbers needed to identify the specific pointing, the date, the <code class="docutils literal notranslate"><span class="pre">ReadoutMode</span></code> adopted and the <code class="docutils literal notranslate"><span class="pre">TargetPointing</span></code></p></li>
+<li><p>the name of the 4 files in the <code class="docutils literal notranslate"><span class="pre">Storage</span></code> metadata (see below)</p></li>
+<li><p>a section dedicated to the <code class="docutils literal notranslate"><span class="pre">QualityParams</span></code>, a set of statistical values and validation parameters useful to evaluate the data quality and identify anomalies</p></li>
+</ul>
+</dd>
+</dl>
+<p>The <strong>DpdNirCalibratedFrame</strong> Data Product contains references to some files:</p>
+<ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">Data.DataStorage</span></code> contains the <strong>Scientific Image</strong>: a multi-extension FITS (MEF) file,
+with FitsFormat id = “nir.calibratedScienceFrame”, containing three extensions per detector representing calibrated science image (<code class="docutils literal notranslate"><span class="pre">SCI</span></code>), <code class="docutils literal notranslate"><span class="pre">RMS</span></code>, and Data Quality flags (<code class="docutils literal notranslate"><span class="pre">DQ</span></code>).
+Hence the final MEF file has 49 layers: a primary header + 3 extensions for each of the 16 detectors.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Data.BackgroundStorage</span></code> contains the <strong>Background model</strong>: a MEF file with the same structure as
+the Scientific Image, containing the estimated background.</p></li>
+<li><dl class="simple">
+<dt><code class="docutils literal notranslate"><span class="pre">Data.PsfStorage</span></code> contains the PSF measured combining all the pipeline input images. The PSF is stored in a double format:</dt><dd><ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">Data.PsfStorage.PsfModelFile</span></code> stores the <strong>PSF Model</strong>: a Point Spread Function (PSF) model as provided by PSFEx software (.psf).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Data.PsfStorage.PsfFITSFile</span></code> stores a <strong>PSF Image</strong> that is a single extension FITS file containing the PSF image associated to the science image. It can include wavelength and focal plane dependency.</p></li>
+</ol>
+</dd>
+</dl>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Data.PsfSingleStorage</span></code> is an optional metadata to store the PSF estimated from each single dither.
+It has the same structure of <code class="docutils literal notranslate"><span class="pre">Data.PsfStorage</span></code>.</p></li>
+</ol>
+<p>Each file is provided together with a dedicated Quality Parameter section; therefore the <code class="docutils literal notranslate"><span class="pre">Data.QualityParams</span></code> is structured in 4 sections: <code class="docutils literal notranslate"><span class="pre">ScienceQualityParams</span></code>, <code class="docutils literal notranslate"><span class="pre">BackgroundQualityParams</span></code>,
+<code class="docutils literal notranslate"><span class="pre">PsfQualityParams</span></code> and <code class="docutils literal notranslate"><span class="pre">PsfSingleQualityParams</span></code> for science, background and PSF (global and single) respectively.</p>
+<section id="scientific-image-fits-file">
+<span id="sci-fits-file"></span><h3>Scientific image FITS file<a class="headerlink" href="#scientific-image-fits-file" title="Permalink to this heading">¶</a></h3>
+<p>The main FITS file associated to this Data Product, linked on <code class="docutils literal notranslate"><span class="pre">Data.DataStorage</span></code>, contains the scientific image derived from the application of PF-NIR pipeline <a class="reference internal" href="../nirintro.html#nirpipeline"><span class="std std-ref">NIR Pipeline</span></a> on the <a class="reference internal" href="../../le1dpd/dpcards/le1_nisprawframe.html#le1nisprawframe"><span class="std std-ref">NISP Raw Frame Product</span></a> data product.</p>
+<p>The FITS file structure, therefore, is an evolution of the <a class="reference internal" href="../../le1dpd/dpcards/le1_nisprawframe.html#le1nisprawframe"><span class="std std-ref">NISP Raw Frame Product</span></a> one.
+It has a primary header with main informations on poitings and 3 layer for each detector, 49 layers in total.
+The layer name, in <em>EXTNAME</em> keyword, follow the convention <code class="docutils literal notranslate"><span class="pre">DETxy.SCI</span></code>, <code class="docutils literal notranslate"><span class="pre">DETxy.RMS</span></code>, and <code class="docutils literal notranslate"><span class="pre">DETxy.DQ</span></code>, for Science, RMS, and Data Quality layers respectively. <code class="docutils literal notranslate"><span class="pre">xy</span></code> are the detector coordinated on the NISP Detector System Assembly as illustrated on :numref:<a href="#id1"><span class="problematic" id="id2">`</span></a>NISP_detector_position_ids`image.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Layer name</p></th>
+<th class="head"><p>Data Format</p></th>
+<th class="head"><p>Units</p></th>
+<th class="head"><p>Content</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>PRIMARY</strong></p></td>
+<td></td>
+<td></td>
+<td><p>Main headers</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>DETxy.SCI</strong></p></td>
+<td><p><em>float32</em></p></td>
+<td><p>electron</p></td>
+<td><p>Scientific data</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>DETxy.RMS</strong></p></td>
+<td><p><em>float32</em></p></td>
+<td><p>electron</p></td>
+<td><p>RMS data</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>DETxy.DQ</strong></p></td>
+<td><p><em>int32</em></p></td>
+<td></td>
+<td><p>Data Quality mask</p></td>
+</tr>
+</tbody>
+</table>
+<figure class="align-default" id="id6">
+<span id="calframe"></span><img alt="../../_images/calframe.png" src="../../_images/calframe.png" />
+<figcaption>
+<p><span class="caption-number">Fig. 18 </span><span class="caption-text">: Graphical representation of NIR calibrated frames 3-layer per detector structure</span><a class="headerlink" href="#id6" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<p>Note that background is not subtracted from science images, and pixel values are still in native units (electrons). Relative and absolute calibration factors for each detector, for conversion to microJy, are included in the metadata, as well as zero-points for conversion to AB magnitudes.</p>
+<p>Reference pixels, the border of 4 not exposed pixels around the image, are removed from all detector, which size is therefore 2040x2040 pixels.</p>
+<section id="primary-layer">
+<h4>Primary layer<a class="headerlink" href="#primary-layer" title="Permalink to this heading">¶</a></h4>
+<p>The <code class="docutils literal notranslate"><span class="pre">PRIMARY</span></code> header keywords report main observational pointing and instrumental information and other parameters relative to the NIR pipeline execution.</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>PRIMARY</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="54"><p>Keywords</p></td>
+<td><p>FITS_DEF</p></td>
+<td><p>FITS name definition</p></td>
+<td><p>string = nir.calibratedScienceFrame</p></td>
+</tr>
+<tr class="row-even"><td><p>FITS_VER</p></td>
+<td><p>FITS version</p></td>
+<td><p>string = 0.3</p></td>
+</tr>
+<tr class="row-odd"><td><p>TELESCOP</p></td>
+<td></td>
+<td><p>string = Euclid</p></td>
+</tr>
+<tr class="row-even"><td><p>INSTRUME</p></td>
+<td><p>or NISPsim for simulations</p></td>
+<td><p>string = NISP</p></td>
+</tr>
+<tr class="row-odd"><td><p>VERSION</p></td>
+<td><p>Data Release version</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>DATE</p></td>
+<td><p>UT date when this file was created</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>ORIGIN</p></td>
+<td><p>FITS file originator</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>SOFTVERS</p></td>
+<td><p>Version of the processing function</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>IMG_CAT</p></td>
+<td><p>ImgType:Category DP category (SCIENCE, CALIB, …)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>IMG_T1</p></td>
+<td><p>ImgType:FirstType DP type (OBJ, SRD, DARK, …)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>IMG_T2</p></td>
+<td><p>ImgType:SecondType DP type (LAMP, SKY, …)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>OBSMODE</p></td>
+<td><p>ImgType:ThirdType DP type (WIDE, DEEP, CALIBRATION)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>OBSTYPE</p></td>
+<td><p>ImgType:Technique DP technique (IMAGE, SPECTROIMAGE)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>DATE-OBS</p></td>
+<td><p>img:spaceObservationDateTime:OBT Date of observation (start), e.g. 2014-03-15T09:30:09.313</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>UTC-OBS</p></td>
+<td><p>img:spaceObservationDateTime:UTC UTC time correlated to the on-board time by the Mission Operation Centre, e.g. 2014-03-15T09:30:09.313Z</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>MJD-OBS</p></td>
+<td><p>img:spaceObservationDateTime:MJD MJD start time, e.g. 56731.39594113</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>READMODE</p></td>
+<td><p>ReadoutMode:ReadoutModeMethod Readout Mode Method: (Multiaccum, UpTheRamp, FowlerSamples)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>NR</p></td>
+<td><p>ReadoutMode:MACCValues:NRead Number of reads</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NG</p></td>
+<td><p>ReadoutMode:MACCValues:NGroup Number of Group</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>ND</p></td>
+<td><p>ReadoutMode:MACCValues:NDrop Number of drops</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>FRTIME</p></td>
+<td><p>ReadoutMode:FrameTime Exposure time in seconds for single readout sample. Default value =1.41 sec</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>EXPTIME</p></td>
+<td><p>ExposureTime Effective integration time in seconds, e.g. 60.0005</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>ELAPTIME</p></td>
+<td><p>Elapsed time of the observation in seconds</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>RA</p></td>
+<td><p>TargetPointing:RA Center of field of view right ascension (deg)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>DEC</p></td>
+<td><p>TargetPointing:DEC Center of field of view right declination (deg)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>PA</p></td>
+<td><p>TargetPointing:Orientation Position angle (deg)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>EQUINOX</p></td>
+<td><p>Standard FK5 (years), e.g. 2000.</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>RADESYS</p></td>
+<td><p>Coordinate reference frame, e.g. FK5</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>OBS_ID</p></td>
+<td><p>eso:observationSequence:ObservationId Running Sequence number of the Observed block</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>DITHOBS</p></td>
+<td><p>eso:observationSequence:DitherObservation Number sequence of dithering i.e. 1-4 for WIDE survey</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>PTGID</p></td>
+<td><p>eso:observationSequence:PointingID Integer number defining exposure inside observation</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>EXPNUM</p></td>
+<td><p>eso:observationSequence:Exposure Internal integer counter for single images</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TOTEXP</p></td>
+<td><p>eso:observationSequence:TotalExposure Total number of Exposures in specific pointing</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>FILTER</p></td>
+<td><p>Filter name, e.g. NIR_J</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>FWA_POS</p></td>
+<td><p>FWA position (J,H,Y,OPEN,CLOSED)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>GWA_POS</p></td>
+<td><p>GWA position (RGS270,RGS000,RGS180,BGS000,OPEN)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>FWA_ANG</p></td>
+<td><p>Commanded Filter Wheel Angle in the range 0,360</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>FWA_REF</p></td>
+<td><p>Filter Wheel Angle Reference position to compute angle</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>GWA_ANG</p></td>
+<td><p>Commanded Grism Angle in the range 0,360</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>GWA_REF</p></td>
+<td><p>Grism Wheel Angle Reference position to compute angle</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>GWA_TILT</p></td>
+<td><p>Commanded Grism Tilt Angle</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>PHRELOB</p></td>
+<td><p>Correction factor for relative photometric calibration for observation</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>PHRELOBE</p></td>
+<td><p>Uncertainty in PHRELOB</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>PHRELEX</p></td>
+<td><p>Correction factor for relative photometric calibration</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>PHRELEXE</p></td>
+<td><p>Uncertainty in PHRELEX</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CALBPIX</p></td>
+<td><p>Bad Pixel Mask calibration file (productId and name)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CALMDARK</p></td>
+<td><p>Master Dark calibration file (productId and name)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CALMFLAT</p></td>
+<td><p>Master Flat (Small scale) calibration file (productId and name)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CALLFLAT</p></td>
+<td><p>Large Scale Flat  calibration file (productId and name)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CALSAT</p></td>
+<td><p>Saturation calibration file (productId and name)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CALNL</p></td>
+<td><p>Non-linearity coefficients file</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CRTHRES</p></td>
+<td><p>Threshold value for Cosmic Ray Rejection</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CALCATNA</p></td>
+<td><p>Name of Input Catalog</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CALCATOR</p></td>
+<td><p>Origin of Input catalog e.g. SIM, VIS, GAIA, …</p></td>
+<td><p>string</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="scientific-layer">
+<h4>Scientific layer<a class="headerlink" href="#scientific-layer" title="Permalink to this heading">¶</a></h4>
+<p>The   <code class="docutils literal notranslate"><span class="pre">DETxy.SCI</span></code> layer contains the input image corrected from instrumental effects and converted in electrons. The astrometrical and photometrical correction factors are reported on detector header.</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>DETn.SCI</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="62"><p>Keywords</p></td>
+<td><p>EXTNAME</p></td>
+<td><p>e.g. DET11.SCI, meaning Detector number 0, Science data</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>DET_ID</p></td>
+<td><p>Detector:DetectorId e.g. Detector ID, e.g. 11</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>BITPIX</p></td>
+<td><p>array data type</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td><p>e.g. number of array dimensions</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS1</p></td>
+<td><p>e.g. pixel numbers on first axis</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS2</p></td>
+<td><p>e.g. pixel numbers on second axis</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>BUNIT</p></td>
+<td><p>physical units of the array values</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>RPIX_PRC</p></td>
+<td><p>Reference Pixel processing mode (0=no_px_correction,1=horiz_px_correction,2=vertical_px_correction)</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>GAIN</p></td>
+<td><p>Detector:Gain e- to ADU conversion factor, e.g. 1.5</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>EQUINOX</p></td>
+<td><p>Standard FK5 (years), e.g. 2000.</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>RADESYS</p></td>
+<td><p>Coordinate reference frame, e.g. FK5</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CRVAL1</p></td>
+<td><p>Right ascension at ref pixel</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRVAL2</p></td>
+<td><p>Declination at ref pixel</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CRPIX1</p></td>
+<td><p>Reference pixel x coordinate</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRPIX2</p></td>
+<td><p>Reference pixel y coordinate</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CTYPE1</p></td>
+<td><p>Coordinate 1 type</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CTYPE2</p></td>
+<td><p>Coordinate 2 type</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CUNIT1</p></td>
+<td><p>Axis 1 unit</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CUNIT2</p></td>
+<td><p>Axis 2 unit</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CD1_1</p></td>
+<td><p>Translation matrix element</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CD1_2</p></td>
+<td><p>Translation matrix element</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CD2_1</p></td>
+<td><p>Translation matrix element</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CD2_2</p></td>
+<td><p>Translation matrix element</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>PV1_0</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>PV1_1</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>PV1_2</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>PV1_4</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>PV1_5</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>PV1_6</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>PV1_7</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>PV1_8</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>PV1_9</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>PV1_10</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>PV2_0</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_1</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>PV2_2</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_4</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>PV2_5</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_6</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>PV2_7</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_8</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>PV2_9</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_10</p></td>
+<td><p>Projection distortion parameter</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>ASTIRMS1</p></td>
+<td><p>Astrom. dispersion RMS (intern., high S/N)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>ASTIRMS2</p></td>
+<td><p>Astrom. dispersion RMS (intern., high S/N)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>ASTRRMS1</p></td>
+<td><p>Astrom. dispersion RMS (ref., high S/N)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>ASTRRMS2</p></td>
+<td><p>Astrom. dispersion RMS (ref., high S/N)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>ZPAB</p></td>
+<td><p>zero point for conversion to AB magnitude</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>ZPABE</p></td>
+<td><p>error in ZPAB determination</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>ZPVEGA</p></td>
+<td><p>zero point for conversion to Vega magnitude</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>ZPVEGAE</p></td>
+<td><p>error in ZPVEGA determination</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>PHRELDT</p></td>
+<td><p>Correction factor for relative photometric calibration for detector</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>PHRELDTE</p></td>
+<td><p>Uncertainty in PHRELDT</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CRSNGALG</p></td>
+<td><p>Algorithm used in finding cosmic rays</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRMULALG</p></td>
+<td><p>Algorithm used in finding cosmic rays</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>DARKFILL</p></td>
+<td><p>Dark fill value in e-</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>NBADPIXT</p></td>
+<td><p>Number of bad pixels for detector</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NREJNL</p></td>
+<td><p>Number of high noise pixels not corrected for non-linearity</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NSATPIX</p></td>
+<td><p>Number of pixels flagged for saturation</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NDFILL</p></td>
+<td><p>Number of high noise pixels with filled dark values</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NCRPIXS</p></td>
+<td><p>Number of pixels masked as CR pixels in the single frame rejection</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NCRPIXM</p></td>
+<td><p>Number of pixels masked as CR pixels in the multi frame rejection</p></td>
+<td><p>integer</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="standard-deviation-layer">
+<h4>Standard Deviation layer<a class="headerlink" href="#standard-deviation-layer" title="Permalink to this heading">¶</a></h4>
+<p>The pixel value stored into the <code class="docutils literal notranslate"><span class="pre">DETxy.RMS</span></code> data layer is derived from a variance layer intenally used by NIR Pipeline tasks. It is initially instantiated by the <a class="reference external" href="https://gitlab.euclid-sgs.uk/PF-NIR/NIR_Init">NIR Init</a> task application according the formula 12 of <a class="reference external" href="https://www.jstor.org/stable/26659998">Kubik (2016)</a>  paper.</p>
+<p>The final variance layer value is the result of the calibration file contributions added during the application of <a class="reference internal" href="../nirintro.html#nirpipeline"><span class="std std-ref">NIR Pipeline</span></a> tasks.</p>
+</section>
+<section id="data-quality-layer">
+<h4>Data Quality layer<a class="headerlink" href="#data-quality-layer" title="Permalink to this heading">¶</a></h4>
+<p>The <code class="docutils literal notranslate"><span class="pre">DETxy.DQ</span></code> layer is a bit maks containing flags associated to each pixel during the pipeline execution.</p>
+<p>The first bit <cite>INVALID</cite> identifies pixels that are considered not to be used. It is activated by any pipeline task that identify a critical feature (i.e. bad pixels, cosmic hits and saturaded pixels).</p>
+<p>The single bitmask flag description is available in dedicated <a class="reference external" href="https://euclid.roe.ac.uk/projects/ousdci/wiki/NISPPFlag">wiki</a>  and  shown in  <a class="reference internal" href="#nir-bitmask-table"><span class="std std-numref">Fig. 19</span></a></p>
+<figure class="align-center" id="id7">
+<span id="nir-bitmask-table"></span><a class="reference internal image-reference" href="../../_images/NIR_DQ_bitmask_table.png"><img alt="../../_images/NIR_DQ_bitmask_table.png" src="../../_images/NIR_DQ_bitmask_table.png" style="width: 634.4000000000001px; height: 904.8000000000001px;" /></a>
+<figcaption>
+<p><span class="caption-number">Fig. 19 </span><span class="caption-text">: NIR Data Quality Bit value, flag name and description.</span><a class="headerlink" href="#id7" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+</section>
+</section>
+<section id="background-fits-file">
+<h3>Background FITS file<a class="headerlink" href="#background-fits-file" title="Permalink to this heading">¶</a></h3>
+<p>The Background FITS file contains the background value estimated from images by the <a class="reference external" href="https://gitlab.euclid-sgs.uk/PF-NIR/NIR_BackgroundEstimation">NIR Background estimation</a>  task.</p>
+<p>The FITS file structure mirrors the scientific file one with 49 layers: a primary header with main information and 3 layers (SCI, RMS and DQ) for each detector.</p>
+</section>
+<section id="psf-model-and-image-files">
+<h3>PSF model and image files<a class="headerlink" href="#psf-model-and-image-files" title="Permalink to this heading">¶</a></h3>
+<p>The <a class="reference external" href="https://gitlab.euclid-sgs.uk/PF-NIR/NIR_PointSpreadFunction">NIR PSF estimation</a> task estimates a PSF model from scientific images thanks a <a class="reference external" href="https://www.astromatic.net/software/psfex/">PSFEx</a> run.</p>
+<p>The software produces a <code class="docutils literal notranslate"><span class="pre">.psf</span></code> file containing model parameters and a <code class="docutils literal notranslate"><span class="pre">.fits</span></code> with an image of the PSF model. This last product is used by PF-MER.</p>
+</section>
+<section id="data-quality-parameters">
+<h3>Data Quality Parameters<a class="headerlink" href="#data-quality-parameters" title="Permalink to this heading">¶</a></h3>
+<p>The <code class="docutils literal notranslate"><span class="pre">Data.QualityParams</span></code> section provide a set of Quality Parameters derived from each of the files.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">Data.QualityParams.ScienceQualityParams</span></code> contains a set of statistical values (<em>min, max, mean, median  std</em> and <em>masked pixel fraction</em>) for the whole image and some Quality Parameters correlated to the astrometric and photometric calibration.
+For each detector are indeed provided the same set of statistics and the numbers of pixel flagged for each bit mask value.</p>
+<figure class="align-center" id="id8">
+<span id="nir-calibrated-frame-dqc"></span><a class="reference internal image-reference" href="../../_images/nirCalibratedFrameDqc.png"><img alt="../../_images/nirCalibratedFrameDqc.png" src="../../_images/nirCalibratedFrameDqc.png" style="width: 267.0px; height: 777.0px;" /></a>
+<figcaption>
+<p><span class="caption-number">Fig. 20 </span><span class="caption-text">: NIR scientific calibrated frame DQC</span><a class="headerlink" href="#id8" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<p>The <code class="docutils literal notranslate"><span class="pre">Data.QualityParams.BackgroundQualityParams</span></code> contains the set of statistical values for each detector. Despite the background image pixel value is in <code class="docutils literal notranslate"><span class="pre">[electron]</span></code>, the background detector statistical values are converted in <code class="docutils literal notranslate"><span class="pre">[Myr/sr]</span></code>.</p>
+<p><code class="docutils literal notranslate"><span class="pre">Data.QualityParams.PsfQualityParams</span></code> and <code class="docutils literal notranslate"><span class="pre">Data.QualityParams.PsfSingleQualityParams</span></code> contain some quality
+information on PSF as the FWHM measured on the 2 axes, the number of sources used for PSF measurement and the size
+of radius encicling energy.</p>
+<figure class="align-center" id="id9">
+<span id="nir-psf-dqc"></span><a class="reference internal image-reference" href="../../_images/nirDqcPSFList.png"><img alt="../../_images/nirDqcPSFList.png" src="../../_images/nirDqcPSFList.png" style="width: 352.2px; height: 446.4px;" /></a>
+<figcaption>
+<p><span class="caption-number">Fig. 21 </span><span class="caption-text">: NIR PSF DQC</span><a class="headerlink" href="#id9" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+</section>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../../index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">NIR Calibrated Frame</a><ul>
+<li><a class="reference internal" href="#data-product-name">Data product name</a></li>
+<li><a class="reference internal" href="#data-product-custodian">Data product custodian</a></li>
+<li><a class="reference internal" href="#name-of-the-schema-file">Name of the Schema File</a></li>
+<li><a class="reference internal" href="#last-edited-for-dpdd-version">Last Edited for DPDD Version</a></li>
+<li><a class="reference internal" href="#processing-elements-creating-updating-using-the-product">Processing Elements Creating / Updating / Using the Product</a></li>
+<li><a class="reference internal" href="#processing-function-using-the-products">Processing Function using the products</a></li>
+<li><a class="reference internal" href="#proposed-for-inclusion-in-eas-sas">Proposed for inclusion in EAS/SAS</a></li>
+<li><a class="reference internal" href="#data-product-elements">Data Product Elements</a></li>
+<li><a class="reference internal" href="#detailed-description-of-the-data-product">Detailed Description of the Data Product</a><ul>
+<li><a class="reference internal" href="#scientific-image-fits-file">Scientific image FITS file</a><ul>
+<li><a class="reference internal" href="#primary-layer">Primary layer</a></li>
+<li><a class="reference internal" href="#scientific-layer">Scientific layer</a></li>
+<li><a class="reference internal" href="#standard-deviation-layer">Standard Deviation layer</a></li>
+<li><a class="reference internal" href="#data-quality-layer">Data Quality layer</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#background-fits-file">Background FITS file</a></li>
+<li><a class="reference internal" href="#psf-model-and-image-files">PSF model and image files</a></li>
+<li><a class="reference internal" href="#data-quality-parameters">Data Quality Parameters</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="../nirintro.html"
+                          title="previous chapter">Introduction</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="nir_calibratedframecatalog.html"
+                          title="next chapter">NIR Calibrated Frame Catalog</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../../_sources/nirdpd/dpcards/nir_calibratedframe.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="nir_calibratedframecatalog.html" title="NIR Calibrated Frame Catalog"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="../nirintro.html" title="Introduction"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../nirindex.html" >NIR Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">NIR Calibrated Frame</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

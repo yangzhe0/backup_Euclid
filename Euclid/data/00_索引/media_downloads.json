@@ -1,0 +1,175 @@
+{
+  "generated_at": "2026-07-24T22:58:26+08:00",
+  "items": [
+    {
+      "name": "ESA_Euclid_mission_animation_source_1080p.mp4",
+      "url": "https://dlmultimedia.esa.int/download/public/videos/2023/01/026/orig-2301_026_AR_EN.mp4",
+      "kind": "video",
+      "note": "ESA mission animation, source MP4",
+      "relative_path": "data\\08_展项与传播素材\\ESA_Euclid_mission_animation_source_1080p.mp4",
+      "status": "existing",
+      "bytes": 71997774,
+      "sha256": "dd0b097dc9d004fe2dcf465172ab86c7ba96c428ca03553a25880ae434f8a9b6"
+    },
+    {
+      "name": "ESA_Euclid_mission_video_source.mp4",
+      "url": "https://dlmultimedia.esa.int/download/public/videos/2023/06/034/orig-2306_034_AR_EN.mp4",
+      "kind": "video",
+      "note": "ESA Euclid mission video, source MP4",
+      "relative_path": "data\\08_展项与传播素材\\ESA_Euclid_mission_video_source.mp4",
+      "status": "existing",
+      "bytes": 414521789,
+      "sha256": "92163aa640b243378adb5e0bbe764313d147a15f838c211a89603905600626cd"
+    },
+    {
+      "name": "ESA_Q2_planets_video.mp4",
+      "url": "https://dlmultimedia.esa.int/download/public/videos/2026/06/044/2606_044_AR_EN.mp4",
+      "kind": "video",
+      "note": "Q2 planets video, web-resolution MP4",
+      "relative_path": "data\\08_展项与传播素材\\ESA_Q2_planets_video.mp4",
+      "status": "existing",
+      "bytes": 77594624,
+      "sha256": "685c3d1a08eb189b3806d546355bb25a151efcb6602d5c743718663e312f1f78"
+    },
+    {
+      "name": "ESA_Q2_planets_video_source.mp4",
+      "url": "https://dlmultimedia.esa.int/download/public/videos/2026/06/044/orig-2606_044_AR_EN.mp4",
+      "kind": "video",
+      "note": "Q2 planets video, source-quality MP4",
+      "relative_path": "data\\08_展项与传播素材\\ESA_Q2_planets_video_source.mp4",
+      "status": "existing",
+      "bytes": 192937984,
+      "sha256": "b0964289f6ca9d09a11a7cf839c715711ea617afa0ef20c967086b1814ba2f5f"
+    },
+    {
+      "name": "ESA_Q2_galactic_bulge_full_27K22K.tif",
+      "url": "https://esamultimedia.esa.int/images/Science/EGBS-Full-27K22K_Black.tif",
+      "kind": "image",
+      "note": "27k x 22k full-resolution Euclid Galactic Bulge Survey mosaic",
+      "relative_path": "data\\08_展项与传播素材\\ESA_Q2_galactic_bulge_full_27K22K.tif",
+      "status": "existing",
+      "bytes": 332398592,
+      "sha256": "658f065b57296edb9d951f0d292c9419a250ae74a78995944bd943603a372276"
+    },
+    {
+      "name": "ESA_ERO_Perseus_8K8K.tif",
+      "url": "https://esamultimedia.esa.int/img/2023/11/Euclid-ERO-Perseus.8K8K.tif",
+      "kind": "image",
+      "note": "Euclid first image: Perseus cluster, 8k x 8k TIFF",
+      "relative_path": "data\\08_展项与传播素材\\ESA_ERO_Perseus_8K8K.tif",
+      "status": "downloaded",
+      "bytes": 144703488,
+      "sha256": "3eb5bb296494a32fcfd2b7e08fb1bc04d1f4141fa5c61b09257b609ca364f4e5"
+    },
+    {
+      "name": "ESA_ERO_Horsehead_8K8K.tif",
+      "url": "https://esamultimedia.esa.int/img/2023/11/Euclid-ERO-Horsehead.8K8K.tif",
+      "kind": "image",
+      "note": "Euclid first image: Horsehead Nebula, 8k x 8k TIFF",
+      "relative_path": "data\\08_展项与传播素材\\ESA_ERO_Horsehead_8K8K.tif",
+      "status": "downloaded",
+      "bytes": 269178138,
+      "sha256": "168c4811d7caef770e83082b4f62e212f2c42684eab544625495094d8fbc6f36"
+    },
+    {
+      "name": "ESA_ERO_IC342_8K8K.tif",
+      "url": "https://esamultimedia.esa.int/img/2023/11/Euclid-ERO-IC342.8K8K.v2.tif",
+      "kind": "image",
+      "note": "Euclid first image: spiral galaxy IC 342, 8k x 8k TIFF",
+      "relative_path": "data\\08_展项与传播素材\\ESA_ERO_IC342_8K8K.tif",
+      "status": "downloaded",
+      "bytes": 80740352,
+      "sha256": "7b136ffb0b09251fd5fc7b894a1ba85d780e4cb8dde876c1a85592c2a4a105b4"
+    },
+    {
+      "name": "ESA_ERO_NGC6822_8K8K.tif",
+      "url": "https://esamultimedia.esa.int/img/2023/11/Euclid-ERO-NGC6822.8K8K.v2.tif",
+      "kind": "image",
+      "note": "Euclid first image: irregular galaxy NGC 6822, 8k x 8k TIFF",
+      "relative_path": "data\\08_展项与传播素材\\ESA_ERO_NGC6822_8K8K.tif",
+      "status": "downloaded",
+      "bytes": 148897792,
+      "sha256": "bb3a5bccbaf9b73ec911598d168b6c818f8c25c96374945d7ebbf69eeb82ecbd"
+    },
+    {
+      "name": "ESA_ERO_NGC6397_8K8K.tif",
+      "url": "https://esamultimedia.esa.int/img/2023/11/Euclid-ERO-NGC6397.8K8K.v2.tif",
+      "kind": "image",
+      "note": "Euclid first image: globular cluster NGC 6397, 8k x 8k TIFF",
+      "relative_path": "data\\08_展项与传播素材\\ESA_ERO_NGC6397_8K8K.tif",
+      "status": "downloaded",
+      "bytes": 201949840,
+      "sha256": "5c93782719573cdcf28dba5f1a3d4b7ac413cf821e507a1b25a75bbe3c295f58"
+    },
+    {
+      "name": "ESA_ERO_Perseus_source_page.html",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2023/11/Euclid_s_view_of_the_Perseus_cluster_of_galaxies",
+      "kind": "licence_page",
+      "note": "ESA credit, description, technical details and licence for Perseus image",
+      "relative_path": "data\\08_展项与传播素材\\ESA_ERO_Perseus_source_page.html",
+      "status": "downloaded",
+      "bytes": 17442,
+      "sha256": "a4fb1f45f66b5d544ea8fdc3a2fd8fb9c2173012b147a743f2509b6ad8a63d19"
+    },
+    {
+      "name": "ESA_ERO_Horsehead_source_page.html",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2023/11/Euclid_s_view_of_the_Horsehead_Nebula",
+      "kind": "licence_page",
+      "note": "ESA credit, description, technical details and licence for Horsehead image",
+      "relative_path": "data\\08_展项与传播素材\\ESA_ERO_Horsehead_source_page.html",
+      "status": "downloaded",
+      "bytes": 17286,
+      "sha256": "2e2eb3be48d02b534d9bad179ffe911b300fe3f4d9cf0a7ab2e1ae12731829cd"
+    },
+    {
+      "name": "ESA_ERO_IC342_source_page.html",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2023/11/Euclid_s_view_of_spiral_galaxy_IC_342",
+      "kind": "licence_page",
+      "note": "ESA credit, description, technical details and licence for IC 342 image",
+      "relative_path": "data\\08_展项与传播素材\\ESA_ERO_IC342_source_page.html",
+      "status": "downloaded",
+      "bytes": 17086,
+      "sha256": "a27fe2494701acd5061c545f28c1968a097279a735d7ba2ead92e218fcb891d0"
+    },
+    {
+      "name": "ESA_ERO_NGC6822_source_page.html",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2023/11/Euclid_s_view_of_irregular_galaxy_NGC_6822",
+      "kind": "licence_page",
+      "note": "ESA credit, description, technical details and licence for NGC 6822 image",
+      "relative_path": "data\\08_展项与传播素材\\ESA_ERO_NGC6822_source_page.html",
+      "status": "downloaded",
+      "bytes": 16769,
+      "sha256": "e63b5d1eafbf8906d10998357f90aae8a7563395072891a8e7d17dcb7a89f023"
+    },
+    {
+      "name": "ESA_ERO_NGC6397_source_page.html",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2023/11/Euclid_s_view_of_globular_cluster_NGC_6397",
+      "kind": "licence_page",
+      "note": "ESA credit, description, technical details and licence for NGC 6397 image",
+      "relative_path": "data\\08_展项与传播素材\\ESA_ERO_NGC6397_source_page.html",
+      "status": "downloaded",
+      "bytes": 17196,
+      "sha256": "79aa120af6f95679d63807ed8f2e88604cd5f388f4af02bf6d3c3b20388ec86f"
+    },
+    {
+      "name": "Euclid_DataProducts.pdf",
+      "url": "https://eas.esac.esa.int/archive-help/attachments/DataProducts.pdf",
+      "kind": "document",
+      "note": "Euclid Archive System data-products reference",
+      "relative_path": "data\\04_数据产品与档案\\Euclid_DataProducts.pdf",
+      "status": "existing",
+      "bytes": 1302307,
+      "sha256": "fe72591bd3e8fa657a9f4314677286b79e0b697c1cfa5dae44c83a4c621125fd"
+    },
+    {
+      "name": "query_euclid.ipynb",
+      "url": "https://gist.githubusercontent.com/jfcrenshaw/14ddb008fdf668726abae54f4bc43dad/raw/query_euclid.ipynb",
+      "kind": "notebook",
+      "note": "Community example notebook for querying Euclid data",
+      "relative_path": "data\\10_工具与教程\\query_euclid.ipynb",
+      "status": "existing",
+      "bytes": 79225,
+      "sha256": "bfe8ea1ce0f8ed100ab730dfe4757b600892dfe243b925d9e03a56ad5355f5dc"
+    }
+  ]
+}

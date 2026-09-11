@@ -1,0 +1,1032 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>NISP Raw Frame Product &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/classic.css" />
+    
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/sphinx_highlight.js"></script>
+    
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="Vis Raw Frame Product" href="le1_visrawframe.html" />
+    <link rel="prev" title="Introduction" href="../le1intro.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="le1_visrawframe.html" title="Vis Raw Frame Product"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="../le1intro.html" title="Introduction"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../le1index.html" accesskey="U">LE1 Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">NISP Raw Frame Product</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="nisp-raw-frame-product">
+<span id="le1nisprawframe"></span><h1>NISP Raw Frame Product<a class="headerlink" href="#nisp-raw-frame-product" title="Permalink to this heading">¶</a></h1>
+<section id="data-product-name">
+<h2>Data Product Name<a class="headerlink" href="#data-product-name" title="Permalink to this heading">¶</a></h2>
+<p>DpdNispRawFrame</p>
+</section>
+<section id="data-product-custodian">
+<h2>Data Product Custodian<a class="headerlink" href="#data-product-custodian" title="Permalink to this heading">¶</a></h2>
+<p>LE1</p>
+</section>
+<section id="name-of-the-schema-file">
+<h2>Name of the Schema File<a class="headerlink" href="#name-of-the-schema-file" title="Permalink to this heading">¶</a></h2>
+<a href="https://gitlab.euclid-sgs.uk/ST-DM/ST_DataModel/-/blob/10.0.4/ST_DM_Schema/auxdir/ST_DM_Schema/dpd/le1/euc-le1-NispRawFrame.xsd" target="_blank">euc-le1-NispRawFrame.xsd</a></section>
+<section id="last-edited-for-dpdd-version">
+<h2>Last Edited for DPDD Version<a class="headerlink" href="#last-edited-for-dpdd-version" title="Permalink to this heading">¶</a></h2>
+<p>1.1</p>
+</section>
+<section id="processing-elements-creating-updating-using-the-product">
+<h2>Processing Elements Creating / Updating / Using the Product<a class="headerlink" href="#processing-elements-creating-updating-using-the-product" title="Permalink to this heading">¶</a></h2>
+<p><strong>Creators:</strong></p>
+<ul class="simple">
+<li><p>LE1 NISP Processor</p></li>
+</ul>
+<p><strong>Consumers:</strong></p>
+<ul class="simple">
+<li><p>NIR, SIR, SOC AUX Processor, SOC QLA, IODA</p></li>
+</ul>
+</section>
+<section id="processing-function-using-the-products">
+<h2>Processing Function using the products<a class="headerlink" href="#processing-function-using-the-products" title="Permalink to this heading">¶</a></h2>
+<p>LE1</p>
+</section>
+<section id="data-product-elements">
+<h2>Data Product Elements<a class="headerlink" href="#data-product-elements" title="Permalink to this heading">¶</a></h2>
+<dl class="field-list simple">
+<dt class="field-odd">Header<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type sys:genericHeader</p>
+</dd>
+<dt class="field-even">Data<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type le1nisp:nispRawFrame</p>
+</dd>
+<dt class="field-odd">QualityFlags<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type dqc:sqfPlaceHolder</p>
+</dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type ppr:genericKeyValueParameters</p>
+</dd>
+</dl>
+</section>
+<section id="detailed-description-of-the-data-product">
+<h2>Detailed Description of the Data Product<a class="headerlink" href="#detailed-description-of-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>A NISP raw exposure provides calibration, engineering and scientific exposures
+acquired by the NISP instrument, together with the associated metadata, for each
+supported exposure configuration mode.</p>
+<p>The following table summarizes the NISP instrument exposure configurations and
+the corresponding raw data sections available in the files produced by the
+on-board Data Processing Unit (DPU):</p>
+<figure class="align-center" id="id1">
+<span id="nisp-exposure-configurations"></span><a class="reference internal image-reference" href="../../_images/NISP_Exposure_Configurations.png"><img alt="../../_images/NISP_Exposure_Configurations.png" src="../../_images/NISP_Exposure_Configurations.png" style="width: 990.4999999999999px; height: 472.49999999999994px;" /></a>
+<figcaption>
+<p><span class="caption-number">Fig. 3 </span><span class="caption-text">: NISP exposure configurations and corresponding data sections</span><a class="headerlink" href="#id1" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<p>Depending on the exposure configuration, three types of FITS files can be
+produced and referenced by a single DpdNispRawFrame data product:</p>
+<ol class="arabic simple">
+<li><p><em>NISP frame</em>: it is a sngle multi-extension FITS file, with FitsFormat id =
+“le1.nispRawImage”, containing two extensions per detector; one extension is
+an image containing the detector scientific data, while a second extension
+provides the detector Chi2 data. Hence the file can contain up to 32
+extensions. The Chi2 data content depends on the instrument channel: for
+photometric exposures, it provides a quality value {0,1} computed on-board,
+while for the spectroscopic channel it includes the full Chi2 value (8-bit
+integer).</p></li>
+<li><p><em>HK raw data</em>: it is a single multi-extension FITS file, with FitsFormad id =
+“le1.nispHkRaw”, which includes housekeeping information extrated from the
+raw DPU file, including digital telemetry, raw lines for each detector,
+analog telemetry, error buffer and history data (see the NISP Instrument
+Flight User Manual Document, section 14.1).</p></li>
+<li><p><em>Engineering exposures</em>: it is a list of FITS files, with FitsFormat id =
+“le1.nispEngExposure”. Each file includes one or more image HDUs. The meaning
+and structure of these images depend on the specific engineering mode (raw or
+debug) configured for the exposure acquisition.</p></li>
+</ol>
+<section id="nisp-frame-fits-format">
+<h3>NISP Frame FITS format<a class="headerlink" href="#nisp-frame-fits-format" title="Permalink to this heading">¶</a></h3>
+<p>Each NISP exposure is provided as one multi-extension FITS (MEF) file. In
+particular, the file contains two extensions per detector: one extension for the
+detector scientific data, and one extension for the detector Chi2 data (quality
+factor). Depending on the number of detectors acquired, the file can contain up
+to 32 extensions. Tipically, the engineering model of the instrument only has
+few detectors connected, while the flight model provides all 16 detectors.</p>
+<p>The detectors numbering and location on the NISP Detector System Assembly is
+shown in <a class="reference internal" href="#nisp-detector-position-ids"><span class="std std-numref">Fig. 4</span></a> below</p>
+<figure class="align-center" id="id2">
+<span id="nisp-detector-position-ids"></span><a class="reference internal image-reference" href="../../_images/NISP_detector_position_ids.png"><img alt="../../_images/NISP_detector_position_ids.png" src="../../_images/NISP_detector_position_ids.png" style="width: 474.59999999999997px; height: 593.5999999999999px;" /></a>
+<figcaption>
+<p><span class="caption-number">Fig. 4 </span><span class="caption-text">: NISP Detector System Assembly: detectors position and ID</span><a class="headerlink" href="#id2" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<p>Within each Sensor Chip Array (SCA), the pixel (0,0) is located on the upper
+left corner when seeing the front side of the SCA with their wire bounding
+located on top. Consequently, pixel (0,0) is located:</p>
+<ul class="simple">
+<li><p>on the upper left corner in the detectors:</p>
+<ul>
+<li><p>#11, #12, #13, #14</p></li>
+<li><p>#21, #22, #23, #24</p></li>
+</ul>
+</li>
+<li><p>on the lower right corner in detectors:</p>
+<ul>
+<li><p>#31, #32, #33, #34</p></li>
+<li><p>#41, #42, #43, #44</p></li>
+</ul>
+</li>
+</ul>
+<p>This is shown in <a class="reference internal" href="#nisp-sca-pixel-layout"><span class="std std-numref">Fig. 5</span></a></p>
+<figure class="align-center" id="id3">
+<span id="nisp-sca-pixel-layout"></span><a class="reference internal image-reference" href="../../_images/NISP_SCA_pixel_layout.png"><img alt="../../_images/NISP_SCA_pixel_layout.png" src="../../_images/NISP_SCA_pixel_layout.png" style="width: 1122.1px; height: 379.4px;" /></a>
+<figcaption>
+<p><span class="caption-number">Fig. 5 </span><span class="caption-text">: Pixel layout of the different SCAs</span><a class="headerlink" href="#id3" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<p>Each SCA contains both reference pixels and science pixels. Reference pixels are
+located all around the detector. The science pixels are located in the central
+window:</p>
+<p class="centered">
+<strong>(xcorner, ycorner, xsize, ysize) = (3, 3, 2040, 2040)</strong></p><section id="data-encoding">
+<h4>Data encoding<a class="headerlink" href="#data-encoding" title="Permalink to this heading">¶</a></h4>
+<p>For each detector:</p>
+<ul class="simple">
+<li><p>pixels in the scientific extension are in units of ADU, 16-bit unsigned
+integer.</p></li>
+<li><p>pixels in the Chi2 extension only provides a single bit of information for the
+photometric observations, and an integer value for the spectroscopic
+observations. In both cases the values are stored as an 8-bit unsigned
+integer.</p></li>
+</ul>
+<p><strong>Primary header</strong></p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>PRIMARY</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="82"><p>Keywords</p></td>
+<td><p>FITS_DEF</p></td>
+<td><p>FITS definition name</p></td>
+<td><p>string = le1.nispRawImage</p></td>
+</tr>
+<tr class="row-even"><td><p>FITS_VER</p></td>
+<td><p>FITS definition version</p></td>
+<td><p>string = 1.0</p></td>
+</tr>
+<tr class="row-odd"><td><p>TELESCOP</p></td>
+<td></td>
+<td><p>string = Euclid</p></td>
+</tr>
+<tr class="row-even"><td><p>INSTRUME</p></td>
+<td><p>or NISPsim for simulations</p></td>
+<td><p>string = NISP</p></td>
+</tr>
+<tr class="row-odd"><td><p>VERSION</p></td>
+<td><p>Data Release version</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>DATE</p></td>
+<td><p>UT date when this file was created</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>ORIGIN</p></td>
+<td><p>FITS file originator</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>OBASW</p></td>
+<td><p>On board application software version (NISP DPU SW version)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>SOFTVERS</p></td>
+<td><p>Version of the processing function</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>AUX_VERS</p></td>
+<td><p>Version of the AUX Processor</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>OBT_STA1</p></td>
+<td><p>Integer, number of seconds of OBT (START_TIME)</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>OBT_STA2</p></td>
+<td><p>Integer, number of microseconds of OBT (START_TIME)</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>DATE-OBS</p></td>
+<td><p>UTC Date of observation (start), e.g. ‘2014-03-15T09:30:09.313’</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>MJD-OBS</p></td>
+<td><p>MJD start time, e.g. 56731.39594113</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>DATE_AUX</p></td>
+<td><p>ISO-format timestamp when AUX Processor has added additional metadata</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>IMG_CAT</p></td>
+<td><p>DP category (SCIENCE, CALIB, …)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>IMG_T1</p></td>
+<td><p>DP type (OBJ, SRD, DARK, …)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>IMG_T2</p></td>
+<td><p>DP type (LAMP, SKY, …)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>OBSTYPE</p></td>
+<td><p>DP technique (IMAGE, SPECTROIMAGE)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>OBSMODE</p></td>
+<td><p>Observation Mode (WIDE, DEEP, CALIBRATION)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>READMODE</p></td>
+<td><p>Readout Mode Method: (Multiaccum, UpTheRamp, FowlerSamples)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>NR</p></td>
+<td><p>MACC Number of reads</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NG</p></td>
+<td><p>MACC Number of Groups</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>ND</p></td>
+<td><p>MACC Number of drops</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>FRTIME</p></td>
+<td><p>Exposure time in seconds for single readout sample. Default value =1.45408 sec</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>LINETIME</p></td>
+<td><p>Time in seconds to read a single line of 2048 pixels. Default value = 710E-6</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXPTIME</p></td>
+<td><p>Effective integration time in seconds, e.g. 60.0005</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>ELAPTIME</p></td>
+<td><p>Elapsed time of the observation in seconds</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>RA</p></td>
+<td><p>Commanded FPA pointing right ascension (deg)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>DEC</p></td>
+<td><p>Commanded FPA pointing declination (deg)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>PA</p></td>
+<td><p>Position angle (deg). The rotation of the FPA about the line of sight, east of north</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>EQUINOX</p></td>
+<td><p>Standard FK5 (years), e.g. 2000.</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>RADECSYS</p></td>
+<td><p>Coordinate reference frame, e.g. ‘FK5’</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>ELONG</p></td>
+<td><p>Ecliptic longitude of the commanded attitude</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>ELAT</p></td>
+<td><p>Ecliptic latitude of the commanded attitude</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>POS</p></td>
+<td><p>Position Angle of the commanded attitude</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>SAA</p></td>
+<td><p>Solar Aspect Angle of the commanded attitude</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>ALPHA</p></td>
+<td><p>Solar Alpha angle, in degrees, at the start of the exposure (commanded)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>BETA</p></td>
+<td><p>Solar Alpha angle, in degrees, at the start of the exposure (commanded)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>PLAN_ID</p></td>
+<td><p>[0:1] SOC Planning ID</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>PATCH_ID</p></td>
+<td><p>Patch ID</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>OBS_ID</p></td>
+<td><p>Observation ID, e.g. 1</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>DITHOBS</p></td>
+<td><p>Number sequence of dithering, e.g. 1</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>PTGID</p></td>
+<td><p>Integer number defining exposure inside observation</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>CALBLKID</p></td>
+<td><p>Calibration Block ID</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>EXPNUM</p></td>
+<td><p>Internal integer counter for single images</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TOTEXP</p></td>
+<td><p>Total number of Exposures in specific pointing</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>FWA_POS</p></td>
+<td><p>FWA position (J,H,Y,OPEN,CLOSED, HOMECHECK)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>FWA_ANG</p></td>
+<td><p>Commanded Filter Wheel Angle in the range [0,360[</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>FWA_REF</p></td>
+<td><p>Filter Wheel Angle Reference position to compute angle</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>GWA_POS</p></td>
+<td><p>GWA position (RGS270,RGS000,RGS180,BGS000,OPEN, HOMECHECK)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>GWA_ANG</p></td>
+<td><p>Commanded Grism Angle in the range [0,360[</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>GWA_REF</p></td>
+<td><p>Grism Wheel Angle Reference position to compute angle</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>GWA_TILT</p></td>
+<td><p>Commanded Grism Tilt Angle</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>KEYS_CNF</p></td>
+<td><p>Keys configuration. Derived from EXP_CNF. Enumerative</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>INST_CNF</p></td>
+<td><p>Instrument configuration. Derived from EXP_CNF. Enumerative</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CU_STATE</p></td>
+<td><p>NI-CU state: ON=1,OFF=0</p></td>
+<td><p>logical</p></td>
+</tr>
+<tr class="row-even"><td><p>LED_ID</p></td>
+<td><p>LED ID (A,B,C,D,E,U), from HK TM</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>LED_INT</p></td>
+<td><p>LED Intensity [mA]</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>LED_PWM</p></td>
+<td><p>LED PWM Duty Cycle (pct.)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_ID</p></td>
+<td><p>LED Flux ID</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>ACQ_CNT</p></td>
+<td><p>Acquisition Counter from raw header</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXP_CNF</p></td>
+<td><p>[5]: Exposure configuration mode</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>T_RESETS</p></td>
+<td><p>[8]: Current Ramp total Reset Frames</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>T_DROPL1</p></td>
+<td><p>[10]: Current Ramp total Post Reset Drop Lines</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>T_DROPL2</p></td>
+<td><p>[12:13]: PostRead DropLines</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>S_OFFSET</p></td>
+<td><p>[55]: Signal Offset</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>S_FACTOR</p></td>
+<td><p>[56]: Signal Scaling Factor</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>RPIXPRC1</p></td>
+<td><p>DPU1 Reference Pixel proc mode</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>RPIXPRC2</p></td>
+<td><p>DPU2 Reference Pixel proc mode</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>NIST0385</p></td>
+<td><p>LED Status (ON/OFF, 1 bit per LED)</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NIST0642</p></td>
+<td><p>CU ASW - DPU1 ASW Processing Mode, from HK TM</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NIST4738</p></td>
+<td><p>CU ASW - DPU2 ASW Processing Mode, from HK TM</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NIST0485</p></td>
+<td><p>LED A voltage [V], from HK TM</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>NIST0486</p></td>
+<td><p>LED B voltage [V], from HK TM</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>NIST0487</p></td>
+<td><p>LED C voltage [V], from HK TM</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>NIST0488</p></td>
+<td><p>LED D voltage [V], from HK TM</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>NIST0489</p></td>
+<td><p>LED E voltage [V], from HK TM</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>WCCT3290</p></td>
+<td><p>Nominal ICU voltage from S/C HK</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>WCCT3291</p></td>
+<td><p>Nominal ICU current from S/C HK</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>WCCT3316</p></td>
+<td><p>Redundant ICU voltage from S/C HK</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>WCCT3317</p></td>
+<td><p>Redundant ICU current from S/C HK</p></td>
+<td><p>double</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Extensions</strong></p>
+<p>For each NISP detector, two HDUs are provided: a science “layer”,
+containing the pixel data, and a data quality layer that, for the photometric
+data, will just contain 1 bit of information per pixel, reporting the cosmic-ray
+hits detected on-board.</p>
+<p><em>Science layer</em>:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>SCI.n</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="23"><p>Keywords</p></td>
+<td><p>EXTNAME</p></td>
+<td><p>e.g. ‘DET13.SCI’, meaning Detector ‘11’ Science data</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>DET_ID</p></td>
+<td><p>Detector ID, e.g. ‘13’</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>SCEINDEX</p></td>
+<td><p>SCE ID from raw header</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>SCA_ID</p></td>
+<td><p>SCA full name given by NASA</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRVAL1</p></td>
+<td><p>Right ascension at ref pixel</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CRVAL2</p></td>
+<td><p>Declination at ref pixel</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRPIX1</p></td>
+<td><p>Reference pixel x coordinate</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CRPIX2</p></td>
+<td><p>Reference pixel y coordinate</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CTYPE1</p></td>
+<td><p>Coordinamte 1 type</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CTYPE2</p></td>
+<td><p>Coordinamte 2 type</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CUNIT1</p></td>
+<td><p>Physical units of CRVAL1</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CUNIT2</p></td>
+<td><p>Physical units of CRVAL2</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CD1_1</p></td>
+<td><p>Translation matrix element</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CD1_2</p></td>
+<td><p>Translation matrix element</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CD2_1</p></td>
+<td><p>Translation matrix element</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CD2_2</p></td>
+<td><p>Translation matrix element</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>BUNIT</p></td>
+<td><p>Pixel data unit, e.g. ‘ADU’</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>RON_DET</p></td>
+<td><p>[40]: Detector ReadOutNoise in Proc Param Table</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>GAIN_DET</p></td>
+<td><p>[41]: Detector GainFactor in Proc Param Table</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>DTEXPNUM</p></td>
+<td><p>[50] N. of ktc_exp cycles or sce_exp frames</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>DPU_ID</p></td>
+<td><p>[51a] DPU ID</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>MASTER</p></td>
+<td><p>[51b] Master DPU</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>CMPRTSCI</p></td>
+<td><p>Detector image compression ratio obtained on-board</p></td>
+<td><p>double</p></td>
+</tr>
+</tbody>
+</table>
+<p><em>Quality layer</em>:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>CHI2.n</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="3"><p>Keywords</p></td>
+<td><p>EXTNAME</p></td>
+<td><p>e.g. ‘DET11.DQ or DET11.CHI2’, meaning Detector ‘11’, with chi2 data (boolean value or full slope)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>DET_ID</p></td>
+<td><p>Detector ID, e.g. ‘13’</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CMPRTX2</p></td>
+<td><p>CHI2 compression ratio obtained on-board</p></td>
+<td><p>double</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="nisp-hk-raw-data-fits-format">
+<h3>NISP HK raw data FITS format<a class="headerlink" href="#nisp-hk-raw-data-fits-format" title="Permalink to this heading">¶</a></h3>
+<p>The HK (HouseKeeping) raw file provides auxiliary information for a given
+exposure. It is a multi-extension FITS file with a group of HDUs per
+detector. It provides data coming from several sections of the DPU file:</p>
+<ul class="simple">
+<li><p>digital telemetry parameters</p></li>
+<li><p>analog telemetry parameters</p></li>
+<li><p>raw lines</p></li>
+<li><p>history buffer (i.e. a set of samples for one selected analog parameter)</p></li>
+<li><p>error buffer</p></li>
+</ul>
+<p><strong>Primary header</strong></p>
+<p>The primary header contains digital telemetry parameters with values shared by all detectors:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>PRIMARY</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="48"><p>Keywords</p></td>
+<td><p>FITS_DEF</p></td>
+<td><p>FITS definition name</p></td>
+<td><p>string = le1.nispHkRaw</p></td>
+</tr>
+<tr class="row-even"><td><p>FITS_VER</p></td>
+<td><p>FITS definition version</p></td>
+<td><p>string = 1.0</p></td>
+</tr>
+<tr class="row-odd"><td><p>TELESCOP</p></td>
+<td></td>
+<td><p>string = Euclid</p></td>
+</tr>
+<tr class="row-even"><td><p>INSTRUME</p></td>
+<td><p>or NISPsim for simulations</p></td>
+<td><p>string = NISP</p></td>
+</tr>
+<tr class="row-odd"><td><p>VERSION</p></td>
+<td><p>Data Release version</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>DATE</p></td>
+<td><p>UT date when this file was created</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>ORIGIN</p></td>
+<td><p>FITS file originator</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>OBASW</p></td>
+<td><p>On board application software version (NISP DPU SW version)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>SOFTVERS</p></td>
+<td><p>Version of the processing function</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>AUX_VERS</p></td>
+<td><p>Version of the AUX Processor</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>OBT_STA1</p></td>
+<td><p>Integer, number of seconds of OBT (START_TIME)</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>OBT_STA2</p></td>
+<td><p>Integer, number of microseconds of OBT (START_TIME)</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>PLAN_ID</p></td>
+<td><p>[0:1]: SOC Planning ID</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>OBT1</p></td>
+<td><p>[2]: ACQ Start Gros Seconds</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>OBT2</p></td>
+<td><p>[3]: ACS Start Seconds</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>OBT3</p></td>
+<td><p>[4]: ACQ Start subseconds</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXP_CNF</p></td>
+<td><p>[5]: Exposure configuration mode</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>T_RESETS</p></td>
+<td><p>[8]: Current Ramp total Reset Frames</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>T_READS</p></td>
+<td><p>[9]: Current Ramp total Read Frames</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>T_DROPL1</p></td>
+<td><p>[10]: Current Ramp total Post Reset Drop Lines</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>T_GROUPS</p></td>
+<td><p>[11]: Acquisition Groups</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>T_DROPL2</p></td>
+<td><p>[12:13]: PostRead DropLines</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>RESETS</p></td>
+<td><p>[14]: Current Reset Frame counter</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>READS</p></td>
+<td><p>[15]: Current Read Frame counter</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>DROPL1</p></td>
+<td><p>[16]: Current Post Reset Drop Lines counter</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>CGROUPS</p></td>
+<td><p>[17]: Current Groups Counter</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>DROPL2</p></td>
+<td><p>[18:19]: CurRamp PostRead DropLines</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>MODESTAT</p></td>
+<td><p>[23]: ModeStatus</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>RAMPSTAT</p></td>
+<td><p>[24]: RampStatus  Digital TLM [35:39] are reserved and not used yet</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>CMP_BLKS</p></td>
+<td><p>[44]: Used Compr. Block Size</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>CMPFSBIT</p></td>
+<td><p>[45]: Used Compr. Fund. Seq. Par1</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>CMPFSMAX</p></td>
+<td><p>[46]: Used Compr. Fund. Seq. Par2</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TMTAGDEL</p></td>
+<td><p>[47]: Time Tag Delay  Digital TLM [48:49] are reserved and not used yet</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>S_OFFSET</p></td>
+<td><p>[55]: Signal Offset</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>S_FACTOR</p></td>
+<td><p>[56]: Signal Scaling Factor</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TLMHISTP</p></td>
+<td><p>[63]: History Parameter index (from ASW)</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NIST0385</p></td>
+<td><p>LED Status (ON/OFF, 1 bit per LED)</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NIST0642</p></td>
+<td><p>CU ASW - DPU1 ASW Processing Mode, from HK TM</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NIST4738</p></td>
+<td><p>CU ASW - DPU2 ASW Processing Mode, from HK TM</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NIST0485</p></td>
+<td><p>LED A voltage [V], from HK TM</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>NIST0486</p></td>
+<td><p>LED B voltage [V], from HK TM</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>NIST0487</p></td>
+<td><p>LED C voltage [V], from HK TM</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>NIST0488</p></td>
+<td><p>LED D voltage [V], from HK TM</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>NIST0489</p></td>
+<td><p>LED E voltage [V], from HK TM</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>WCCT3290</p></td>
+<td><p>Nominal ICU voltage from S/C HK</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>WCCT3291</p></td>
+<td><p>Nominal ICU current from S/C HK</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>WCCT3316</p></td>
+<td><p>Redundant ICU voltage from S/C HK</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>WCCT3317</p></td>
+<td><p>Redundant ICU current from S/C HK</p></td>
+<td><p>double</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Extensions</strong></p>
+<p>For each detector, a group of 3 HDUs are provided. The first HDU, named
+DET&lt;XX&gt;.RAW is a binary table that includes:</p>
+<ul class="simple">
+<li><p>a header containing digital telemetry parameters specific for the detector and
+analog telemetry parameters;</p></li>
+<li><p>a table providing a full MACC ramp (excluding drop frames) for few selected
+lines of the detector. Each raw line is an entire detector row (i.e. 2048
+pixels), and it is saved for each frame in the multi-accumulation readout. The
+corresponding FITS table contains a total of (Number of raw lines) * (Group
+Counter) * (Frame per Group) entries.</p>
+</li>
+</ul>
+<p>The second HDU of the group, named DET&lt;XX&gt;.ERR, contains the readout
+frames/lines errors (1024 bytes) retrieved from the DCU x the maximum number of
+groups in the MACC acquisition. It is stored as an image HDU of size (n. groups,
+1024).</p>
+<p>The third HDU, named DET&lt;XX&gt;.HIST, contains the complete history, recorded frame
+by frame (32 words x number of groups), of a selected parameter (whose ID is in
+parameter 63 of the Digital Telemetry list), as programmed in DCU_SRLO command.</p>
+</section>
+<section id="engineering-exposure-fits-format">
+<h3>Engineering exposure FITS format<a class="headerlink" href="#engineering-exposure-fits-format" title="Permalink to this heading">¶</a></h3>
+<p>The Engineering exposure FITS files stores the detector frames acquired with two
+engineering modes of the NISP Instrument:</p>
+<ul class="simple">
+<li><p><strong>Engineering debug mode</strong>: this mode allows to download to ground, in addition to
+the standard frame transmission, all the un-compressed groups of the exposure
+for a subset (up to 2%) of pixels for <em>all detectors</em>;</p></li>
+<li><p><strong>Engineering raw mode</strong>: this mode allows to store and transfer all
+un-processed group frames of one full detector plus the result of the
+processing (final signals and QF). Therefore, this mode can be applied to two
+detectors at a time (one detector per DPU), due to the bandwith limits.</p></li>
+</ul>
+<p>The use of the Engineering exposurse FITS files depends on the engineering mode used:</p>
+<ul class="simple">
+<li><p>for the Engineering debug mode, the LE1 NISP Processor outputs a single
+Engineering exposure FITS file with a number of HDUs equal to the number of
+detectors. Each HDU, named DET&lt;XX&gt;.ENG, is an image HDU with size (number of
+selected pixels, number of groups);</p></li>
+<li><p>for the Engineering raw mode, the LE1 NISP Processor outputs one Engineering
+exposure FITS file per detector (up to 2 detectors in this mode). Each file
+has a number of Image HDUs equal to the number of groups in the MACC
+acquisition, named DET&lt;XX&gt;.GROUP&lt;N&gt;.ENG. Each image has the nomianl NISP
+detector size, i.e. (2048x2048) since it provides the unprocessed detector
+frame for each group of the MACC acquisition.</p></li>
+</ul>
+<p>The primary header mostly replicates the header of the NISP Frame FITS format
+and analogously, the extension headers mostly replicate the detector headers.</p>
+</section>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../../index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">NISP Raw Frame Product</a><ul>
+<li><a class="reference internal" href="#data-product-name">Data Product Name</a></li>
+<li><a class="reference internal" href="#data-product-custodian">Data Product Custodian</a></li>
+<li><a class="reference internal" href="#name-of-the-schema-file">Name of the Schema File</a></li>
+<li><a class="reference internal" href="#last-edited-for-dpdd-version">Last Edited for DPDD Version</a></li>
+<li><a class="reference internal" href="#processing-elements-creating-updating-using-the-product">Processing Elements Creating / Updating / Using the Product</a></li>
+<li><a class="reference internal" href="#processing-function-using-the-products">Processing Function using the products</a></li>
+<li><a class="reference internal" href="#data-product-elements">Data Product Elements</a></li>
+<li><a class="reference internal" href="#detailed-description-of-the-data-product">Detailed Description of the Data Product</a><ul>
+<li><a class="reference internal" href="#nisp-frame-fits-format">NISP Frame FITS format</a><ul>
+<li><a class="reference internal" href="#data-encoding">Data encoding</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#nisp-hk-raw-data-fits-format">NISP HK raw data FITS format</a></li>
+<li><a class="reference internal" href="#engineering-exposure-fits-format">Engineering exposure FITS format</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="../le1intro.html"
+                          title="previous chapter">Introduction</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="le1_visrawframe.html"
+                          title="next chapter">Vis Raw Frame Product</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../../_sources/le1dpd/dpcards/le1_nisprawframe.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="le1_visrawframe.html" title="Vis Raw Frame Product"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="../le1intro.html" title="Introduction"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../le1index.html" >LE1 Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">NISP Raw Frame Product</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

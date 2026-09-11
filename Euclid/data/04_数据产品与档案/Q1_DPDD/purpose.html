@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>Purpose and scope &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="_static/classic.css" />
+    
+    <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
+    <script src="_static/jquery.js"></script>
+    <script src="_static/underscore.js"></script>
+    <script src="_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="_static/doctools.js"></script>
+    <script src="_static/sphinx_highlight.js"></script>
+    
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Related documents" href="related.html" />
+    <link rel="prev" title="Data Product Description Document - Q1 Data Release" href="frontpage.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="related.html" title="Related documents"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="frontpage.html" title="Data Product Description Document - Q1 Data Release"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Purpose and scope</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="purpose-and-scope">
+<span id="purposescope"></span><h1>Purpose and scope<a class="headerlink" href="#purpose-and-scope" title="Permalink to this heading">¶</a></h1>
+<section id="purpose">
+<h2>Purpose<a class="headerlink" href="#purpose" title="Permalink to this heading">¶</a></h2>
+<p>This is the Data Product Description Document. It aims at providing a comprehensive list of all the data products that are created and manipulated in the context of the Science Ground Segment data processing pipeline (or “SGS pipeline” in short), accompanying this list with information on the data products themselves.</p>
+<p>In the present context a Data Product, or product, is a complex data structure that may contain different type of values, keyword-based information, and/or meta-data. While no strict definition of a product can really be made, these are defined by the developers of the processing function, and they are the basic objects that the <a class="reference internal" href="acronyms.html#term-EAS"><span class="xref std std-term">EAS</span></a> will handle, store and reference.</p>
+<p>The <a class="reference internal" href="acronyms.html#term-DPDD"><span class="xref std std-term">DPDD</span></a> should be viewed as an encyclopedia of Euclid products. There is one single entry per products, and the products are grouped by the <a class="reference internal" href="acronyms.html#term-PF"><span class="xref std std-term">PF</span></a> that produces them. We envisioned two ways to use the DPDD:</p>
+<ul class="simple">
+<li><p>As an encyclopdedia, where a user will find a product in the <a class="reference internal" href="acronyms.html#term-EAS"><span class="xref std std-term">EAS</span></a> and look for informations about it in the <a class="reference internal" href="acronyms.html#term-DPDD"><span class="xref std std-term">DPDD</span></a></p></li>
+<li><p>As a manual where the user will browse through the products of a given PF to determine which best suits he needs for his research.</p></li>
+</ul>
+<p>Historically, this document was first used as a support for the developpers of the <a class="reference internal" href="acronyms.html#term-SGS"><span class="xref std std-term">SGS</span></a> pipeline to understand the products coming from the other <a class="reference internal" href="acronyms.html#term-PF"><span class="xref std std-term">PF</span></a> that they are using in their own PF. It is also now used as a reference documents about roducts for the general science users of Euclid. While developpers work on the <a class="reference internal" href="acronyms.html#term-DPS"><span class="xref std std-term">DPS</span></a>, science users are accessing the archive through the <a class="reference internal" href="acronyms.html#term-SAS"><span class="xref std std-term">SAS</span></a>. The <a class="reference internal" href="acronyms.html#term-SAS"><span class="xref std std-term">SAS</span></a> only contains a subset of the profusion of data products generated by the <a class="reference internal" href="acronyms.html#term-SGS"><span class="xref std std-term">SGS</span></a>. Moreover, these products are often stripped of a lot of their metadata, only keeping the core FITS tables or images. Nevertheless, the DPDD is supposed to be comprehensive, so all bits of a product should be documented here, especially if they are in the SAS. Also, if users belive some products not included in the <a class="reference internal" href="acronyms.html#term-SAS"><span class="xref std std-term">SAS</span></a> should be distributed, please let the SGS scientist know so their inclusion can be discussed with ESA in future releases of the SAS.</p>
+<p>DPDD is a companion document to the SGS Common Data Model, a software component that defines the structure of the data products used by the SGS Pipeline.</p>
+</section>
+<section id="scope">
+<h2>Scope<a class="headerlink" href="#scope" title="Permalink to this heading">¶</a></h2>
+<p>This version of the <a class="reference internal" href="acronyms.html#term-DPDD"><span class="xref std std-term">DPDD</span></a> is to accompgny the Q1 public data release. It lists the products served by <a class="reference internal" href="acronyms.html#term-SAS"><span class="xref std std-term">SAS</span></a>.</p>
+<p>For each product, we provide a detailed description of the product’s content, to allow in-depth understanding of the product content, as well as information on where the product is created, and where it is going to be used. We present this in the form of data product “cards”, that standardize the organization of the information.</p>
+<p>As will be evident in browsing this document, there is a large number of data products created and handled by the SGS pipeline. This is expected for such a deep processing system. Given that the development of the pipeline is distributed (i.e. the different Processing Functions are developed by independent groups of scientists and developers), there is an intrinsic heterogeneity in the system. The Euclid Consortium as it is built does not have the mean to fully control this heterogeneity (by providing for instance centralized development of given classes of data products), however we have put in place some measures to try an maintain it to an acceptable level.</p>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Purpose and scope</a><ul>
+<li><a class="reference internal" href="#purpose">Purpose</a></li>
+<li><a class="reference internal" href="#scope">Scope</a></li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="frontpage.html"
+                          title="previous chapter">Data Product Description Document - Q1 Data Release</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="related.html"
+                          title="next chapter">Related documents</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="_sources/purpose.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="related.html" title="Related documents"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="frontpage.html" title="Data Product Description Document - Q1 Data Release"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Purpose and scope</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

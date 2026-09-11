@@ -1,0 +1,487 @@
+\documentclass[UTF8,a4paper,12pt,openany]{ctexrep}
+
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{caption}
+
+\graphicspath{{figures/}}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!55!black,
+  citecolor=blue!55!black,
+  urlcolor=blue!55!black,
+  pdftitle={Euclid巡天研究报告},
+  pdfauthor={Euclid项目资料整理与分析}
+}
+\captionsetup{font=small}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0.25em}
+\renewcommand{\arraystretch}{1.25}
+
+\title{\bfseries Euclid巡天研究报告\\[0.5em]
+\large 从巡天方法、数据产品到展项转化}
+\author{Euclid项目资料整理与分析}
+\date{2026年7月25日}
+
+\begin{document}
+
+\maketitle
+
+\chapter*{摘要}
+\addcontentsline{toc}{chapter}{摘要}
+
+本报告围绕欧洲空间局Euclid空间任务开展第一轮系统研究，目标包括三个方面：第一，说明
+Euclid为何采用大范围、统一化的巡天方式研究暗物质、暗能量和宇宙大尺度结构；第二，
+基于本地下载的官方文档、核心论文以及Q1/Q2真实数据，梳理从探测器图像到科学目录、
+红移和统计推断的数据链；第三，提出与现有数据成熟度相匹配的天文馆展览方案和原型。
+
+本次研究已经建立约6.82 GiB的本地资料库，并对35个Q1 FITS产品以及Q2
+EuclidExtractor数据包进行了结构解析。实测结果表明，所谓“一张Euclid图像”背后还包括
+噪声、方差、质量标志、点扩散函数、深度图和选择函数等多层数据；而暗物质与暗能量结论
+并非直接来自漂亮图片，而是来自约十亿量级星系的形状、位置、颜色和红移的统计关系。
+
+报告特别回应师兄提出的第二个问题：\textbf{什么是巡天，为什么要巡天？}本报告认为，
+巡天是按照预先定义的选区、观测节奏、灵敏度和处理标准，对大范围天空进行系统测量并建立
+可统计样本的科学方法。之所以需要巡天，是因为许多宇宙规律只存在于总体分布和相关关系中，
+无法通过少数目标的精细观测获得。
+
+\tableofcontents
+
+\chapter{研究任务与资料基础}
+
+\section{研究任务}
+
+本项目最初需要回答两个层次的问题：
+
+\begin{enumerate}[label=\arabic*.]
+  \item 深入研究Euclid项目使用和产生了哪些巡天数据，以及这些数据可以落地什么样的展项；
+  \item 从整体展览逻辑出发，回答“什么是巡天，为什么要巡天”。
+\end{enumerate}
+
+当前阶段首先完成资料和数据收集，再依据真实产品反向检验展项构想，避免仅凭宣传图片或
+概念词汇决定展览内容。
+
+\section{本地资料范围}
+
+本地资料库共包含1,666个资料文件，主要包括：
+
+\begin{itemize}
+  \item ESA、Euclid Consortium、ENSCI和IRSA官方任务及数据说明；
+  \item Euclid任务总览、宽巡天设计、VIS、NISP和早期处理管线论文；
+  \item Q1解释性补充文档、数据产品描述文档和正式数据访问说明；
+  \item 35个Q1代表性FITS产品，覆盖原始帧、校准图像、拼接图、光谱和目录；
+  \item Q2银河核球巡天的提取工具、545个FITS切图与PSF产品；
+  \item ESA高分辨率图像、视频和对应许可页面。
+\end{itemize}
+
+\section{证据使用原则}
+\enlargethispage{3\baselineskip}
+
+本报告区分三类数字：任务目标、数据发布总体数据和本地样例统计。任务目标以同行评议论文
+和当前官网为准；Q1/Q2总体数据以正式发布页为准；本地FITS的行数、列数和分布仅用于说明
+产品结构，不外推为Euclid完整巡天的总体结果。
+
+面积采用当前约14,000平方度的表述\cite{mellier2025}；2022年论文中的约15,000平方度
+\cite{scaramella2022}视为早期设计基准，而不是与当前资料相互矛盾。
+
+\chapter{师兄提出的第二个问题：什么是巡天，为什么要巡天？}
+
+\section{什么是巡天}
+
+巡天不是“把望远镜随意转一圈”，也不只是“拍很多张照片”。在科研意义上，巡天是按照
+预先规定的天空选区、观测深度、波段、重复节奏和数据质量标准，对大范围天空进行系统测量，
+并通过统一处理形成可比较、可查询和可统计的数据集合。
+
+一个完整巡天至少包含五个要素：
+
+\begin{enumerate}[label=\arabic*.]
+  \item \textbf{明确选区}：说明哪些天空被观测、哪些区域被排除；
+  \item \textbf{统一测量}：尽量让不同天区的数据具有一致的仪器和处理标准；
+  \item \textbf{可量化深度}：知道不同位置能够探测到多暗的天体；
+  \item \textbf{选择函数}：知道哪些对象容易进入目录、哪些对象可能遗漏；
+  \item \textbf{目录化产品}：把像素中的光转化为位置、亮度、颜色、形态和距离等属性。
+\end{enumerate}
+
+因此，巡天更接近于“测绘与普查”，定点观测则更接近“对某个对象做深入检查”。两者不是
+高低关系，而是分工关系：巡天负责发现总体格局、建立样本和寻找异常，定点观测负责对个别
+目标进行更深、更精细的研究。
+
+\section{为什么要巡天}
+
+\subsection{发现未知对象}
+
+如果只观察已知目标，研究问题会被已有认知限制。系统扫描能够发现原本没有进入目标清单的
+天体、结构和异常事件。这是巡天最直观的价值，但并不是其全部价值。
+
+\subsection{建立统计上可解释的样本}
+
+现代宇宙学研究的对象往往不是“这一颗星系是什么”，而是“数百万至数十亿星系的分布如何
+随尺度和时间变化”。只有样本的选取方式、探测深度和遗漏规律是可描述的，才能把观测到的
+比例和分布解释为宇宙中的真实规律。
+
+\subsection{测量微弱的总体信号}
+
+弱引力透镜对单个星系形状的改变非常小，小于星系自身形状的随机差异
+\cite{mellier2025}。我们不能看见一个椭圆星系就说它被暗物质拉伸了；必须统计大量星系
+在空间上的相关形变，并精确扣除仪器PSF和测量偏差。大面积、均匀巡天正是为了获得这种
+总体信号。
+
+\subsection{看见大尺度结构和宇宙演化}
+
+星系聚类需要同时知道大量星系的天空位置和距离。将这些信息组合后，才能重建宇宙网、
+测量重子声学振荡和红移空间畸变，并比较不同宇宙时期的结构增长。少数目标即使观测得再
+精细，也无法覆盖足够大的宇宙体积。
+
+\subsection{为后续观测建立地图和基线}
+
+巡天目录可以为其他望远镜提供目标；重复巡天还能比较不同时间的数据，发现变化。Q2银河
+核球数据就是一个例子：单日观测本身不足以发现需要长期监测的新微引力透镜事件，但它为
+未来Roman等任务提供了高分辨率历史基线，可用于测量恒星运动并辅助确定行星质量。
+
+\section{为什么Euclid必须做巡天}
+
+Euclid的主要宇宙学探针是弱引力透镜和星系聚类。任务目标量级约为15亿个星系形状和
+3,500万个光谱红移\cite{mellier2025}。这一目标决定了Euclid必须同时追求：
+
+\begin{itemize}
+  \item 大面积，以获得足够样本和宇宙体积；
+  \item 高分辨率，以稳定测量微小星系的形状；
+  \item 多波段和光谱，以估计星系距离；
+  \item 统一标定，以控制系统误差；
+  \item 可追溯的数据质量和选择函数，以保证统计解释成立。
+\end{itemize}
+
+\section{适合展览的一句话}
+
+\begin{quote}
+\textbf{定点观测像用显微镜研究一个样本；巡天像为天空测绘和做人口普查。Euclid通过给
+十亿量级星系测形状、颜色和距离，寻找单个天体上看不见、只有总体统计才能显现的宇宙规律。}
+\end{quote}
+
+这句话可以作为整个展览逻辑的主轴。需要避免把巡天简化为“望远镜拍得快”，因为真正的
+科学价值还包括统一标准、误差控制、目录化和统计可解释性。
+
+\chapter{Euclid任务、仪器与巡天设计}
+
+\section{任务目标}
+
+Euclid是ESA的空间宇宙学任务，通过高分辨率可见光成像、近红外成像与无狭缝光谱，研究
+暗物质、暗能量、宇宙膨胀史和大尺度结构增长。当前计划覆盖约14,000平方度河外天空，
+主巡天约持续六年\cite{mellier2025}。
+
+\section{VIS可见光成像仪}
+
+VIS使用36块约4k乘4k的CCD，总像素约609 MP，波段约550--900 nm，单次视场约
+0.5平方度\cite{cropper2025,esa_instruments}。VIS的核心任务不是制作彩色图，而是以稳定
+PSF和高空间分辨率测量星系形状。
+
+\section{NISP近红外光谱与测光仪}
+
+NISP使用16块2040乘2040探测器，覆盖约900--2000 nm。Y、J、H滤镜提供近红外测光，
+grism将光分散为无狭缝光谱，从而测量谱线和红移\cite{jahnke2025,esa_instruments}。
+
+常规观测序列包含四次抖动；每次约549.6秒光谱曝光后，进行三次各约87.2秒的测光曝光
+\cite{jahnke2025}。抖动有助于覆盖探测器间隙、降低坏像素影响，并通过不同色散方向减轻
+光谱重叠问题。
+
+\section{宽巡天与深巡天}
+
+\begin{table}[H]
+\centering
+\caption{Euclid两类主要巡天的功能差异}
+\begin{tabularx}{\textwidth}{>{\bfseries}l X X}
+\toprule
+ & 宽巡天 & 深巡天 \\
+\midrule
+面积 & 约14,000平方度 & 约50--53平方度 \\
+观测方式 & 大范围、相对均匀覆盖 & 多次重复、更长总积分 \\
+主要价值 & 样本量、宇宙体积、大尺度统计 & 更暗天体、标定、重复性和遗产科学 \\
+二者关系 & \multicolumn{2}{X}{宽场提供统计广度，深场提供深度和校准；不能互相替代。} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+主巡天避开银河平面和黄道面附近区域，以减少前景恒星、银河尘埃消光和黄道光背景。这说明
+巡天区域不是越多越好，而是要在面积、背景和系统误差之间优化。
+
+\chapter{从光子到宇宙学结论的数据链}
+
+\section{总体流程}
+
+\begin{enumerate}[label=\arabic*.]
+  \item 科学问题决定巡天面积、深度、波段和重复方式；
+  \item VIS和NISP记录原始探测器帧；
+  \item 校准流程处理偏置、暗电流、平场、宇宙线、背景、天体测量和测光；
+  \item 多次曝光被配准、拼接，并同时生成误差和质量产品；
+  \item 源提取将像素中的天体变成具有统一编号的目录行；
+  \item MER合并多波段信息，PHZ估计光度红移和分类，SPE提取红移与谱线；
+  \item 星系形状、红移、掩膜和选择函数进入弱透镜与星系聚类统计；
+  \item 最终结果用于约束物质分布、结构增长、膨胀史和引力模型。
+\end{enumerate}
+
+\section{真实数据不是单层图像}
+
+本地NIR校准产品包含16组SCI、RMS和DQ数据层；二维光谱包含16组SCI、VAR和DQ层。
+SCI是科学信号，RMS或VAR描述不确定度，DQ以位编码标识坏像素、饱和、宇宙线或其他质量
+状态。分析时不能只取SCI而忽略其余层。
+
+PSF同样不是一个固定数值。本地VIS PSF模型包含144个189乘189的单元，说明成像响应会随
+探测器位置变化。弱透镜所寻找的形状改变极其微小，必须先准确建模仪器自身对星系形状的
+影响。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{data_product_montage.png}
+\caption{由本地真实FITS生成的数据产品快视。依次展示VIS拼接、NIR校准图、二维无狭缝
+光谱、VIS PSF和Q2银河核球切图。当前图仅用于研究，未进行正式科学质量筛选。}
+\label{fig:montage}
+\end{figure}
+
+\section{目录是巡天的核心产品}
+
+图像便于观看，但统计研究主要依赖目录。本地MER总目录样例的一张主表有465行、469列，
+包含统一对象编号、天球坐标、多波段通量和形态信息；PHZ物理参数表有40,601行、93列，
+包括红移、恒星质量、恒星形成率、尘埃参数及可信区间；SPE谱线表以谱线为记录单位，一颗
+天体可以对应多行。
+
+这体现了三种数据粒度：
+
+\begin{itemize}
+  \item 像素级：科学信号、噪声、方差和质量位；
+  \item 天体级：一个对象对应一行，多种测量对应列；
+  \item 特征级：一个对象可对应多条谱线、模型或事件记录。
+\end{itemize}
+
+\chapter{Q1与Q2真实数据分析}
+
+\section{Q1发布和本地样例}
+
+Q1正式发布约35 TB，包含成像、光谱和目录，覆盖三个Euclid深场以及LDN1641
+\cite{irsa_q1}。本地选择35个代表产品进行结构分析，覆盖主要产品类型，而非复制完整
+35 TB档案。
+
+\begin{longtable}{>{\raggedright\arraybackslash}p{3.5cm}
+                  >{\raggedright\arraybackslash}p{4cm}
+                  >{\raggedright\arraybackslash}p{6.2cm}}
+\caption{Q1代表产品的本地实测结构}\\
+\toprule
+产品 & 实测结构 & 研究意义 \\
+\midrule
+\endfirsthead
+\toprule
+产品 & 实测结构 & 研究意义 \\
+\midrule
+\endhead
+MER VIS拼接图 & 19,200乘19,200，float32 & 统一天区坐标下的科学图像；零值区域需结合覆盖掩膜解释 \\
+NIR H校准图 & 16组SCI/RMS/DQ，每层2040乘2040 & 同时提供信号、噪声估计和质量位 \\
+RAW NISP帧 & 16组SCI/CHI2，每层2048乘2048 & 展示接近探测器读出的一级数据结构 \\
+SIR二维光谱 & 16组SCI/VAR/DQ，每层2040乘2040 & 可直接看见色散谱迹、亮源和重叠污染 \\
+VIS PSF模型 & 144个189乘189单元 & 展示PSF的空间变化及其对形状测量的影响 \\
+MER总目录 & 主表样例465行、469列 & 统一源ID、位置、多波段测光与形态 \\
+PHZ物理参数 & 40,601行、93列 & 红移、质量、恒星形成和尘埃参数 \\
+SPE谱线表 & 样例202,120行、34列 & 谱线波长、通量、线宽和质量信息 \\
+\bottomrule
+\end{longtable}
+
+\section{光度红移样例}
+
+本地PHZ物理参数表的40,601行中，有36,264行的中位红移位于本次采用的$0\leq z\leq8$
+范围。该样例的红移中位数约为0.762，25\%和75\%分位约为0.350和1.341。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{photoz_distribution.png}
+\caption{Q1样例PHZ中位光度红移分布。该图反映所下载样例及其选择条件，不能外推为
+Euclid全任务星系总体分布。}
+\label{fig:photoz}
+\end{figure}
+
+\section{Q2银河核球专项}
+
+Q2与主河外巡天不同。它使用VIS覆盖4.8平方度、9个相邻视场，发布校准图像以及约
+6,000万颗恒星的测光和天体测量目录\cite{ec_q2}。每个视场包含16次、每次400秒的抖动
+曝光，总积分约1.8小时。
+
+本地EuclidExtractor包包括136组SCI、BKG、RMS和FLG切图。SQLite索引记录20,736个图像
+extension的文件名、天区边界和像素尺寸，使研究者能够按坐标寻找覆盖目标的探测器区域。
+
+Q2的展览价值在于极端拥挤场中的恒星分离、PSF和背景处理，以及跨任务时间基线。它可以
+支持“在数百万颗星中定位一颗目标星”的互动，但其银河系恒星科学不应替代Euclid主任务的
+暗宇宙叙事。
+
+\chapter{展览解决方案与Demo}
+
+\section{总体叙事}
+
+展览不应从仪器参数或宣传图开始，而应沿着一个问题推进：
+
+\begin{quote}
+为什么研究宇宙需要巡天？Euclid如何把大范围天空变成统一数据？这些数据又怎样支持
+对暗物质、暗能量和宇宙结构的研究？
+\end{quote}
+
+据此，第一轮原型只保留当前数据能够支撑的三种形式。每个Demo分别承担“为什么巡天”、
+“科学图像由什么组成”和“图像如何成为数据库”三个环节。真实数据与教学模拟必须明确标注。
+
+\section{Demo一：为什么要巡天}
+
+\textbf{观众操作：}在同一片模拟天空中比较“只挑显眼目标”和“按统一网格完整测量”两种
+采样方式，观察样本数量、空间覆盖和总体估计的变化。
+
+\textbf{学习目标：}巡天的关键不是照片数量，而是选区、深度、测量标准和选择函数可描述。
+
+\textbf{数据性质：}本Demo为教学模拟，不展示Euclid科学测量结果；其规则来自本报告第二章
+总结的巡天方法。
+
+\section{Demo二：一幅科学图的四个数据层}
+
+\textbf{观众操作：}切换同一Q2目标的SCI、BKG、RMS和FLG切图，比较信号、背景、噪声与
+质量标志。
+
+\textbf{学习目标：}眼睛看到亮点不等于完成科学测量；误差和质量信息是数据产品的一部分。
+
+\textbf{数据性质：}四层图像均来自本地Q2 EuclidExtractor真实文件；FLG仍需依据正式编码表
+逐位解释。
+
+\section{Demo三：从像素到宇宙数据库}
+
+\textbf{观众操作：}沿“图像层—对象目录—红移目录—谱线特征”逐级查看本地真实产品结构，
+比较像素、对象和特征三种数据粒度。
+
+\textbf{学习目标：}Euclid的科学价值不只在图像，而在统一目录、误差、红移和可统计样本。
+
+\textbf{数据性质：}结构数字来自35个本地Q1 FITS的实测。当前MER样例为tile
+\texttt{102018211}，PHZ/SPE样例为tile \texttt{102018212}，因此Demo不把它们伪装成
+同一对象的完整链条。
+
+\section{暂不制作的形式}
+
+\begin{itemize}
+  \item \textbf{弱透镜统计：}科学主线匹配最高，但当前缺少合格形状产品或统一模拟；
+  \item \textbf{单对象光谱红移：}已有二维光谱与SPE目录，但尚未建立同一对象、谱迹和谱线的
+  可靠对应；
+  \item \textbf{完整数字护照：}需补齐同一tile的MER、PHZ和SPE，并通过WCS生成真实切图。
+\end{itemize}
+
+\section{方案评估}
+
+\begin{table}[htbp]
+\centering
+\caption{展览形式与数据成熟度}
+\begin{tabularx}{\textwidth}{>{\bfseries}l c c X}
+\toprule
+形式 & 数据成熟度 & 当前状态 & 科学边界 \\
+\midrule
+为什么要巡天 & 高 & 制作Demo & 明确标注教学模拟 \\
+Q2四层图像 & 高 & 制作Demo & FLG暂不作逐位解释 \\
+数据产品链 & 高 & 制作Demo & 只展示产品结构，不伪造单对象关联 \\
+光谱第三维 & 中 & 暂缓 & 需建立对象与谱迹对应 \\
+弱透镜统计 & 低 & 暂缓 & 需合格形状产品或官方模拟 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\chapter{结论与下一步}
+
+\section{当前结论}
+
+\begin{enumerate}[label=\arabic*.]
+  \item Euclid必须巡天，因为其核心信号存在于海量星系的总体相关关系中；
+  \item 巡天的本质是受控、统一且可统计的天空测量，而不是简单扩大拍摄面积；
+  \item 图像只是数据链的入口，目录、误差、PSF、红移和选择函数才让图像成为宇宙学证据；
+  \item Q1样例足以展示产品结构，但不同tile不能伪装成同一对象的数据链；
+  \item 弱透镜展项需要更严格的数据或模拟，不能以普通星系椭率代替科学信号；
+  \item Q2适合表现Euclid的宽视场、高分辨率和遗产科学能力。
+\end{enumerate}
+
+\section{下一轮研究任务}
+
+\begin{enumerate}[label=\arabic*.]
+  \item 解码DQ和FLG位掩膜，明确每一类无效像素；
+  \item 补齐同一tile的MER、PHZ和SPE，再用\texttt{OBJECT\_ID}连接；
+  \item 选择一个真实对象，生成VIS/NIR切图、测光、红移和谱线的完整案例；
+  \item 为光度红移加入质量标志、概率分布和可信区间；
+  \item 获取可靠的弱透镜形状目录或使用Euclid Flagship模拟构建演示；
+  \item 为正式采用的多媒体素材逐项核验许可和署名格式。
+\end{enumerate}
+
+\appendix
+
+\chapter{本地研究成果索引}
+
+\begin{itemize}
+  \item \texttt{support/研究分析/01\_Euclid科研证据表.md}
+  \item \texttt{support/研究分析/02\_Euclid数据产品与处理流程.md}
+  \item \texttt{support/研究分析/03\_样例数据分析报告.md}
+  \item \texttt{support/研究分析/机器分析/sample\_analysis.json}
+  \item \texttt{support/研究分析/机器分析/q1\_fits\_hdus.csv}
+  \item \texttt{data/00\_索引/数据源审查表.md}
+  \item \texttt{support/scripts/analyze\_euclid\_samples.py}
+  \item \texttt{support/scripts/make\_euclid\_quicklooks.py}
+  \item \texttt{展览Demo/index.html}
+\end{itemize}
+
+\addcontentsline{toc}{chapter}{参考文献}
+\begin{thebibliography}{99}
+
+\bibitem{mellier2025}
+Euclid Collaboration: Mellier, Y., et al.
+\newblock Euclid. I. Overview of the Euclid mission.
+\newblock \emph{Astronomy \& Astrophysics}, 2025.
+\newblock 本地文件：\texttt{data/06\_核心论文/2025\_Euclid\_I\_Overview\_arXiv\_2405.13491.pdf}.
+
+\bibitem{scaramella2022}
+Euclid Collaboration: Scaramella, R., et al.
+\newblock Euclid preparation. I. The Euclid Wide Survey.
+\newblock \emph{Astronomy \& Astrophysics}, 2022.
+\newblock 本地文件：\texttt{data/06\_核心论文/2022\_Euclid\_Wide\_Survey\_arXiv\_2108.01201.pdf}.
+
+\bibitem{cropper2025}
+Euclid Collaboration: Cropper, M., et al.
+\newblock Euclid. II. The VIS instrument.
+\newblock \emph{Astronomy \& Astrophysics}, 2025.
+\newblock 本地文件：\texttt{data/06\_核心论文/2025\_Euclid\_II\_VIS\_arXiv\_2405.13492.pdf}.
+
+\bibitem{jahnke2025}
+Euclid Collaboration: Jahnke, K., et al.
+\newblock Euclid. III. The NISP instrument.
+\newblock \emph{Astronomy \& Astrophysics}, 2025.
+\newblock 本地文件：\texttt{data/06\_核心论文/2025\_Euclid\_III\_NISP\_arXiv\_2405.13493.pdf}.
+
+\bibitem{pipeline2025}
+Euclid Collaboration.
+\newblock Euclid Early Release Observations: programme and processing pipeline.
+\newblock \emph{Astronomy \& Astrophysics}, 2025.
+\newblock 本地文件：\texttt{data/06\_核心论文/2025\_ERO\_programme\_pipeline\_arXiv\_2405.13496.pdf}.
+
+\bibitem{esa_instruments}
+European Space Agency.
+\newblock Euclid's instruments.
+\newblock \url{https://www.esa.int/Science_Exploration/Space_Science/Euclid/Euclid_s_instruments}.
+
+\bibitem{irsa_q1}
+NASA/IPAC Infrared Science Archive.
+\newblock Euclid Quick Release 1 Overview.
+\newblock \url{https://irsa.ipac.caltech.edu/data/Euclid/docs/overview_q1.html}.
+
+\bibitem{ec_q2}
+Euclid Consortium.
+\newblock Euclid data release Q2: the Euclid Galactic Bulge Survey.
+\newblock \url{https://www.euclid-ec.org/science/q2/}.
+
+\bibitem{timeline}
+Euclid NASA Science Center at IPAC.
+\newblock Euclid Data Release Timeline.
+\newblock \url{https://euclid.caltech.edu/page/data-release-timeline}.
+
+\end{thebibliography}
+
+\end{document}

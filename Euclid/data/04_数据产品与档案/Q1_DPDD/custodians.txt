@@ -1,0 +1,247 @@
+Source URL: https://euclid.esac.esa.int/dr/q1/dpdd/custodians.html
+Title: Data Product Custodians — EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+
+Data Product Custodians — EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+Navigation
+index
+next
+|
+previous
+|
+EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+»
+Data Product Custodians
+Data Product Custodians
+¶
+Group
+DPD
+Abb
+Custodian
+Email
+Data Quality Check
+dqc
+Wiesmann
+martin
+.
+wiesmann
+@
+astro
+.
+uio
+.
+no
+EXT
+EXTernal Ground Based Observatories
+ext
+G. Verdoes Kleijn
+J. Mohr
+verdoes
+@
+astro
+.
+rug
+.
+nl
+Joseph
+.
+Mohr
+@
+Physik
+.
+LMU
+.
+DE
+Ground Data Tests
+gdt
+Casenove
+pierre
+.
+casenove
+@
+cnes
+.
+fr
+LE1
+LEvel 1
+le1
+Frailis
+marco
+.
+frailis
+@
+inaf
+.
+it
+LE3
+LEvel 3
+le3
+Farrens
+samuel
+.
+farrens
+@
+cea
+.
+fr
+MDB
+Mission Data Base
+mdb
+Triou
+henri
+.
+triou
+@
+cea
+.
+fr
+MER
+MERging all photometries
+mer
+Gracia
+jgracia
+@
+mpe
+.
+mpg
+.
+de
+NIR
+Near Infra Red
+nir
+Bonchi
+andrea
+.
+bonchi
+@
+ssdc
+.
+asi
+.
+it
+PHZ
+PHotometric Z redshift
+phz
+Dubath
+Florian
+.
+Dubath
+@
+Unige
+.
+ch
+SHE
+SHEar
+Strong LEnsing
+she
+sle
+Congedo
+Degaudenzi
+giuseppe
+.
+congedo
+@
+ed
+.
+ac
+.
+uk
+Hubert
+.
+Degaudenzi
+@
+unige
+.
+ch
+SIM
+SIMulation
+sim
+Jullo
+eric
+.
+jullo
+@
+lam
+.
+fr
+SIR
+Spectro Infra Red
+sir
+Fumana
+marco
+.
+fumana
+@
+inaf
+.
+it
+SOC
+Science Operation Center
+soc
+Buenadicha
+Guillermo
+.
+Buenadicha
+@
+esa
+.
+int
+SPE
+SPEctro redshift
+spe
+PY. Chabaud
+pierre-yves
+.
+chabaud
+@
+lam
+.
+fr
+VIS
+VISible
+vis
+Benson
+k
+.
+benson
+@
+ucl
+.
+ac
+.
+uk
+IOT
+Instrument Operation Team
+iot
+romelli
+erik
+.
+romelli
+@
+inaf
+.
+it
+Origin Data Product Custodians
+Previous topic
+System overview
+Next topic
+Data Products in SAS
+This Page
+Show Source
+Quick search
+Navigation
+index
+next
+|
+previous
+|
+EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+»
+Data Product Custodians
+© Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+Created using
+Sphinx
+5.3.0.

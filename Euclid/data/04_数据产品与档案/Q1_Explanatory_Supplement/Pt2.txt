@@ -1,0 +1,41 @@
+Source URL: https://euclid.esac.esa.int/dr/q1/expsup/Pt2.html
+Title: Part II Euclid data processing and products ‣ Euclid Explanatory Supplement Data Release Q1 Documentation release 1
+
+Part II Euclid data processing and products ‣ Euclid Explanatory Supplement Data Release Q1 Documentation release 1
+Euclid Explanatory Supplement
+Data Release Q1
+Documentation release 1
+4.1
+Survey Requirements
+5
+Data processing overview
+Part II
+Euclid data processing and products
+5
+Data processing overview
+6
+VIS image processing and calibration
+7
+NISP photometric processing and calibration
+8
+External data processing
+9
+Photometric catalogue generation
+10
+Photometric redshift determination
+11
+NISP spectra extraction and calibration
+12
+Spectroscopic redshift determination
+13
+Level 3 Internal Data:Photometric Visibility Masks
+4.1
+Survey Requirements
+5
+Data processing overview
+Generated  on Wed Mar 19 02:06:10 2025 by
+L
+a
+T
+e
+XML

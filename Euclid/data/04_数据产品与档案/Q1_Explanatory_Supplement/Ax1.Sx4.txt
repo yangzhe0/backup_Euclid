@@ -1,0 +1,18 @@
+Source URL: https://euclid.esac.esa.int/dr/q1/expsup/Ax1.Sx4.html
+Title: Acronyms ‣ Miscellaneous ‣ Part IV User Guide ‣ Euclid Explanatory Supplement Data Release Q1 Documentation release 1
+
+Acronyms ‣ Miscellaneous ‣ Part IV User Guide ‣ Euclid Explanatory Supplement Data Release Q1 Documentation release 1
+Miscellaneous
+Colophon
+Documentation change log
+Acronyms
+The list of acronyms and abbreviations will be soon here.
+Colophon
+References
+Documentation change log
+Generated  on Wed Mar 19 02:06:10 2025 by
+L
+a
+T
+e
+XML

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>科学图像的四层证据</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#07111b;color:#eef8fc;font-family:"Microsoft YaHei UI",system-ui,sans-serif}.wrap{width:min(1100px,calc(100% - 28px));margin:35px auto}a{color:#6eddf5}h1{font-size:clamp(34px,5vw,58px);margin:20px 0 6px}.note{color:#9bb2c0}.stage{display:grid;grid-template-columns:1fr 300px;border:1px solid #29495d;background:#0d1d29;margin-top:25px}.view{min-height:600px;display:flex;align-items:center;justify-content:center;background:#020507}.view img{max-width:100%;max-height:600px}.side{padding:22px;border-left:1px solid #29495d}.buttons{display:grid;grid-template-columns:1fr 1fr;gap:7px}button{padding:11px;border:1px solid #31576d;background:#132b3a;color:white;cursor:pointer}button.active{background:#68dcf5;color:#061018}.metric{padding:14px 0;border-bottom:1px solid #29495d}.metric span{color:#91aab8;font-size:11px}.metric b{display:block;margin-top:5px;overflow-wrap:anywhere}.boundary{margin-top:18px;color:#8da5b3;font-size:12px;line-height:1.6}@media(max-width:760px){.stage{grid-template-columns:1fr}.side{border-left:0;border-top:1px solid #29495d}.view{min-height:420px}}
+  </style>
+</head>
+<body><main class="wrap">
+  <a href="../index.html">← 返回</a><h1>科学图像的四层证据</h1><p class="note">目标：MOA-2019-BLG-008 / OGLE-2019-BLG-0011。图像来自本地 Q2 EuclidExtractor。</p>
+  <div class="stage"><div class="view"><img id="image" src="assets/sci.png" alt="SCI"></div><aside class="side">
+    <div class="buttons"><button class="layer active" data-layer="sci">SCI</button><button class="layer" data-layer="bkg">BKG</button><button class="layer" data-layer="rms">RMS</button><button class="layer" data-layer="flg">FLG</button></div>
+    <div class="metric"><span>含义</span><b id="meaning">科学信号</b></div>
+    <div class="metric"><span>数组</span><b id="shape">597 × 597 · float32</b></div>
+    <div class="metric"><span>P05 / 中位数 / P95</span><b id="stats">101.77 / 142.15 / 698.68</b></div>
+    <div class="boundary">FLG 是整数位编码，当前只展示原始层，不解释具体位含义。</div>
+  </aside></div>
+</main><script>
+  const data={sci:["科学信号","597 × 597 · float32","101.77 / 142.15 / 698.68"],bkg:["背景模型","597 × 597 · float32","137.83 / 142.56 / 142.77"],rms:["噪声估计","249 × 249 · float32","5.51 / 6.44 / 13.91"],flg:["质量标志","249 × 249 · int32","0 / 0 / 17039360"]};
+  document.querySelectorAll(".layer").forEach(b=>b.onclick=()=>{const d=data[b.dataset.layer];document.getElementById("image").src=`assets/${b.dataset.layer}.png`;document.getElementById("meaning").textContent=d[0];document.getElementById("shape").textContent=d[1];document.getElementById("stats").textContent=d[2];document.querySelectorAll(".layer").forEach(q=>q.classList.toggle("active",q===b))});
+</script></body></html>

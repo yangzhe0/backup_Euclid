@@ -1,0 +1,975 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>Vis Raw Frame Product &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/classic.css" />
+    
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/sphinx_highlight.js"></script>
+    
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="SIM Data Products" href="../../simdpd/simindex.html" />
+    <link rel="prev" title="NISP Raw Frame Product" href="le1_nisprawframe.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="../../simdpd/simindex.html" title="SIM Data Products"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="le1_nisprawframe.html" title="NISP Raw Frame Product"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../le1index.html" accesskey="U">LE1 Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Vis Raw Frame Product</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="vis-raw-frame-product">
+<span id="le1visrawframe"></span><h1>Vis Raw Frame Product<a class="headerlink" href="#vis-raw-frame-product" title="Permalink to this heading">¶</a></h1>
+<section id="data-product-name">
+<h2>Data product name<a class="headerlink" href="#data-product-name" title="Permalink to this heading">¶</a></h2>
+<p>DpdVisRawFrame</p>
+</section>
+<section id="data-product-custodian">
+<h2>Data product custodian<a class="headerlink" href="#data-product-custodian" title="Permalink to this heading">¶</a></h2>
+<p>LE1</p>
+</section>
+<section id="name-of-the-schema-file">
+<h2>Name of the Schema file<a class="headerlink" href="#name-of-the-schema-file" title="Permalink to this heading">¶</a></h2>
+<a href="https://gitlab.euclid-sgs.uk/ST-DM/ST_DataModel/-/blob/10.0.4/ST_DM_Schema/auxdir/ST_DM_Schema/dpd/le1/euc-le1-VisRawFrame.xsd" target="_blank">euc-le1-VisRawFrame.xsd</a></section>
+<section id="dpdd-version">
+<h2>DPDD version<a class="headerlink" href="#dpdd-version" title="Permalink to this heading">¶</a></h2>
+<p>1.1</p>
+</section>
+<section id="processing-element-s-creating-using-the-data-product">
+<h2>Processing Element(s) creating/using the data product<a class="headerlink" href="#processing-element-s-creating-using-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>Creators:</p>
+<ul class="simple">
+<li><p>LE1_VIS</p></li>
+</ul>
+<p>Consumers:</p>
+<ul class="simple">
+<li><p>VIS_PF</p></li>
+</ul>
+</section>
+<section id="processing-function-using-the-data-product">
+<h2>Processing function using the data product<a class="headerlink" href="#processing-function-using-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>VIS processing function.</p>
+</section>
+<section id="data-product-elements">
+<h2>Data product elements<a class="headerlink" href="#data-product-elements" title="Permalink to this heading">¶</a></h2>
+<dl class="field-list simple">
+<dt class="field-odd">Header<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type sys:genericHeader</p>
+</dd>
+<dt class="field-even">Data<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type le1vis:visRawFrame</p>
+</dd>
+<dt class="field-odd">QualityFlags<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type dqc:sqfPlaceHolder</p>
+</dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type ppr:genericKeyValueParameters</p>
+</dd>
+</dl>
+</section>
+<section id="detailed-description-of-the-data-product">
+<h2>Detailed description of the data product<a class="headerlink" href="#detailed-description-of-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>The LE1-VIS component of the LE1 processing function provides calibration and scientific exposures and the associated metadata.</p>
+<p>Calibration and scientific exposure is provided as one multi-extension FITS (MEF) file, with one extension per quadrant, that is 144 extensions altogether.</p>
+<p>The CCD numbering and location on the detector plane is showed on <a class="reference internal" href="#ccdnumbering"><span class="std std-numref">Fig. 6</span></a> and <a class="reference internal" href="#ccdorganisation"><span class="std std-numref">Fig. 7</span></a> below. The dotted circles are attachements of the CDD packages.</p>
+<figure class="align-center" id="id1">
+<span id="ccdnumbering"></span><a class="reference internal image-reference" href="../../_images/CCD_numbering.png"><img alt="../../_images/CCD_numbering.png" src="../../_images/CCD_numbering.png" style="width: 554.0px; height: 582.0px;" /></a>
+<figcaption>
+<p><span class="caption-number">Fig. 6 </span><span class="caption-text">: CCD numbering and location at detector plane level (Front view) From VIS FPA ICD (EUCL-SAP-ICD-6-001) issue 2.5 2014/20/10</span><a class="headerlink" href="#id1" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<figure class="align-center" id="id2">
+<span id="ccdorganisation"></span><a class="reference internal image-reference" href="../../_images/CCD_organisation.png"><img alt="../../_images/CCD_organisation.png" src="../../_images/CCD_organisation.png" style="width: 573.0px; height: 782.0px;" /></a>
+<figcaption>
+<p><span class="caption-number">Fig. 7 </span><span class="caption-text">: CCD numbering and location at detector plane level (Front view) From VIS FPA ICD (EUCL-SAP-ICD-6-001) issue 5.1 2020/10/23</span><a class="headerlink" href="#id2" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<p>One can notice that CCDs on the right side of the focal plane are rotated by 180° with respect to those on the left. This means that CCD quadrants are not positioned the same way across the FPA, as showed on the <a class="reference internal" href="#quadposfpa"><span class="std std-numref">Fig. 8</span></a> below for CCD 1-3 and 1-4.</p>
+<figure class="align-center" id="id3">
+<span id="quadposfpa"></span><a class="reference internal image-reference" href="../../_images/Quadrant_position.png"><img alt="../../_images/Quadrant_position.png" src="../../_images/Quadrant_position.png" style="width: 546.0px; height: 258.0px;" /></a>
+<figcaption>
+<p><span class="caption-number">Fig. 8 </span><span class="caption-text">: Quadrant position on the FPA</span><a class="headerlink" href="#id3" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<p><a class="reference internal" href="#quadorgccd"><span class="std std-numref">Fig. 9</span></a> below shows one CCD with the position of the 51 pre-scan and 20 over-scan pixels with respect to the imaging area. Each quadrant is marked with either E, F, G or H, according to the naming used by the manufacturer.</p>
+<figure class="align-center" id="id4">
+<span id="quadorgccd"></span><a class="reference internal image-reference" href="../../_images/Quadrant_organisation.png"><img alt="../../_images/Quadrant_organisation.png" src="../../_images/Quadrant_organisation.png" style="width: 664.0px; height: 419.5px;" /></a>
+<figcaption>
+<p><span class="caption-number">Fig. 9 </span><span class="caption-text">: Quadrant organisation in a CCD</span><a class="headerlink" href="#id4" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<p><em>Note: the charge injection structure which is four rows in the middle of the CCD: this will create a gap in the images.</em></p>
+<section id="data-encoding">
+<h3>Data encoding<a class="headerlink" href="#data-encoding" title="Permalink to this heading">¶</a></h3>
+<p>All pixel data are in units of ADU, 16-bit unsigned integer.</p>
+<p>The origin of each data array is located at the bottom left of the FPA with respect to <a class="reference internal" href="#ccdnumbering"><span class="std std-numref">Fig. 6</span></a>. The following <a class="reference internal" href="#fitsorg"><span class="std std-numref">Fig. 10</span></a> shows the origin of the data array and NAXIS1, NAXIS2 axes for each quadrant in a CCD.</p>
+<figure class="align-center" id="id5">
+<span id="fitsorg"></span><a class="reference internal image-reference" href="../../_images/FITS_data_array_organisation.png"><img alt="../../_images/FITS_data_array_organisation.png" src="../../_images/FITS_data_array_organisation.png" style="width: 595.0px; height: 359.5px;" /></a>
+<figcaption>
+<p><span class="caption-number">Fig. 10 </span><span class="caption-text">: FITS data array organisation for each quadrant in a CCD</span><a class="headerlink" href="#id5" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+</section>
+<section id="header-content">
+<h3>Header content<a class="headerlink" href="#header-content" title="Permalink to this heading">¶</a></h3>
+<p><strong>Primary header</strong></p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>PRIMARY</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="143"><p>Keywords</p></td>
+<td><p>FITS_DEF</p></td>
+<td><p>FITS definition name</p></td>
+<td><p>string = le1.visRawImage</p></td>
+</tr>
+<tr class="row-even"><td><p>FITS_VER</p></td>
+<td><p>FITS definition version</p></td>
+<td><p>string = 0.1</p></td>
+</tr>
+<tr class="row-odd"><td><p>BUNIT</p></td>
+<td><p>Pixel data unit, e.g. ‘electrons’ or ‘adu’</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>OBASW</p></td>
+<td><p>On board application software version: version.subversion.revision</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>DATE</p></td>
+<td><p>UT date when this file was created</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>SOFTVERS</p></td>
+<td><p>version of the simulator or version of the LE1 software</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>AUX_VERS</p></td>
+<td><p>Version of the AUX Processor</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>EXPTIME</p></td>
+<td><p>Commanded integration time in seconds, e.g. 565.0</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>IMG_CAT</p></td>
+<td><p>DP category (SCIENCE, CALIB, …)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>IMG_T1</p></td>
+<td><p>DP type (OBJ, SRD, DARK, …)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>IMG_T2</p></td>
+<td><p>DP type (LAMP, SKY, …)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>OBSMODE</p></td>
+<td><p>Observation Mode (WIDE, DEEP, CALIBRATION)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>OBSTYPE</p></td>
+<td><p>DP technique (IMAGE, SPECTROIMAGE)</p></td>
+<td><p>string = IMAGE</p></td>
+</tr>
+<tr class="row-even"><td><p>INSTRUME</p></td>
+<td><p>VIS, or VISsim for simulations</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>TELESCOP</p></td>
+<td><p>Telescope name: Euclid</p></td>
+<td><p>string = Euclid</p></td>
+</tr>
+<tr class="row-even"><td><p>OBT_STA1</p></td>
+<td><p>Integer, number of seconds of OBT (START_TIME)</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>OBT_STA2</p></td>
+<td><p>Integer, number of milliseconds of OBT (START_TIME)</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>DATE-OBS</p></td>
+<td><p>UTC Date of observation (start), e.g. ‘2014-03-15T09:30:09.313’</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>TIMESYS</p></td>
+<td><p>Time scale of the time-related keywords</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>MJD-OBS</p></td>
+<td><p>MJD start time, e.g. 56731.39594113</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>DATE_AUX</p></td>
+<td><p>ISO-format timestamp when AUX Processor has added additional metadata</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>FIELDID</p></td>
+<td></td>
+<td><p>integer = 0</p></td>
+</tr>
+<tr class="row-odd"><td><p>PLAN_ID</p></td>
+<td><p>SOC Planning ID</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>PATCH_ID</p></td>
+<td><p>Patch ID</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>OBS_ID</p></td>
+<td><p>Observation ID, e.g. 1</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>DITHOBS</p></td>
+<td><p>Dither Id in observation sequence</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>PTGID</p></td>
+<td></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>CALBLKID</p></td>
+<td><p>Calibration Block ID</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXPNUM</p></td>
+<td><p>Exposure Id in dither</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TOTEXP</p></td>
+<td><p>Total number of Exposures in specific pointing</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>INSTRMOD</p></td>
+<td><p>VIS intrument mode: Science or Manual</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>COMPALGO</p></td>
+<td><p>Science TM compression mode: NoCompression, CompressionWithoutRordering, CompressionWithRordering</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>COMPPARA</p></td>
+<td><p>Science TM compression parameters: pixels/block</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>MDUSIZE</p></td>
+<td><p>Science TM minimum decompressable unit</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>RA</p></td>
+<td><p>Commanded FPA pointing right ascension (deg)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>DEC</p></td>
+<td><p>Commanded FPA pointing declination (deg)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>PA</p></td>
+<td><p>Position angle (deg). The rotation of the FPA about the line of sight, east of north</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>EQUINOX</p></td>
+<td><p>Standard FK5 (years), e.g. 2000.</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>ELONG</p></td>
+<td><p>Ecliptic longitude of the commanded attitude</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>ELAT</p></td>
+<td><p>Ecliptic latitude of the commanded attitude</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>POS</p></td>
+<td><p>Position Angle of the commanded attitude</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>SAA</p></td>
+<td><p>Solar Aspect Angle of the commanded attitude</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>ALPHA</p></td>
+<td><p>Solar Alpha angle, in degrees, at the start of the exposure (commanded)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>BETA</p></td>
+<td><p>Solar Alpha angle, in degrees, at the start of the exposure (commanded)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>SEQID</p></td>
+<td><p>VIS sequences as defined in EUCL-IFS-ICD-6-002 VIS Data ICD</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>OBT_END1</p></td>
+<td><p>Integer, number of seconds of OBT (VIS sequence end time)</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>OBT_END2</p></td>
+<td><p>Integer, number of milliseconds of OBT (VIS sequence end time)</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>DATE-END</p></td>
+<td><p>VIS sequence end time in UTC, as ISO-format string</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>NOMCHAIN</p></td>
+<td><p>VDGT2771: 0 if nominal CDPU-PMCU-CU-RSU chain is active, 1 if redundant.</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>VSTART</p></td>
+<td><p>Index of first readout line (starting at 0)</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>VEND</p></td>
+<td><p>Index of last readout line | 1</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>IDLTIME</p></td>
+<td><p>Time (s) between end of shutter opening or end of CCD flush or end of charge injection and start of readout</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>ROECFGID</p></td>
+<td><p>ROE configuration table ID</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>RSUSINID</p></td>
+<td><p>Table version of RSU SINE table used in the RSU initialisation</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>RSUFRID</p></td>
+<td><p>Table version of RSU FREQ table used in the RSU initialisation</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>RSUSFRID</p></td>
+<td><p>Table version of RSU short FREQ table used in the RSU initialisation</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>RSUCFSTA</p></td>
+<td><p>Shutter unit configuration status: CLOSED_LOOP, OPEN_LOOP, NOT_INITIALISED</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CUSTATUS</p></td>
+<td><p>Calibration unit status: On or Off</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CULEDDUR</p></td>
+<td><p>If CU on: pulse duration (s)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CULEDMSK</p></td>
+<td><p>Indicates which LEDs are active. Bit0(LSB)=LED1, …, Bit5=LED6</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>LED1RAW</p></td>
+<td><p>LED1 current DAC value</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>LED1CURN</p></td>
+<td><p>If nominal LED1 on: current (mA)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>LED1FLUN</p></td>
+<td><p>If nominal LED1 on: fluence (ADU)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>LED1CURR</p></td>
+<td><p>If redundant LED1 on: current (mA)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>LED1FLUR</p></td>
+<td><p>If redundant LED1 on: fluence (ADU)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>LED2RAW</p></td>
+<td><p>LED2 current DAC value</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>LED2CURN</p></td>
+<td><p>If nominal LED2 on: current (mA)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>LED2FLUN</p></td>
+<td><p>If nominal LED2 on: fluence (ADU)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>LED2CURR</p></td>
+<td><p>If redundant LED2 on: current (mA)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>LED2FLUR</p></td>
+<td><p>If redundant LED2 on: fluence (ADU)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>LED3RAW</p></td>
+<td><p>LED3 current DAC value</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>LED3CURN</p></td>
+<td><p>If nominal LED3 on: current (mA)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>LED3FLUN</p></td>
+<td><p>If nominal LED3 on: fluence (ADU)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>LED3CURR</p></td>
+<td><p>If redundant LED3 on: current (mA)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>LED3FLUR</p></td>
+<td><p>If redundant LED3 on: fluence (ADU)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>LED4RAW</p></td>
+<td><p>LED4 current DAC value</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>LED4CURN</p></td>
+<td><p>If nominal LED4 on: current (mA)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>LED4FLUN</p></td>
+<td><p>If nominal LED4 on: fluence (ADU)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>LED4CURR</p></td>
+<td><p>If redundant LED4 on: current (mA)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>LED4FLUR</p></td>
+<td><p>If redundant LED4 on: fluence (ADU)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>LED5RAW</p></td>
+<td><p>LED5 current DAC value</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>LED5CURN</p></td>
+<td><p>If nominal LED5 on: current (mA)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>LED5FLUN</p></td>
+<td><p>If nominal LED5 on: fluence (ADU)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>LED5CURR</p></td>
+<td><p>If redundant LED5 on: current (mA)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>LED5FLUR</p></td>
+<td><p>If redundant LED5 on: fluence (ADU)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>LED6RAW</p></td>
+<td><p>LED6 current DAC value</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>LED6CURN</p></td>
+<td><p>If nominal LED6 on: current (mA)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>LED6FLUN</p></td>
+<td><p>If nominal LED6 on: fluence (ADU)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>LED6CURR</p></td>
+<td><p>If redundant LED6 on: current (mA)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>LED6FLUR</p></td>
+<td><p>If redundant LED6 on: fluence (ADU)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CI_STAT</p></td>
+<td><p>Charge injection status: On or Off</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CI_IDL</p></td>
+<td><p>If charge injection on: injection drain low bias (V)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CI_IDWID</p></td>
+<td><p>If charge injection on: injection drain pulse duration (s)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CI_IDDLY</p></td>
+<td><p>If charge injection on: injection drain low pulse delay (s)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CI_IG1</p></td>
+<td><p>If charge injection on: injection gate 1 voltage (V)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CI_IG2</p></td>
+<td><p>If charge injection on: injection gate 2 voltage (V)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CI_IJON</p></td>
+<td><p>If charge injection on: number of lines injected in each cycle</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>CI_IJOFF</p></td>
+<td><p>If charge injection on: number of lines without injection, after the CI_IJON lines injected, in each cycle</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>CI_VSTAR</p></td>
+<td><p>If charge injection on: image line where the pattern starts</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>CI_VEND</p></td>
+<td><p>If charge injection on: image line where the pattern ends</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>CI_TOI</p></td>
+<td><p>If charge injection on: image clock pulse edge overlap (us)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CI_TDWEL</p></td>
+<td><p>If charge injection on: dwell time inserted in waveform cycle(On or Off)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CI_IDH</p></td>
+<td><p>If charge injection on: injection drain high bias (V)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_STAT</p></td>
+<td><p>Trap pumping status: off, parallel, serial, multiple serial</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_PSHM</p></td>
+<td><p>If parallel trap pumping: shuffling mode: 123, 234, 341, 412</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_PDWEL</p></td>
+<td><p>If parallel trap pumping: parallel dwelling time within each pumping cycle (s)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_TOI</p></td>
+<td><p>If parallel trap pumping: phase time (s)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_PSHCY</p></td>
+<td><p>If parallel trap pumping: number of parallel shuffling cycles</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_SRO</p></td>
+<td><p>If serial trap pumping: number of readouts</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_SSHM1</p></td>
+<td><p>If serial trap pumping: shuffling mode: 12, 23</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_SDWE1</p></td>
+<td><p>If serial trap pumping: parallel dwelling time within each pumping cycle (s)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_SSHC1</p></td>
+<td><p>If serial trap pumping: number of serial shuffling cycles</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_SRD1</p></td>
+<td><p>If serial trap pumping: number of rows shuffled and read out</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_SSHM2</p></td>
+<td><p>If serial trap pumping: shuffling mode: 12, 23</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_SDWE2</p></td>
+<td><p>If serial trap pumping: parallel dwelling time within each pumping cycle (s)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_SSHC2</p></td>
+<td><p>If serial trap pumping: number of serial shuffling cycles</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_SRD2</p></td>
+<td><p>If serial trap pumping: number of rows shuffled and read out</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_SSHM3</p></td>
+<td><p>If serial trap pumping: shuffling mode: 12, 23</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_SDWE3</p></td>
+<td><p>If serial trap pumping: parallel dwelling time within each pumping cycle (s)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_SSHC3</p></td>
+<td><p>If serial trap pumping: number of serial shuffling cycles</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_SRD3</p></td>
+<td><p>If serial trap pumping: number of rows shuffled and read out</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_SSHM4</p></td>
+<td><p>If serial trap pumping: shuffling mode: 12, 23</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_SDWE4</p></td>
+<td><p>If serial trap pumping: parallel dwelling time within each pumping cycle (s)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_SSHC4</p></td>
+<td><p>If serial trap pumping: number of serial shuffling cycles</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_SRD4</p></td>
+<td><p>If serial trap pumping: number of rows shuffled and read out</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_SSHM5</p></td>
+<td><p>If serial trap pumping: shuffling mode: 12, 23</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_SDWE5</p></td>
+<td><p>If serial trap pumping: parallel dwelling time within each pumping cycle (s)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_SSHC5</p></td>
+<td><p>If serial trap pumping: number of serial shuffling cycles</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_SRD5</p></td>
+<td><p>If serial trap pumping: number of rows shuffled and read out</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_SSHM6</p></td>
+<td><p>If serial trap pumping: shuffling mode: 12, 23</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_SDWE6</p></td>
+<td><p>If serial trap pumping: parallel dwelling time within each pumping cycle (s)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_SSHC6</p></td>
+<td><p>If serial trap pumping: number of serial shuffling cycles</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_SRD6</p></td>
+<td><p>If serial trap pumping: number of rows shuffled and read out</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_SSHM7</p></td>
+<td><p>If serial trap pumping: shuffling mode: 12, 23</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_SDWE7</p></td>
+<td><p>If serial trap pumping: parallel dwelling time within each pumping cycle (s)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_SSHC7</p></td>
+<td><p>If serial trap pumping: number of serial shuffling cycles</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_SRD7</p></td>
+<td><p>If serial trap pumping: number of rows shuffled and read out</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_SSHM8</p></td>
+<td><p>If serial trap pumping: shuffling mode: 12, 23</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_SDWE8</p></td>
+<td><p>If serial trap pumping: parallel dwelling time within each pumping cycle (s)</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_SSHC8</p></td>
+<td><p>If serial trap pumping: number of serial shuffling cycles</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TP_SRD8</p></td>
+<td><p>If serial trap pumping: number of rows shuffled and read out</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>M2_POS</p></td>
+<td><p>The M2 focus position</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>M2MTEMP</p></td>
+<td><p>The M2 mechanism temperature, which correlates with the M2 focus</p></td>
+<td><p>double</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Extension headers</strong></p>
+<p>Each extension shall contain the CCD and quadrant identification. CCD will be identified with the numbering shown above (‘1-1’, ‘1-2’,…, ‘6-6’) and the quadrant by the letters ‘E’, ‘F’, ‘G’ or ‘H’ according to <a class="reference internal" href="#quadorgccd"><span class="std std-numref">Fig. 9</span></a>.</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>SCI.n</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="33"><p>Keywords</p></td>
+<td><p>DETID</p></td>
+<td><p>CCD-ID field from science TM (0-35)</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>EXTNAME</p></td>
+<td><p>Format: CCD row-CCD column.quadrant id, e.g. 2.3-H</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CCDID</p></td>
+<td><p>e.g. Detector ID, e.g. ‘0-0’, ‘1-1’ … ‘6-6’</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>QUADID</p></td>
+<td><p>e.g. Quadrant ID, e.g. ‘E’, ‘F’, ‘G’ or ‘H’</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>ROEID</p></td>
+<td><p>ROE ID: 1-12</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>ROECTV</p></td>
+<td><p>ROE configuration table version</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>BUNIT</p></td>
+<td><p>Pixel data unit, e.g. ‘electrons’ or ‘adu’</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS1</p></td>
+<td></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS2</p></td>
+<td></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>BITPIX</p></td>
+<td></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>PRESCANX</p></td>
+<td><p>number of serial prescan pixels, e.g 51</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>OVRSCANX</p></td>
+<td><p>number of serial overscan pixels, e.g 29</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>OVRSCANY</p></td>
+<td><p>number of parallel overscan pixels, e.g 20</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXPDUR1</p></td>
+<td><p>Nominal/Short, nominal with CI, Flat: duration (s) between shutter start opening and end closing. Other: duration (s) between end flushing and start readout.</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>EXPDUR2</p></td>
+<td><p>Nominal/Short, nominal with CI, Flat: duration (s) between shutter fully open and start closing. Other: 0.</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>WCSAXES</p></td>
+<td><p>Number of axes in the WCS description. This keyword must precede all WCS keywords except NAXIS in the HDU.</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>CRVAL1</p></td>
+<td><p>Right ascension at ref pixel</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRVAL2</p></td>
+<td><p>Declination at ref pixel</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CRPIX1</p></td>
+<td><p>Reference pixel x coordinate</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRPIX2</p></td>
+<td><p>Reference pixel y coordinate</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CD1_1</p></td>
+<td><p>Translation matrix element</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CD1_2</p></td>
+<td><p>Translation matrix element</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CD2_1</p></td>
+<td><p>Translation matrix element</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CD2_2</p></td>
+<td><p>Translation matrix element</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CTYPE1</p></td>
+<td><p>Coordinamte 1 type</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CTYPE2</p></td>
+<td><p>Coordinamte 2 type</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CUNIT1</p></td>
+<td><p>Physical units of CRVAL1</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CUNIT2</p></td>
+<td><p>Physical units of CRVAL2</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>RADESYS</p></td>
+<td><p>Coordinate reference frame, e.g. ‘FK5’</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CMPRTSCI</p></td>
+<td><p>Quadrant image compression ratio obtained on-board</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>ROETEMP</p></td>
+<td><p>Mean ROE Video Board temperature</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>DETTEMP</p></td>
+<td><p>Mean Detector (CCD) temperature</p></td>
+<td><p>double</p></td>
+</tr>
+</tbody>
+</table>
+<p>On the next LE1 PF release, these two keywords value will be modified or added:</p>
+<ol class="arabic">
+<li><p>Predicted / instantaneous spacecraft velocities in TBD referential:</p>
+<p>The spacecraft instantaneous velocity will be used to correct the velocity aberration (astrometric effect which produces an apparent displacement of celestial objects about their true positions, dependent on the velocity of the observer).
+In case the instantaneous spacecraft velocities were not available in time to be included in the LE1 data product we would use a predicted velocity to apply a first approximative correction that will be refined afterwards with the instantaneous value.</p>
+</li>
+<li><p>Temperatur of the CCD check with VIS IDT that this data is available as such (which temperature sensors are there, which data will be available on ground?).</p></li>
+<li><p>Temperature of the telescope.</p></li>
+<li><p>File checksum.</p></li>
+</ol>
+</section>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../../index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Vis Raw Frame Product</a><ul>
+<li><a class="reference internal" href="#data-product-name">Data product name</a></li>
+<li><a class="reference internal" href="#data-product-custodian">Data product custodian</a></li>
+<li><a class="reference internal" href="#name-of-the-schema-file">Name of the Schema file</a></li>
+<li><a class="reference internal" href="#dpdd-version">DPDD version</a></li>
+<li><a class="reference internal" href="#processing-element-s-creating-using-the-data-product">Processing Element(s) creating/using the data product</a></li>
+<li><a class="reference internal" href="#processing-function-using-the-data-product">Processing function using the data product</a></li>
+<li><a class="reference internal" href="#data-product-elements">Data product elements</a></li>
+<li><a class="reference internal" href="#detailed-description-of-the-data-product">Detailed description of the data product</a><ul>
+<li><a class="reference internal" href="#data-encoding">Data encoding</a></li>
+<li><a class="reference internal" href="#header-content">Header content</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="le1_nisprawframe.html"
+                          title="previous chapter">NISP Raw Frame Product</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="../../simdpd/simindex.html"
+                          title="next chapter">SIM Data Products</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../../_sources/le1dpd/dpcards/le1_visrawframe.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="../../simdpd/simindex.html" title="SIM Data Products"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="le1_nisprawframe.html" title="NISP Raw Frame Product"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../le1index.html" >LE1 Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Vis Raw Frame Product</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

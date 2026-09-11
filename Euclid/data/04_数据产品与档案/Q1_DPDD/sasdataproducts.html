@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>Data Products in SAS &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="_static/classic.css" />
+    
+    <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
+    <script src="_static/jquery.js"></script>
+    <script src="_static/underscore.js"></script>
+    <script src="_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="_static/doctools.js"></script>
+    <script src="_static/sphinx_highlight.js"></script>
+    
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Introduction" href="Introduction.html" />
+    <link rel="prev" title="Data Product Custodians" href="custodians.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="Introduction.html" title="Introduction"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="custodians.html" title="Data Product Custodians"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Data Products in SAS</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="data-products-in-sas">
+<span id="sasdataproducts"></span><h1>Data Products in SAS<a class="headerlink" href="#data-products-in-sas" title="Permalink to this heading">¶</a></h1>
+<p>ESA is not serving all the SGS data products in the Euclid <a class="reference internal" href="acronyms.html#term-SAS"><span class="xref std std-term">SAS</span></a>, but only a subset of them. For each SGS product that is served through <a class="reference internal" href="acronyms.html#term-SAS"><span class="xref std std-term">SAS</span></a>, each FITS file that belong to the product will be served. For example, for the :ref:<a href="#id1"><span class="problematic" id="id2">`</span></a>DpdVisCalibratedQuadFrame &lt;VISCalibratedQuadFrame&gt;, you will find:</p>
+<ul class="simple">
+<li><p>the VIS individual exposure FITS file with its SCI, RMS and FLG numerous extensions (one per quadrant).</p></li>
+<li><p>the VIS weight map FITS file.</p></li>
+<li><p>the VIS Background map FITS file.</p></li>
+<li><p>the VIS PSF FITS file.</p></li>
+</ul>
+<p>What is missing in the <a class="reference internal" href="acronyms.html#term-SAS"><span class="xref std std-term">SAS</span></a> is all the metadata around <a class="reference internal" href="acronyms.html#term-DPS"><span class="xref std std-term">DPS</span></a> that allow for the <a class="reference internal" href="acronyms.html#term-SGS"><span class="xref std std-term">SGS</span></a> pipelines to query in detail the data and run on selected subsets.</p>
+<p>That being said, the documentation given here in the <a class="reference internal" href="acronyms.html#term-DPDD"><span class="xref std std-term">DPDD</span></a> applies to the version of the products hosted in the SAS. The following sections give the list of the products available in the Q1 SAS instances.</p>
+<section id="data-products-in-the-q1-sas">
+<h2>Data Products in the Q1 SAS<a class="headerlink" href="#data-products-in-the-q1-sas" title="Permalink to this heading">¶</a></h2>
+<p>The products you will find in the Q1  SAS are:</p>
+<ul class="simple">
+<li><p>Level 1 (PV Phase only, all data)</p>
+<ul>
+<li><p><a class="reference internal" href="le1dpd/dpcards/le1_visrawframe.html#le1visrawframe"><span class="std std-ref">DpdVisRawFrame</span></a></p></li>
+<li><p><a class="reference internal" href="le1dpd/dpcards/le1_nisprawframe.html#le1nisprawframe"><span class="std std-ref">DpdNispRawFrame</span></a></p></li>
+</ul>
+</li>
+<li><p>Level 2</p>
+<ul>
+<li><p><a class="reference internal" href="visdpd/visintro.html#visintro"><span class="std std-ref">VIS products</span></a></p>
+<ul>
+<li><p><a class="reference internal" href="visdpd/dpcards/vis_calibratedquadframe.html#viscalibratedquadframe"><span class="std std-ref">DpdVisCalibratedQuadFrame</span></a></p></li>
+<li><p><a class="reference internal" href="visdpd/dpcards/vis_calibratedframecatalog.html#dpdviscalibratedframecatalog"><span class="std std-ref">DpdVisCalibratedFrameCatalog</span></a></p></li>
+</ul>
+</li>
+<li><p><a class="reference internal" href="nirdpd/nirintro.html#nirintro"><span class="std std-ref">NIR products</span></a></p>
+<ul>
+<li><p><a class="reference internal" href="nirdpd/dpcards/nir_calibratedframe.html#nircalibratedframe"><span class="std std-ref">DpdNirCalibratedFrame</span></a></p></li>
+<li><p><a class="reference internal" href="nirdpd/dpcards/nir_calibratedframecatalog.html#nircalibratedframecatalog"><span class="std std-ref">DpdNirCalibratedFrameCatalog</span></a></p></li>
+</ul>
+</li>
+<li><p><a class="reference internal" href="merdpd/merintro.html#merintro"><span class="std std-ref">MER products</span></a></p>
+<ul>
+<li><p><a class="reference internal" href="merdpd/dpcards/mer_bksmosaic.html#merbksmosaic"><span class="std std-ref">DpdMerBksMosaic</span></a></p></li>
+<li><p><a class="reference internal" href="merdpd/dpcards/mer_finalcatalog.html#merfinalcatalog"><span class="std std-ref">DpdMerFinalCatalog</span></a></p></li>
+<li><p><a class="reference internal" href="merdpd/dpcards/mer_segmentationmap.html#mersegmentationmap"><span class="std std-ref">DpdMerSegmentationMap</span></a></p></li>
+</ul>
+</li>
+<li><p><a class="reference internal" href="phzdpd/phzintro.html#phzintro"><span class="std std-ref">PHZ products</span></a></p>
+<ul>
+<li><p><a class="reference internal" href="phzdpd/dpcards/phz_phzpfoutputcatalog.html#phzpfoutputcatalog"><span class="std std-ref">DpdPhzPfOutputCatalog</span></a></p></li>
+<li><p><a class="reference internal" href="phzdpd/dpcards/phz_phzpfoutputforl3.html#phzpfoutputforl3"><span class="std std-ref">DpdPhzPfOutputForL3</span></a></p></li>
+</ul>
+</li>
+<li><p><a class="reference internal" href="sirdpd/sirintro.html#sirintro"><span class="std std-ref">SIR products</span></a></p>
+<ul>
+<li><p><a class="reference internal" href="sirdpd/dpcards/sir_scienceframe.html#sirscienceframe"><span class="std std-ref">DpdSirScienceFrame</span></a></p></li>
+<li><p><a class="reference internal" href="sirdpd/dpcards/sir_combinedspectra.html#sircombinedspectra"><span class="std std-ref">DpdSirCombinedSpectra</span></a></p></li>
+</ul>
+</li>
+<li><p><a class="reference internal" href="spedpd/speintro.html#speintro"><span class="std std-ref">SPE products</span></a></p>
+<ul>
+<li><p><a class="reference internal" href="spedpd/dpcards/spe_spepfoutputcatalog.html#spepfoutputcatalog"><span class="std std-ref">DpdSpePfOutputCatalog</span></a></p></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p>Level 3</p>
+<ul>
+<li><p><a class="reference internal" href="le3dpd/id/vmpz-id/vmpz-idintro.html#vmpzidintro"><span class="std std-ref">VMPZ-ID products</span></a></p>
+<ul>
+<li><p><a class="reference internal" href="le3dpd/id/vmpz-id/dpcards/vmpzid_healpix_bitmask.html#vmpzidhealpixbitmask"><span class="std std-ref">DpdHealpixBitMaskVMPZ</span></a></p></li>
+<li><p><a class="reference internal" href="le3dpd/id/vmpz-id/dpcards/vmpzid_healpix_coverage.html#vmpzidhealpixcoveragemask"><span class="std std-ref">DpdHealpixCoverageVMPZ</span></a></p></li>
+<li><p><a class="reference internal" href="le3dpd/id/vmpz-id/dpcards/vmpzid_healpix_depthmap.html#vmpzidhealpixdepth"><span class="std std-ref">DpdHealpixCoverageMaskVMPZ</span></a></p></li>
+<li><p><a class="reference internal" href="le3dpd/id/vmpz-id/dpcards/vmpzid_healpix_footprint.html#vmpzidhealpixfootprintmask"><span class="std std-ref">DpdHealpixFootprintMaskVMPZ</span></a></p></li>
+<li><p><a class="reference internal" href="le3dpd/id/vmpz-id/dpcards/vmpzid_healpix_infomap.html#vmpzidhealpixinfomap"><span class="std std-ref">DpdHealpixInfoMapVMPZ</span></a></p></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Data Products in SAS</a><ul>
+<li><a class="reference internal" href="#data-products-in-the-q1-sas">Data Products in the Q1 SAS</a></li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="custodians.html"
+                          title="previous chapter">Data Product Custodians</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="Introduction.html"
+                          title="next chapter">Introduction</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="_sources/sasdataproducts.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="Introduction.html" title="Introduction"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="custodians.html" title="Data Product Custodians"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Data Products in SAS</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

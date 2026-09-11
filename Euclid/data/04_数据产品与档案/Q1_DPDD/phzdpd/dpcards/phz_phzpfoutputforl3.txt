@@ -1,0 +1,1389 @@
+Source URL: https://euclid.esac.esa.int/dr/q1/dpdd/phzdpd/dpcards/phz_phzpfoutputforl3.html
+Title: PHZ PF output catalog product for LE3 — EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+
+PHZ PF output catalog product for LE3 — EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+Navigation
+index
+next
+|
+previous
+|
+EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+»
+PHZ Data Products
+»
+PHZ PF output catalog product for LE3
+PHZ PF output catalog product for LE3
+¶
+[Output Product]
+Data Product Name
+¶
+DpdPhzPfOutputForL3
+Data Product Custodian
+¶
+PHZ
+Name of the Schema File
+¶
+euc-phz-PhzPfOutputForL3.xsd
+Data Product Elements
+¶
+Header
+:
+object of type sys:genericHeader
+Data
+:
+object of type phz:phzPfOutputForL3
+QualityFlags
+:
+object of type dqc:sqfPlaceHolder
+Parameters
+:
+object of type ppr:genericKeyValueParameters
+Schema documentation tag
+¶
+Documentation for data product element dpdPhzPfOutputForL3:
+This product contains the PHZ PF output catalog destinated to L3 . This consists of 7 different files, one containing the classification columns, 4 containing the physical parameters columns (for the different type of objects) one containing the star class and the last containing the list of globular cluster.
+Documentation for data product element Header:
+The generic header of the product.
+Detailed Description of the Data Product
+¶
+The information carried by this product are split in 7 FITS files:
+Classification Catalog
+Physical Parameters Catalog
+AGN Physical Parameters Catalog
+(not used for now)
+QSO Physical Parameters Catalog
+NIR Physical Parameters Catalog
+Globular Cluster Catalog
+Star Template
+Processing Element(s) creating/using the data product
+¶
+This product is created by the
+PHZ Catalog Merger
+processing element of the PHZ PF, which merges the outputs of the following PHZ PF processing elements:
+Phosphoros
+(PHZ PDF and SED information),
+NNPZ
+(PHZ PDF and SED information),
+PDF Statistics
+(statistical information of the PDF) and
+Classification
+(Classification information).
+Processing function using the data product
+¶
+PHZ PF output product to be used by LE3 PFs.
+They are described in details bellow:
+Classification Catalog
+¶
+This part of the product is a FITS binary table containing the photometric redshift and its PDF, as it is computed by the PHZ PF. The table is expected to follow the format described by the phz.classificationCatalog version 0.9 description, which defines the following columns:
+Catalog
+: 11 columns table
+Name
+Description
+Unit
+Format
+OBJECT_ID
+Unique ID of the object in the survey, as set by MER
+NA
+FITS
+K
+CONFIGURATION
+Encode the Photometric band configuration (indicating also the number of missing columns)
+NA
+FITS
+J
+PHZ_STAR_PROB
+The probability of the object to be a star
+NA
+FITS
+E
+PHZ_GAL_PROB
+The probability of the object to be a galaxy
+NA
+FITS
+E
+PHZ_QSO_PROB
+The probability of the object to be a QSO
+NA
+FITS
+E
+PHZ_GLOB_CL_PROB
+The probability of the object to be a Globular Cluster
+NA
+FITS
+E
+PHZ_CLASSIFICATION
+Classification flag:
+|
+1 if the source is accepted as star,
+|
+2 if it is accepted as a galaxy
+|
+4 if it is accepted as a QSO
+|
+8 if the source is accepted as a globular Cluster
+NA
+FITS
+J
+STAR_THRESHOLD
+The star probability above which the object is accepted as a star
+NA
+FITS
+E
+GALAXY_THRESHOLD
+The galaxy probability above which the object is accepted as a galaxy
+NA
+FITS
+E
+QSO_THERSHOLD
+The QSO probability above which the object is accepted as a QSO
+NA
+FITS
+E
+GLOBC_THRESHOLD
+The globular cluster probability above which the object is accepted as a globular cluster
+NA
+FITS
+E
+Physical parameters catalog
+¶
+This part of the product is a FITS binary table containing the physical parameters and their PDFs, as they are computed by the PHZ PF. The table is expected to follow the format described by the phz.physicalParametersCatalog version 0.9 description, which defines the following columns:
+Catalog
+: 93 columns table
+Name
+Description
+Unit
+Format
+OBJECT_ID
+Unique ID of the object in the survey, as set by MER
+NA
+FITS
+K
+PHYS_PARAM_FLAGS
+A 64 bit integer containing the flags of the physical parameters processing (TBD)
+NA
+FITS
+J
+PHZ_PDF_NN_ID
+A vector containing the neighbor id
+NA
+FITS
+30J
+PHZ_PDF_NN_WEIGHT
+A vector containing the neighbor weight
+NA
+FITS
+30E
+PHZ_PDF_NN_SCALE
+A vector containing the neighbor scale
+NA
+FITS
+30E
+QUALITY_FLAG
+Quality flag
+NA
+FITS
+J
+PHZ_PP_MEDIAN_REDSHIFT
+Point-estimate: Redshift median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_REDSHIFT
+Point-estimate: Redshift mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_REDSHIFT
+Redshift median vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_SCALING
+Point-estimate: Absolute Scaling of the template [in solar Lum] median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_SCALING
+Point-estimate: Absolute Scaling of the template [in solar Lum] mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_SCALING
+Absolute Scaling of the template [in solar Lum] vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_AGNEBV
+Point-estimate: AGN E(B-V) median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_AGNEBV
+Point-estimate: AGN E(B-V) mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_AGNEBV
+AGN E(B-V) vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_AGNLBOL
+Point-estimate: AGN bolometric luminosity median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_AGNLBOL
+Point-estimate: AGN bolometric luminosity median of PDF
+NA
+FITS
+E
+PHZ_PP_68_AGNLBOL
+AGN bolometric luminosity vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_AGNLUMFRAC
+Point-estimate: AGN LUM FRAC median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_AGNLUMFRAC
+Point-estimate: AGN LUM FRAC mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_AGNLUMFRAC
+AGN LUM FRAC vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_AV
+Point-estimate: AV median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_AV
+Point-estimate: AV mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_AV
+AV vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_DUSTLAWHEIGHT
+Point-estimate: DUST LAW HEIGHT median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_DUSTLAWHEIGHT
+Point-estimate: DUST LAW HEIGHT mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_DUSTLAWHEIGHT
+DUST LAW HEIGHT vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_DUSTLAWSLOPE
+Point-estimate: DUST LAW SLOPE median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_DUSTLAWSLOPE
+Point-estimate: DUST LAW SLOPE mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_DUSTLAWSLOPE
+DUST LAW SLOPE vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_DUSTLAWWIDTH
+Point-estimate: DUST LAW WIDTH median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_DUSTLAWWIDTH
+Point-estimate: DUST LAW WIDTH mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_DUSTLAWWIDTH
+DUST LAW WIDTH vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_MB
+Point-estimate: absolute magnitude in the B median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_MB
+Point-estimate: absolute magnitude in the B mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_MB
+Absolute magnitude in the band: B vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_MFUV
+Point-estimate: absolute magnitude in the FUV band: median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_MFUV
+Point-estimate: absolute magnitude in the FUV band: mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_MFUV
+Absolute magnitude in the band: FUV vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_MH
+Point-estimate: absolute magnitude in the H band: median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_MH
+Point-estimate: absolute magnitude in the H band: mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_MH
+Absolute magnitude in the band: H vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_MI
+Point-estimate: absolute magnitude in the I band: median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_MI
+Point-estimate: absolute magnitude in the I band: mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_MI
+Absolute magnitude in the band: I vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_MJ
+Point-estimate: absolute magnitude in the J band: median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_MJ
+Point-estimate: absolute magnitude in the J band: mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_MJ
+Absolute magnitude in the band: J vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_MKs
+Point-estimate: absolute magnitude in the KS band: median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_MKs
+Point-estimate: absolute magnitude in the KS band: mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_MKs
+Absolute magnitude in the band: KS vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_MNUV
+Point-estimate: absolute magnitude in the NUV band: median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_MNUV
+Point-estimate: absolute magnitude in the NUV band: mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_MNUV
+Absolute magnitude in the band: NUV vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_MR
+Point-estimate: absolute magnitude in the R band: median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_MR
+Point-estimate: absolute magnitude in the R band: mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_MR
+Absolute magnitude in the band: R vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_MU
+Point-estimate: absolute magnitude in the U band: median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_MU
+Point-estimate: absolute magnitude in the U band: mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_MU
+Absolute magnitude in the band: U vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_MV
+Point-estimate: absolute magnitude in the V band: median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_MV
+Point-estimate: absolute magnitude in the V band: mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_MV
+Absolute magnitude in the band: V vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_MVIS
+Point-estimate: absolute magnitude in the VIS median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_MVIS
+Point-estimate: absolute magnitude in the VIS mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_MVIS
+Absolute magnitude in the VIS  band: vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_MY
+Point-estimate: absolute magnitude in the Y band: median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_MY
+Point-estimate: absolute magnitude in the Y band: mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_MY
+Absolute magnitude in the Y band: vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_MZ
+Point-estimate: absolute magnitude in the Z band: median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_MZ
+Point-estimate: absolute magnitude in the Z band: mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_MZ
+Absolute magnitude in the Z band: vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_SFHAGE
+Point-estimate: SFH AGE median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_SFHAGE
+Point-estimate: SFH AGE mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_SFHAGE
+SFH AGE vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_SFHTIMESCALE
+Point-estimate: SFH TIMESCALE median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_SFHTIMESCALE
+Point-estimate: SFH TIMESCALE mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_SFHTIMESCALE
+SFH TIMESCALE vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_SFR
+Point-estimate: log10(SFR[Msun/yr])) median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_SFR
+Point-estimate: log10(SFR[Msun/yr])) mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_SFR
+log10(SFR[Msun/yr])) vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_STELLARMASS
+Point-estimate: log10(STELLAR MASS[Msun]) median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_STELLARMASS
+Point-estimate: log10(STELLAR MASS[Msun]) mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_STELLARMASS
+log10(STELLAR MASS[Msun])  vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_MASSFORMED
+Point-estimate: log10(MASS FORMED[Msun]) (MASS FORMED = integral of the SFR)  median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_MASSFORMED
+Point-estimate: log10(MASS FORMED[Msun]) (MASS FORMED = integral of the SFR)  mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_MASSFORMED
+log10(MASS FORMED[Msun])(MASS FORMED = integral of the SFR) vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+PHZ_PP_MEDIAN_STELLARMETALLICITY
+Point-estimate: STELLAR METALLICITY median of PDF
+NA
+FITS
+E
+PHZ_PP_MODE_STELLARMETALLICITY
+Point-estimate: STELLAR METALLICITY mode of PDF
+NA
+FITS
+E
+PHZ_PP_68_STELLARMETALLICITY
+STELLAR METALLICITY vector containing the lower and upper bound for the 68% of PDF
+NA
+FITS
+2E
+GALAXYCLASS
+Galaxy Class
+NA
+FITS
+K
+SFHTYPE
+SFH Type
+NA
+FITS
+K
+IMF
+IMF
+NA
+FITS
+K
+AGN Physical parameters catalog
+¶
+This part of the product is a FITS binary table containing the physical parameters and their PDFs, as they are computed by the PHZ PF. The table is expected to follow the format described by the phz.AgnPhysicalParametersCatalog version 0.9 description, which defines the following columns:
+Catalog
+: 6 columns table
+Name
+Description
+Unit
+Format
+OBJECT_ID
+Unique ID of the object in the survey, as set by MER
+NA
+FITS
+K
+PHYS_PARAM_FLAGS
+A 64 bit integer containing the flags of the physical parameters processing (TBD)
+NA
+FITS
+K
+PHZ_PDF_NN_ID
+A vector containing the neighbor id
+NA
+FITS
+100E
+PHZ_PDF_NN_WEIGHT
+A vector containing the neighbor weight
+NA
+FITS
+100E
+PHZ_PDF_NN_SCALE
+A vector containing the neighbor scale
+NA
+FITS
+100E
+QUALITY_FLAG
+Quality flag
+NA
+FITS
+E
+QSO Physical parameters catalog
+¶
+This part of the product is a FITS binary table containing the physical parameters and their PDFs, as they are computed by the PHZ PF. The table is expected to follow the format described by the phz.QsoPhysicalParametersCatalog version 0.9 description, which defines the following columns:
+Catalog
+: 55 columns table
+Name
+Description
+Unit
+Format
+OBJECT_ID
+Unique ID of the object in the survey, as set by MER
+NA
+FITS
+K
+Z-1D-PDF
+A vector containing the PHZ PDF values, see header for the binning
+NA
+FITS
+121D
+region-Index
+Region of the template Grid whith the best fitted model
+NA
+FITS
+K
+SED
+Name of the best fitted SED
+NA
+FITS
+16A
+SED-Index
+Index of the best fitted SED
+NA
+FITS
+K
+ReddeningCurve
+Name of the best fitted ReddeningCurve
+NA
+FITS
+16A
+ReddeningCurve-Index
+Index of the best fitted ReddeningCurve
+NA
+FITS
+K
+E(B-V)
+Value of the best fitted E(B-V)
+NA
+FITS
+D
+E(B-V)-Index
+Index of the best fitted E(B-V)
+NA
+FITS
+K
+Z
+Value of the best fitted redshift
+NA
+FITS
+D
+Z-Index
+Index of the best fitted redshift
+NA
+FITS
+K
+Scale
+Scale of the best fitted model
+NA
+FITS
+D
+Posterior-Log
+Posterior-Log
+NA
+FITS
+D
+Likelihood-Log
+Likelihood-Log
+NA
+FITS
+D
+1DPDF-Peak-Z
+1DPDF-Peak-Z
+NA
+FITS
+D
+FLUX_U_EXT_LSST_Corrected
+FLUX U EXT LSST Corrected
+NA
+FITS
+D
+FLUXERR_U_EXT_LSST_Corrected
+FLUXERR U EXT LSST Corrected
+NA
+FITS
+D
+FLUX_G_EXT_LSST_Corrected
+FLUX G EXT LSST Corrected
+NA
+FITS
+D
+FLUXERR_G_EXT_LSST_Corrected
+FLUXERR G EXT LSST Corrected
+NA
+FITS
+D
+FLUX_R_EXT_LSST_Corrected
+FLUX R EXT LSST Corrected
+NA
+FITS
+D
+FLUXERR_R_EXT_LSST_Corrected
+FLUXERR R EXT LSST Corrected
+NA
+FITS
+D
+FLUX_I_EXT_LSST_Corrected
+FLUX I EXT LSST Corrected
+NA
+FITS
+D
+FLUXERR_I_EXT_LSST_Corrected
+FLUXERR I EXT LSST Corrected
+NA
+FITS
+D
+FLUX_Z_EXT_LSST_Corrected
+FLUX Z EXT LSST Corrected
+NA
+FITS
+D
+FLUXERR_Z_EXT_LSST_Corrected
+FLUXERR Z EXT LSST Corrected
+NA
+FITS
+D
+FLUX_U_EXT_DECAM_Corrected
+FLUX U EXT DECAM Corrected
+NA
+FITS
+D
+FLUXERR_U_EXT_DECAM_Corrected
+FLUXERR U EXT DECAM Corrected
+NA
+FITS
+D
+FLUX_G_EXT_DECAM_Corrected
+FLUX G EXT DECAM Corrected
+NA
+FITS
+D
+FLUXERR_G_EXT_DECAM_Corrected
+FLUXERR G EXT DECAM Corrected
+NA
+FITS
+D
+FLUX_R_EXT_DECAM_Corrected
+FLUX R EXT DECAM Corrected
+NA
+FITS
+D
+FLUXERR_R_EXT_DECAM_Corrected
+FLUXERR R EXT DECAM Corrected
+NA
+FITS
+D
+FLUX_I_EXT_DECAM_Corrected
+FLUX I EXT DECAM Corrected
+NA
+FITS
+D
+FLUXERR_I_EXT_DECAM_Corrected
+FLUXERR I EXT DECAM Corrected
+NA
+FITS
+D
+FLUX_Z_EXT_DECAM_Corrected
+FLUX Z EXT DECAM Corrected
+NA
+FITS
+D
+FLUXERR_Z_EXT_DECAM_Corrected
+FLUXERR Z EXT DECAM Corrected
+NA
+FITS
+D
+FLUX_U_EXT_MEGACAM_Corrected
+FLUX U EXT MEGACAM Corrected
+NA
+FITS
+D
+FLUXERR_U_EXT_MEGACAM_Corrected
+FLUXERR U EXT MEGACAM Corrected
+NA
+FITS
+D
+FLUX_G_EXT_HSC_Corrected
+FLUX G EXT HSC Corrected
+NA
+FITS
+D
+FLUXERR_G_EXT_HSC_Corrected
+FLUXERR G EXT HSC Corrected
+NA
+FITS
+D
+FLUX_R_EXT_MEGACAM_Corrected
+FLUX R EXT MEGACAM Corrected
+NA
+FITS
+D
+FLUXERR_R_EXT_MEGACAM_Corrected
+FLUXERR R EXT MEGACAM Corrected
+NA
+FITS
+D
+FLUX_I_EXT_PANSTARRS_Corrected
+FLUX I EXT PANSTARRS Corrected
+NA
+FITS
+D
+FLUXERR_I_EXT_PANSTARRS_Corrected
+FLUXERR I EXT PANSTARRS Corrected
+NA
+FITS
+D
+FLUX_Z_EXT_HSC_Corrected
+FLUX Z EXT HSC Corrected
+NA
+FITS
+D
+FLUXERR_Z_EXT_HSC_Corrected
+FLUXERR Z EXT HSC Corrected
+NA
+FITS
+D
+FLUX_Z_EXT_PANSTARRS_Corrected
+FLUX Z EXT PANSTARRS Corrected
+NA
+FITS
+D
+FLUXERR_Z_EXT_PANSTARRS_Corrected
+FLUXERR Z EXT PANSTARRS Corrected
+NA
+FITS
+D
+FLUX_VIS_Corrected
+FLUX VIS Corrected
+NA
+FITS
+D
+FLUXERR_VIS_Corrected
+FLUXERR VIS Corrected
+NA
+FITS
+D
+FLUX_Y_Corrected
+FLUX Y Corrected
+NA
+FITS
+D
+FLUXERR_Y_Corrected
+FLUXERR Y Corrected
+NA
+FITS
+D
+FLUX_J_Corrected
+FLUX J Corrected
+NA
+FITS
+D
+FLUXERR_J_Corrected
+FLUXERR J Corrected
+NA
+FITS
+D
+FLUX_H_Corrected
+FLUX H Corrected
+NA
+FITS
+D
+FLUXERR_H_Corrected
+FLUXERR H Corrected
+NA
+FITS
+D
+NIR Physical parameters catalog
+¶
+This part of the product is a FITS binary table containing the physical parameters and their PDFs, as they are computed by the PHZ PF. The table is expected to follow the format described by the phz.NirPhysicalParametersCatalog version 0.9 description, which defines the following columns:
+Catalog
+: 16 columns table
+Name
+Description
+Unit
+Format
+OBJECT_ID
+Unique ID of the object in the survey, as set by MER
+NA
+FITS
+K
+Z-1D-PDF
+A vector containing the PHZ PDF values, see header for the binning
+NA
+FITS
+681D
+region-Index
+Region of the template Grid whith the best fitted model
+NA
+FITS
+K
+SED
+Name of the best fitted SED
+NA
+FITS
+16A
+SED-Index
+Index of the best fitted SED
+NA
+FITS
+K
+ReddeningCurve
+Name of the best fitted ReddeningCurve
+NA
+FITS
+16A
+ReddeningCurve-Index
+Index of the best fitted ReddeningCurve
+NA
+FITS
+K
+E(B-V)
+Value of the best fitted E(B-V)
+NA
+FITS
+D
+E(B-V)-Index
+Index of the best fitted E(B-V)
+NA
+FITS
+K
+Z
+Value of the best fitted redshift
+NA
+FITS
+D
+Z-Index
+Index of the best fitted redshift
+NA
+FITS
+K
+Scale
+Scale of the best fitted model
+NA
+FITS
+D
+Posterior-Log
+Posterior-Log
+NA
+FITS
+D
+Likelihood-Log
+Likelihood-Log
+NA
+FITS
+D
+1DPDF-Peak-Z
+1DPDF-Peak-Z
+NA
+FITS
+D
+HIGH_Z_PROB
+Probability to be above z=6
+NA
+FITS
+D
+Globular Cluster Catalog
+¶
+This part of the product is a FITS binary table containing the list of Globular Cluster candidates. The table is expected to follow the format described by the phz.GlobularClusterCatalog version 0.9 description, which defines the following columns:
+Catalog
+: 3 columns table
+Name
+Description
+Unit
+Format
+OBJECT_ID
+Unique ID of the object in the survey, as set by MER
+NA
+FITS
+K
+RIGHT_ASCENSION
+Source barycenter RA coordinate (SExtractor ALPHA_J2000) decimal degrees
+NA
+FITS
+K
+DECLINATION
+Source barycenter DEC coordinate (SExtractor DELTA_J2000) decimal degrees
+NA
+FITS
+E
+Star Template
+¶
+This part of the product is a FITS binary table containing the the information about the objects identified as stars. The table is expected to follow the format described by the phz.StarTemplate version 0.9 description, which defines the following columns:
+Catalog
+: 56 columns table
+Name
+Description
+Unit
+Format
+OBJECT_ID
+Unique ID of the object in the survey, as set by MER
+NA
+FITS
+K
+region-Index
+Unique ID of the object in the survey, as set by MER
+NA
+FITS
+K
+SED
+Name of the best fitted SED
+NA
+FITS
+16A
+SED-Index
+Index of the best fitted SED
+NA
+FITS
+K
+ReddeningCurve
+Name of the best fitted ReddeningCurve
+NA
+FITS
+16A
+ReddeningCurve-Index
+Index of the best fitted ReddeningCurve
+NA
+FITS
+K
+E(B-V)
+Value of the best fitted E(B-V)
+NA
+FITS
+D
+E(B-V)-Index
+Index of the best fitted E(B-V)
+NA
+FITS
+K
+Z
+Value of the best fitted redshift
+NA
+FITS
+D
+Z-Index
+Index of the best fitted redshift
+NA
+FITS
+K
+Scale
+Scale of the best fitted model
+NA
+FITS
+D
+FEH
+Fe/H for the best fitted model
+NA
+FITS
+D
+LOGG
+log(G) for the best fitted model
+NA
+FITS
+D
+TEFF
+Temp. Effectif for the best fitted model
+K
+FITS
+D
+Posterior-Log
+Log of the Posterior for the best fitted model
+NA
+FITS
+D
+Likelihood-Log
+Log of the Likelihood for the best fitted model
+NA
+FITS
+D
+FLUX_U_EXT_LSST_Corrected
+FLUX U EXT LSST Corrected
+NA
+FITS
+D
+FLUXERR_U_EXT_LSST_Corrected
+FLUXERR U EXT LSST Corrected
+NA
+FITS
+D
+FLUX_G_EXT_LSST_Corrected
+FLUX G EXT LSST Corrected
+NA
+FITS
+D
+FLUXERR_G_EXT_LSST_Corrected
+FLUXERR G EXT LSST Corrected
+NA
+FITS
+D
+FLUX_R_EXT_LSST_Corrected
+FLUX R EXT LSST Corrected
+NA
+FITS
+D
+FLUXERR_R_EXT_LSST_Corrected
+FLUXERR R EXT LSST Corrected
+NA
+FITS
+D
+FLUX_I_EXT_LSST_Corrected
+FLUX I EXT LSST Corrected
+NA
+FITS
+D
+FLUXERR_I_EXT_LSST_Corrected
+FLUXERR I EXT LSST Corrected
+NA
+FITS
+D
+FLUX_Z_EXT_LSST_Corrected
+FLUX Z EXT LSST Corrected
+NA
+FITS
+D
+FLUXERR_Z_EXT_LSST_Corrected
+FLUXERR Z EXT LSST Corrected
+NA
+FITS
+D
+FLUX_U_EXT_DECAM_Corrected
+FLUX U EXT DECAM Corrected
+NA
+FITS
+D
+FLUXERR_U_EXT_DECAM_Corrected
+FLUXERR U EXT DECAM Corrected
+NA
+FITS
+D
+FLUX_G_EXT_DECAM_Corrected
+FLUX G EXT DECAM Corrected
+NA
+FITS
+D
+FLUXERR_G_EXT_DECAM_Corrected
+FLUXERR G EXT DECAM Corrected
+NA
+FITS
+D
+FLUX_R_EXT_DECAM_Corrected
+FLUX R EXT DECAM Corrected
+NA
+FITS
+D
+FLUXERR_R_EXT_DECAM_Corrected
+FLUXERR R EXT DECAM Corrected
+NA
+FITS
+D
+FLUX_I_EXT_DECAM_Corrected
+FLUX I EXT DECAM Corrected
+NA
+FITS
+D
+FLUXERR_I_EXT_DECAM_Corrected
+FLUXERR I EXT DECAM Corrected
+NA
+FITS
+D
+FLUX_Z_EXT_DECAM_Corrected
+FLUX Z EXT DECAM Corrected
+NA
+FITS
+D
+FLUXERR_Z_EXT_DECAM_Corrected
+FLUXERR Z EXT DECAM Corrected
+NA
+FITS
+D
+FLUX_U_EXT_MEGACAM_Corrected
+FLUX U EXT MEGACAM Corrected
+NA
+FITS
+D
+FLUXERR_U_EXT_MEGACAM_Corrected
+FLUXERR U EXT MEGACAM Corrected
+NA
+FITS
+D
+FLUX_G_EXT_HSC_Corrected
+FLUX G EXT HSC Corrected
+NA
+FITS
+D
+FLUXERR_G_EXT_HSC_Corrected
+FLUXERR G EXT HSC Corrected
+NA
+FITS
+D
+FLUX_R_EXT_MEGACAM_Corrected
+FLUX R EXT MEGACAM Corrected
+NA
+FITS
+D
+FLUXERR_R_EXT_MEGACAM_Corrected
+FLUXERR R EXT MEGACAM Corrected
+NA
+FITS
+D
+FLUX_I_EXT_PANSTARRS_Corrected
+FLUX I EXT PANSTARRS Corrected
+NA
+FITS
+D
+FLUXERR_I_EXT_PANSTARRS_Corrected
+FLUXERR I EXT PANSTARRS Corrected
+NA
+FITS
+D
+FLUX_Z_EXT_HSC_Corrected
+FLUX Z EXT HSC Corrected
+NA
+FITS
+D
+FLUXERR_Z_EXT_HSC_Corrected
+FLUXERR Z EXT HSC Corrected
+NA
+FITS
+D
+FLUX_Z_EXT_PANSTARRS_Corrected
+FLUX Z EXT PANSTARRS Corrected
+NA
+FITS
+D
+FLUXERR_Z_EXT_PANSTARRS_Corrected
+FLUXERR Z EXT PANSTARRS Corrected
+NA
+FITS
+D
+FLUX_VIS_Corrected
+FLUX VIS Corrected
+NA
+FITS
+D
+FLUXERR_VIS_Corrected
+FLUXERR VIS Corrected
+NA
+FITS
+D
+FLUX_Y_Corrected
+FLUX Y Corrected
+NA
+FITS
+D
+FLUXERR_Y_Corrected
+FLUXERR Y Corrected
+NA
+FITS
+D
+FLUX_J_Corrected
+FLUX J Corrected
+NA
+FITS
+D
+FLUXERR_J_Corrected
+FLUXERR J Corrected
+NA
+FITS
+D
+FLUX_H_Corrected
+FLUX H Corrected
+NA
+FITS
+D
+FLUXERR_H_Corrected
+FLUXERR H Corrected
+NA
+FITS
+D
+Table of Contents
+PHZ PF output catalog product for LE3
+Data Product Name
+Data Product Custodian
+Name of the Schema File
+Data Product Elements
+Schema documentation tag
+Detailed Description of the Data Product
+Processing Element(s) creating/using the data product
+Processing function using the data product
+Classification Catalog
+Physical parameters catalog
+AGN Physical parameters catalog
+QSO Physical parameters catalog
+NIR Physical parameters catalog
+Globular Cluster Catalog
+Star Template
+Previous topic
+PHZ PF output catalog product for WL
+Next topic
+SPE Data Products
+This Page
+Show Source
+Quick search
+Navigation
+index
+next
+|
+previous
+|
+EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+»
+PHZ Data Products
+»
+PHZ PF output catalog product for LE3
+© Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+Created using
+Sphinx
+5.3.0.

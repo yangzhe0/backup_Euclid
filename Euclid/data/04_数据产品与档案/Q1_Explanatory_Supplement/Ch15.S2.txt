@@ -1,0 +1,35 @@
+Source URL: https://euclid.esac.esa.int/dr/q1/expsup/Ch15.S2.html
+Title: 15.2 Known issues and limitation ‣ Chapter 15 Release Notes ‣ Part IV User Guide ‣ Euclid Explanatory Supplement Data Release Q1 Documentation release 1
+
+15.2 Known issues and limitation ‣ Chapter 15 Release Notes ‣ Part IV User Guide ‣ Euclid Explanatory Supplement Data Release Q1 Documentation release 1
+15
+Release Notes
+15.1
+Release content
+15.2.1
+Slitless Spectroscopy
+15.2
+Known issues and limitation
+We reproduce here part of the
+Euclid Quick Data Release (Q1) - Data release overview
+article.
+Q1 is the first release of
+Euclid
+data by the SGS in a sequence ultimately gearing up towards DR3 in the early 2030s. The data processing is not yet fully mature, and many of the processing functions have identified pathways towards improvements, some that will be implemented for DR1 and some whose development will be longer and appear in subsequent data releases. We take the opportunity to remind the users of Q1 data of a few important caveats to keep in mind when working with the data.
+15.2.1
+Slitless Spectroscopy
+15.2.2
+Low Surface Brightness features
+15.2.3
+MER Release Notes
+15.1
+Release content
+References
+15.2.1
+Slitless Spectroscopy
+Generated  on Wed Mar 19 02:06:10 2025 by
+L
+a
+T
+e
+XML

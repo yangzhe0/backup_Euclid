@@ -1,0 +1,131 @@
+Source URL: https://www.euclid-ec.org/public/mission/telescope/
+Title: Telescope – Euclid Consortium
+
+Telescope – Euclid Consortium
+Skip to content
+Euclid Consortium
+A space mission to map the Dark Universe
+The Mission
+Science
+Core Science
+Legacy Science
+Mission Components
+Satellite
+Telescope
+VIS
+NISP
+Data
+Surveys
+Simulations
+Ground Segment
+Timeline
+Public & Media
+Galleries
+Instrumentation
+Telescope
+Euclid Anniversary
+Morphology Tuning Fork
+Euclid Videos
+Euclid 3d model
+Press Releases
+Press Contacts
+Media Response
+For Scientists
+Overview
+Data release Q1
+Data release Q2
+Newsletter
+Publications
+Careers
+The Consortium
+About the EC
+Euclid Community
+Points of contact
+Equity, Diversity, and Conduct
+EC Founders
+EC Builders
+EC Roles
+STAR Prize
+2026
+2025
+2024
+2023
+2022
+2021
+2020
+2019
+2018
+2017
+Getting-Started Guide
+Internal (login required)
+The Euclid Blog
+Euclid Consortium
+A space mission to map the Dark Universe
+The Mission
+Science
+Core Science
+Legacy Science
+Mission Components
+Satellite
+Telescope
+VIS
+NISP
+Data
+Surveys
+Simulations
+Ground Segment
+Timeline
+Public & Media
+Galleries
+Instrumentation
+Telescope
+Euclid Anniversary
+Morphology Tuning Fork
+Euclid Videos
+Euclid 3d model
+Press Releases
+Press Contacts
+Media Response
+For Scientists
+Overview
+Data release Q1
+Data release Q2
+Newsletter
+Publications
+Careers
+Consortium
+About
+Euclid Community
+Points of Contact
+Equity, Diversity, and Conduct
+EC Founders
+EC Builders
+EC Roles
+STAR Prize
+Getting-Started Guide
+Internal (login required)
+Euclid Consortium Blog
+Telescope and Payload Module (PLM)
+The Payload Module (PLM) is under the responsibility of
+Airbus
+(Defence and Space). It comprises the telescope, the PLM thermal control system, the Fine Guidance Sensor (FGS), the VIS and NISP instruments (delivered to Airbus Defence and Space division by the Euclid Consortium) and the detectors (delivered by ESA), described in the next sections.
+This section focuses on the telescope and the optics (folding mirrors, dichroic beamsplitter plate) that feed the instrument.
+The telescope is a 1.2 m on axis 3-mirror Korsch cold telescope providing a field of view of 1.25 x 0.727 deg
+2
+. M1 is maintained at temperature below 130K with thermal stability better than 50mK. The mirrors and structures are all made in Silicon Carbide, a material with excellent thermo-elasticity and stifness and immune to radiations. The telescope design comprises a 3 degree-of-freedom mechanism for M2 focus and tilt correction that allows Airbus Defence and Space division to meet all requirements on the image quality for weak lensing science (ellipticity, FWHM, R
+2
+and encircled energy).
+Overview of the PLM sub-systems and optical design – Courtesy Airbus Defence and Space.
+The primary miror was delivered to ESA in 2019:
+The primary mirror (M1) of the Euclid telescope, together with representatives of Safran Reosc, the mirror manufacturer, and Airbus Defence and Space, in charge of developing the spacecraft’s payload module, including the telescope.
+Date: 14 November 2018, Copyright: Safran Reosc
+An overview of the PLM elements:
+Euclid’s payload module, which consists of a silicon baseplate supporting the telescope and two instruments. The visual imager is visible towards the top, which, with more than 600 mega pixels, will be one of the biggest cameras in space. The near-infrared spectrometer and photometer is to the right. The telescope’s primary and secondary mirrors are hidden from view and inside the white baffle with gold multi-layer insulation, underneath the baseplate in this orientation, @ESA
+© 2026 Euclid Consortium
+Contact
+Terms & Conditions
+Mastodon
+Bluesky
+Instagram
+YouTube
+Scroll to Top

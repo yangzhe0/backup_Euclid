@@ -1,0 +1,184 @@
+Source URL: https://euclid.esac.esa.int/dr/q1/dpdd/frontpage.html
+Title: Data Product Description Document - Q1 Data Release — EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+
+Data Product Description Document - Q1 Data Release — EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+Navigation
+index
+next
+|
+previous
+|
+EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+»
+Data Product Description Document - Q1 Data Release
+Data Product Description Document - Q1 Data Release
+¶
+Title
+The Euclid SGS Data Product Description Document
+Date
+2025-03-14
+Issue
+2.0     (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1 )
+Reference
+EUCL-EC-ICD-8-001
+Custodian
+Hervé Aussel (SGS Scientist)
+Prepared by
+Date
+Signature
+Hervé Aussel
+ECSGS Scientist
+2025-03-14
+Contributors
+Date
+Signature
+Marc Sauvage
+Former SGS Scientist
+Florian Dubath
+OU-PHZ
+Sandro Bardelli
+OU-LE3
+Massimo Brescia
+DQCT
+Andrea Bonchi
+OU-NIR
+Pierre Casenove
+LE1
+Stefano Cavuoti
+DQCT
+Pierre-Yves Chabaud
+OU-SPE
+Ross Collins
+OU-LE3
+Guiseppe Congedo
+OU-SHE
+Christopher Duncan
+OU-SHE
+Sam Farrens
+LE3 and CI
+Marco Fumana
+OU-SIR
+Javier Gracia Carpio
+OU-MER
+Eric Jullo
+OU-SIM
+Bryan Gillis
+OU-SHE
+José Carlos Gonzalez
+SOC
+Ben Granett
+OU-LE3
+Catherine Grenet
+OU-VIS
+Thomas Kitching
+WL-SWG
+John Mc Farland
+OU-EXT
+Ole Marggraf
+OU-LE3
+Federico Marulli
+OU-LE3
+Sergio Miranda la Hera
+LE3 and templates
+Michele Moresco
+OU-SPE
+James Nightingale
+OU-VIS
+Gianluca Polenta
+OU-NIR
+Loic Pollier
+OU-VIS
+Lado Samushia
+OU-LE3
+Christian Surace
+OU-SPE
+Florent Sureau
+OU-LE3
+Martin Vannier
+OU-LE3
+Lee Whittaker
+OU-LE3
+Martin Wiesmann
+DQCT
+Authorised
+Date
+Signature
+Guillermo Buenadicha
+SOC Manager
+Andrea Zacchei
+ECSGS Manager
+Agreed by
+Date
+Signature
+Approved by EC
+Date
+Signature
+Yannick Mellier
+EC Lead
+Approved by
+Date
+Signature
+Issue
+Date
+Page
+Description of change
+Author
+0.0
+03/05/17
+All
+Creation of the document
+MS
+0.1
+01/09/17
+front
+Added an official reference
+number to acknowledge the many
+contributions to the document
+MS
+1.0
+30/09/22
+All
+Version created for the
+GS-RR
+HA
+1.1
+01/03/24
+All
+Version created for the
+internal opening of the OTF SAS
+HA
+2.0rc
+04/03/24
+All
+Version created for the
+DM 10 switch
+HA
+2.0
+18/03/25
+All
+Q1 version
+HA
+Previous topic
+Welcome to the Euclid SGS Data Product Description Document
+Next topic
+Purpose and scope
+This Page
+Show Source
+Quick search
+Navigation
+index
+next
+|
+previous
+|
+EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+»
+Data Product Description Document - Q1 Data Release
+© Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+Created using
+Sphinx
+5.3.0.

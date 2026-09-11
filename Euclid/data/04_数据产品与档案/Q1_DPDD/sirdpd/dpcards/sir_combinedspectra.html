@@ -1,0 +1,595 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>Combined Spectra Product &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/classic.css" />
+    
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/sphinx_highlight.js"></script>
+    <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="EXT Data Products" href="../../extdpd/extindex.html" />
+    <link rel="prev" title="Science Frame Product" href="sir_scienceframe.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="../../extdpd/extindex.html" title="EXT Data Products"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="sir_scienceframe.html" title="Science Frame Product"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../sirindex.html" accesskey="U">SIR Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Combined Spectra Product</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="combined-spectra-product">
+<span id="sircombinedspectra"></span><h1>Combined Spectra Product<a class="headerlink" href="#combined-spectra-product" title="Permalink to this heading">¶</a></h1>
+<section id="data-product-name">
+<h2>Data product name<a class="headerlink" href="#data-product-name" title="Permalink to this heading">¶</a></h2>
+<p>DpdSirCombinedSpectra</p>
+</section>
+<section id="data-product-custodian">
+<h2>Data product custodian<a class="headerlink" href="#data-product-custodian" title="Permalink to this heading">¶</a></h2>
+<p>SIR</p>
+</section>
+<section id="data-model-tag">
+<h2>Data model tag<a class="headerlink" href="#data-model-tag" title="Permalink to this heading">¶</a></h2>
+<p>R-10.0</p>
+</section>
+<section id="name-of-the-schema-file">
+<h2>Name of the Schema file<a class="headerlink" href="#name-of-the-schema-file" title="Permalink to this heading">¶</a></h2>
+<a href="https://gitlab.euclid-sgs.uk/ST-DM/ST_DataModel/-/blob/10.0.4/ST_DM_Schema/auxdir/ST_DM_Schema/dpd/sir/euc-sir-CombinedSpectra.xsd" target="_blank">euc-sir-CombinedSpectra.xsd</a></section>
+<section id="last-edited-for-dpdd-version">
+<h2>Last Edited for DPDD Version<a class="headerlink" href="#last-edited-for-dpdd-version" title="Permalink to this heading">¶</a></h2>
+<p>2.0</p>
+</section>
+<section id="processing-elements-creating-updating-using-the-product">
+<h2>Processing Elements Creating / Updating / Using the Product<a class="headerlink" href="#processing-elements-creating-updating-using-the-product" title="Permalink to this heading">¶</a></h2>
+<dl class="simple">
+<dt><strong>Creators:</strong></dt><dd><ul class="simple">
+<li><p>SIR_Combine_Spectra</p></li>
+</ul>
+</dd>
+</dl>
+</section>
+<section id="processing-function-using-the-data-product">
+<h2>Processing function using the data product<a class="headerlink" href="#processing-function-using-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>SPE</p>
+</section>
+<section id="proposed-for-inclusion-in-eas-sas">
+<h2>Proposed for inclusion in EAS/SAS<a class="headerlink" href="#proposed-for-inclusion-in-eas-sas" title="Permalink to this heading">¶</a></h2>
+<p>This product is proposed for inclusion in the SAS: yes.</p>
+</section>
+<section id="data-product-elements">
+<h2>Data product elements<a class="headerlink" href="#data-product-elements" title="Permalink to this heading">¶</a></h2>
+<dl class="field-list simple">
+<dt class="field-odd">Header<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type sys:genericHeader</p>
+</dd>
+<dt class="field-even">Data<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type sir:sirCombinedSpectra</p>
+</dd>
+<dt class="field-odd">QualityFlags<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type dqc:sqfPlaceHolder</p>
+</dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type ppr:genericKeyValueParameters</p>
+</dd>
+</dl>
+</section>
+<section id="detailed-description-of-the-data-product">
+<h2>Detailed description of the data product<a class="headerlink" href="#detailed-description-of-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p><cite>SIR_Combine_Spectra pipeline</cite> is triggered on a tile bases: there is 1 dpdCombinedSpectra for each dpdMerFinalCatalog. In the case where the MER catalog covers both a red and a blue field, we will have 2 CombinedSpectra: one RSG and one BGS.</p>
+<p>A single MER tile is covered by several exposures, once all the exposures that intersect that tile have been reduced by the <cite>SIR_Extract_Spectra pipeline</cite>, the <cite>SIR_Combine_spectra pipeline</cite> can be triggered, and the dpdCombinedSpectra data are produced.</p>
+<p>This product will contains a set of <a class="reference internal" href="#sircombinedspectrum"><span class="std std-ref">CombinedSpectrum</span></a>, one for each object contained in the MER catalog. It is stored as a collection of fits files, each file contains 1000  <a class="reference internal" href="#sircombinedspectrum"><span class="std std-ref">CombinedSpectrum</span></a>.</p>
+<dl class="simple">
+<dt>The primary header of these fits files contains generic information such as:</dt><dd><ul class="simple">
+<li><p>the number of <a class="reference internal" href="#sircombinedspectrum"><span class="std std-ref">CombinedSpectrum</span></a> stored in the file</p></li>
+<li><p>the tile ID</p></li>
+<li><p>the lambda range of these spectra: RGS or BGS</p></li>
+<li><p>the dictionary describing the bit mask</p></li>
+</ul>
+</dd>
+</dl>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>PRIMARY</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="19"><p>Keywords</p></td>
+<td><p>FITS_DEF</p></td>
+<td></td>
+<td><p>string = sir.combinedSpectra</p></td>
+</tr>
+<tr class="row-even"><td><p>FITS_VER</p></td>
+<td></td>
+<td><p>string = 0.2</p></td>
+</tr>
+<tr class="row-odd"><td><p>TELESCOP</p></td>
+<td></td>
+<td><p>string = EUCLID</p></td>
+</tr>
+<tr class="row-even"><td><p>INSTRUME</p></td>
+<td><p>or NISPsim for simulations</p></td>
+<td><p>string = NISP</p></td>
+</tr>
+<tr class="row-odd"><td><p>DATE</p></td>
+<td><p>UT date when this file was created</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>ORIGIN</p></td>
+<td><p>FITS file originator</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>SOFTVERS</p></td>
+<td><p>Version of the processing function pipeline</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>VERSION</p></td>
+<td><p>Data Release version</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>N_OBJ</p></td>
+<td><p>Number of sources in file</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TILE_ID</p></td>
+<td><p>MER tile index</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>LRANGE</p></td>
+<td><p>The grisms used in combination: BGS or RGS see definition simpleType = combinedGrism</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>MSK_FLAG_GOOD</p></td>
+<td><p>Mask bit position</p></td>
+<td><p>integer = 0</p></td>
+</tr>
+<tr class="row-odd"><td><p>MSK_FLAG_NOT_USE</p></td>
+<td><p>Mask bit position</p></td>
+<td><p>integer = 1</p></td>
+</tr>
+<tr class="row-even"><td><p>MSK_FLAG_LOW_SNR</p></td>
+<td><p>Mask bit position</p></td>
+<td><p>integer = 2</p></td>
+</tr>
+<tr class="row-odd"><td><p>MSK_FLAG_EXT_PRB</p></td>
+<td><p>Mask bit position</p></td>
+<td><p>integer = 4</p></td>
+</tr>
+<tr class="row-even"><td><p>MSK_FLAG_HIGH</p></td>
+<td><p>Mask bit position</p></td>
+<td><p>integer = 8</p></td>
+</tr>
+<tr class="row-odd"><td><p>MSK_FLAG_LOW</p></td>
+<td><p>Mask bit position</p></td>
+<td><p>integer = 16</p></td>
+</tr>
+<tr class="row-even"><td><p>MSK_FLAG_REL_FLUX</p></td>
+<td><p>Mask bit position</p></td>
+<td><p>integer = 32</p></td>
+</tr>
+<tr class="row-odd"><td><p>MSK_FLAG_ABS_FLUX</p></td>
+<td><p>Mask bit position</p></td>
+<td><p>integer = 64</p></td>
+</tr>
+</tbody>
+</table>
+<section id="combinedspectrum">
+<span id="sircombinedspectrum"></span><h3>CombinedSpectrum<a class="headerlink" href="#combinedspectrum" title="Permalink to this heading">¶</a></h3>
+<dl class="simple">
+<dt>A single CombinedSpectrum contains:</dt><dd><ul class="simple">
+<li><p>few meta data about the objects (<a class="reference internal" href="#sir-m-meta"><span class="std std-ref">m_META</span></a>)</p></li>
+<li><p>single ExtractedSpectra (<a class="reference internal" href="#sir-m-dith1d-n-signal"><span class="std std-ref">m_DITH1D_n_SIGNAL</span></a>)</p></li>
+<li><p>information about contaminants affecting each ExtractedSpectra (<a class="reference internal" href="#sir-m-dith1d-n-contaminants"><span class="std std-ref">m_DITH1D_n_CONTAMINANTS</span></a>)</p></li>
+<li><p>the combined spectrum obtained combining together all the ExtractedSpectra (<a class="reference internal" href="#sir-m-combined1d-signal"><span class="std std-ref">m_COMBINED1D_SIGNAL</span></a>)</p></li>
+</ul>
+</dd>
+</dl>
+<p>Each single CombinedSpectrum contained in the fits file is identified by an enumerative <cite>m</cite> and is stored as a collection of HDUs in the fits file. Each HDU associated to a give object starts with <cite>m</cite>.</p>
+<figure class="align-default" id="id1">
+<span id="combinedfitsfigure"></span><img alt="../../_images/combined.png" src="../../_images/combined.png" />
+<figcaption>
+<p><span class="caption-number">Fig. 30 </span><span class="caption-text">: In the figure a part of CombinedSpectra. The CombinedSpectrum <cite>m=995</cite> (A) alongside the combined spectrum, it contains 5 dither extracted spectra and their respective contaminants. The CombinedSpectrum <cite>m=997</cite> (B) is an example of empty CombinedSpectrum.</span><a class="headerlink" href="#id1" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<section id="m-meta">
+<span id="sir-m-meta"></span><h4>m_META<a class="headerlink" href="#m-meta" title="Permalink to this heading">¶</a></h4>
+<p>This is the content of the <cite>m_META</cite> HDU:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>m_META</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="4"><p>Keywords</p></td>
+<td><p>N_DITH</p></td>
+<td><p>Number of dither containing object, was DITH_NUM</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>OBJ_ID</p></td>
+<td><p>MER-specified identifier of the m-th object</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>RA_OBJ</p></td>
+<td><p>R.A. of the m-th object</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>DEC_OBJ</p></td>
+<td><p>Declination of the m-th object</p></td>
+<td><p>double</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>NOTE:</strong> if no spectra are extracted for a given object, the CombinedSpectrum is empty and it consists of this single extension. (See the <strong>B</strong> example in the figure <a class="reference internal" href="#combinedfitsfigure"><span class="std std-numref">Fig. 30</span></a>)</p>
+</section>
+<section id="m-dith1d-n-signal">
+<span id="sir-m-dith1d-n-signal"></span><h4>m_DITH1D_n_SIGNAL<a class="headerlink" href="#m-dith1d-n-signal" title="Permalink to this heading">¶</a></h4>
+<p>For each spectrum <cite>m</cite>, there is a variable number of <cite>m_DITH1D_n_SIGNAL</cite> spectra; the number of these spectra depends on the number of exposures containing the spectrum of object <cite>m</cite>. Each  <cite>m_DITH1D_n_SIGNAL</cite> is identified by the pointing ID <cite>n</cite>. In the example <strong>A</strong> of the figure <a class="reference internal" href="#combinedfitsfigure"><span class="std std-numref">Fig. 30</span></a> <cite>n</cite> is: 3197, 3198, 3199, 3318, 3319.</p>
+<p>The header of <cite>m_DITH1D_n_SIGNAL</cite> contains info about the origin of this spectrum:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>m_DITH1D_n_SIGNAL</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="14"><p>Keywords</p></td>
+<td><p>EXTNAME</p></td>
+<td></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>GWA_POS</p></td>
+<td><p>GWA position (RGS270,RGS000,RGS180,BGS000,OPEN)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>GWA_TILT</p></td>
+<td><p>Commanded Grism Tilt Angle</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>DITH_ID</p></td>
+<td><p>The dither index</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>PTGID</p></td>
+<td><p>Pointing ID in the name</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>EXPTIME</p></td>
+<td><p>Exposure time</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>FSCALE</p></td>
+<td><p>Scaling factor</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>WMIN</p></td>
+<td><p>Minimum wavelength of the binning</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>BINWIDTH</p></td>
+<td><p>Wavelength bin width</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>BINCOUNT</p></td>
+<td><p>Wavelength bin count</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>DET_ID</p></td>
+<td><p>The detector index</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>DET_ID_2</p></td>
+<td><p>Additional detector involved</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>LSF_SIG</p></td>
+<td><p>Standard deviation of the Gaussian Line Spread Function model</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>EXT_PROF</p></td>
+<td><p>1D extraction profile used (NONE,OPT_THUMB,OPT_PSF)</p></td>
+<td><p>string</p></td>
+</tr>
+</tbody>
+</table>
+<p>If the spectrum was entirely contained in a single detector, the <cite>DET_ID_2</cite> keyword will be missing; otherwise, if it is present, it means the extracted spectrum spanned across two detectors (part on <cite>DET_ID</cite> and part on <cite>DET_ID_2</cite>).</p>
+<p>The <cite>m_DITH1D_n_SIGNAL</cite> is organized as binary table and it contains the following columns:</p>
+<ul class="simple">
+<li><p><strong>WAVELENGTH</strong>: the spectrum wavelengths bin [<span class="math notranslate nohighlight">\(\mathring{A}\)</span>]</p></li>
+<li><p><strong>SIGNAL</strong>: the spectrum fluxes bin [<span class="math notranslate nohighlight">\({erg}\ {cm^{-2}} s^{-1} \mathring{A}^{-1}\)</span>]. Fluxes stored in this column are scaled by the <cite>FSCALE</cite> factor written in Header.</p></li>
+<li><p><strong>MASK</strong>: the bit mask for the current flux bin. The definition of this bit mask is stored in the Primary Header (see <cite>MSK_*</cite> keywords).</p></li>
+<li><p><strong>VAR</strong>: the variances associate to the fluxes [<span class="math notranslate nohighlight">\({erg^2} {cm^{-4}} s^{-2} \mathring{A}^{-2}\)</span>]. (The <cite>FSCALE</cite> scaling factor must also be taken into account for this column).</p></li>
+<li><p><strong>QUALITY</strong>: each flux bin of an extracted 1D spectrum is obtained by combining different pixels from the input frame (2D extraction), and by combining different points of the 2D spectrum (1D extraction). During these two extraction processes, not all available pixels are used (bad pixels, cosmic rays, etc. are excluded). Moreover not all pixels are used with the same weights both in the 2D resampling and the 1D extraction. This quality value is a number between 0 and 1 that accounts for <em>how many pixels were used</em> to obtain this flux bin: it is the ratio between the weighted sum of the pixels actually used and the weighted sum of the pixels potentially available to obtain this bin. Quality 1 means all available pixels were used, 0 means no pixels were used.</p></li>
+</ul>
+</section>
+<section id="m-dith1d-n-contaminants">
+<span id="sir-m-dith1d-n-contaminants"></span><h4>m_DITH1D_n_CONTAMINANTS<a class="headerlink" href="#m-dith1d-n-contaminants" title="Permalink to this heading">¶</a></h4>
+<p>These extensions are associated to <a class="reference internal" href="#sir-m-dith1d-n-signal"><span class="std std-ref">m_DITH1D_n_SIGNAL</span></a> extensions; this extension is a table which contains the list of contaminants of the <cite>m_DITH1D_n_SIGNAL</cite> spectra.</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>m_DITH1D_n_CONTAMINANTS</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="5"><p>Keywords</p></td>
+<td><p>EXTNAME</p></td>
+<td></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>GWA_POS</p></td>
+<td><p>GWA position (RGS270,RGS000,RGS180,BGS000,OPEN)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>GWA_TILT</p></td>
+<td><p>Commanded Grism Tilt Angle</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>DITH_ID</p></td>
+<td><p>The dither index</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>PTGID</p></td>
+<td><p>Pointing ID in the name</p></td>
+<td><p>integer</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="5"><p><strong>HDU</strong> <em>m_DITH1D_n_CONTAMINANTS</em>: 1 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p>Columns</p></td>
+<td><p>OBJ_ID</p></td>
+<td><p>Object ID of contaminant, int 64</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="m-combined1d-signal">
+<span id="sir-m-combined1d-signal"></span><h4>m_COMBINED1D_SIGNAL<a class="headerlink" href="#m-combined1d-signal" title="Permalink to this heading">¶</a></h4>
+<p>This extension contains the combined spectrum obtained combining all the  related <a class="reference internal" href="#sir-m-dith1d-n-signal"><span class="std std-ref">m_DITH1D_n_SIGNAL</span></a>; this spectrum is stored as Binary Table HDU.</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>m_COMBINED1D_SIGNAL</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="8"><p>Keywords</p></td>
+<td><p>EXTNAME</p></td>
+<td></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>EXPTIME</p></td>
+<td><p>Exposure time</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>FSCALE</p></td>
+<td><p>Scaling factor</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>WMIN</p></td>
+<td><p>Minimum wavelength of the binning</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>BINWIDTH</p></td>
+<td><p>Wavelength bin width</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>BINCOUNT</p></td>
+<td><p>Wavelength bin count</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>LSF_SIG</p></td>
+<td><p>Standard deviation of the Gaussian Line Spread Function model</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>EXT_PROF</p></td>
+<td><p>1D extraction profile used (NONE,OPT_THUMB,OPT_PSF)</p></td>
+<td><p>string</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="5"><p><strong>HDU</strong> <em>m_COMBINED1D_SIGNAL</em>: 6 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="6"><p>Columns</p></td>
+<td><p>WAVELENGTH</p></td>
+<td><p>Wavelength column, was WBIN</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SIGNAL</p></td>
+<td><p>Fluxes column</p></td>
+<td><p>erg/s/cm2/Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>MASK</p></td>
+<td><p>Pixel mask column, int 32</p></td>
+<td><p>Number</p></td>
+<td><p>FITS <em>J</em></p></td>
+</tr>
+<tr class="row-even"><td><p>VAR</p></td>
+<td><p>Variance on fluxes</p></td>
+<td><p>erg2/s2/cm4/Angstrom2</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>QUALITY</p></td>
+<td><p>Pixel quality flag column, float 32</p></td>
+<td><p>Number</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>NDITH</p></td>
+<td><p>Number of spectra used in combination, int 16</p></td>
+<td><p>Number</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+</tbody>
+</table>
+<p>This table contains all the columns of the <a class="reference internal" href="#sir-m-dith1d-n-signal"><span class="std std-ref">m_DITH1D_n_SIGNAL</span></a> plus the additional column <strong>NDITH</strong>.</p>
+<p>This <strong>NDITH</strong> columns contains the number of spectra which contributed to obtain the current flux bin. By definition the values of this column are lower equal than <cite>N_DITH</cite> keyword: the <cite>N_DITH</cite> keyword gives a global information, <strong>NDITH</strong> columns gives this information for each bin.</p>
+</section>
+</section>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../../index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Combined Spectra Product</a><ul>
+<li><a class="reference internal" href="#data-product-name">Data product name</a></li>
+<li><a class="reference internal" href="#data-product-custodian">Data product custodian</a></li>
+<li><a class="reference internal" href="#data-model-tag">Data model tag</a></li>
+<li><a class="reference internal" href="#name-of-the-schema-file">Name of the Schema file</a></li>
+<li><a class="reference internal" href="#last-edited-for-dpdd-version">Last Edited for DPDD Version</a></li>
+<li><a class="reference internal" href="#processing-elements-creating-updating-using-the-product">Processing Elements Creating / Updating / Using the Product</a></li>
+<li><a class="reference internal" href="#processing-function-using-the-data-product">Processing function using the data product</a></li>
+<li><a class="reference internal" href="#proposed-for-inclusion-in-eas-sas">Proposed for inclusion in EAS/SAS</a></li>
+<li><a class="reference internal" href="#data-product-elements">Data product elements</a></li>
+<li><a class="reference internal" href="#detailed-description-of-the-data-product">Detailed description of the data product</a><ul>
+<li><a class="reference internal" href="#combinedspectrum">CombinedSpectrum</a><ul>
+<li><a class="reference internal" href="#m-meta">m_META</a></li>
+<li><a class="reference internal" href="#m-dith1d-n-signal">m_DITH1D_n_SIGNAL</a></li>
+<li><a class="reference internal" href="#m-dith1d-n-contaminants">m_DITH1D_n_CONTAMINANTS</a></li>
+<li><a class="reference internal" href="#m-combined1d-signal">m_COMBINED1D_SIGNAL</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="sir_scienceframe.html"
+                          title="previous chapter">Science Frame Product</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="../../extdpd/extindex.html"
+                          title="next chapter">EXT Data Products</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../../_sources/sirdpd/dpcards/sir_combinedspectra.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="../../extdpd/extindex.html" title="EXT Data Products"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="sir_scienceframe.html" title="Science Frame Product"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../sirindex.html" >SIR Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Combined Spectra Product</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

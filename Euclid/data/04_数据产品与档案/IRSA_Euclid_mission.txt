@@ -1,0 +1,47 @@
+Source URL: https://irsa.ipac.caltech.edu/Missions/euclid.html
+Title: IRSA - Euclid
+
+IRSA - Euclid
+Euclid
+Euclid Data Explorer
+Catalog Search
+Euclid Q1
+Mission Characteristics
+Lifetime:
+2023 - (ongoing)
+Wavelength:
+0.55-2.0 microns
+Planned Area Coverage:
+Wide Survey: about 14,000 sq. deg.
+Deep Survey: about 50 sq. deg.
+Instruments:
+VIS imaging, covering 550-900 nm
+Near Infrared Spectrometer and Photometer (NISP) imaging in Y, J, and H bands; plus grism spectroscopy from 900-1900 nm
+Ground-based data
+Funding Agency:
+Euclid is an
+ESA
+mission with participation from NASA
+Dates of Major Releases:
+November 2023:
+First Science Images Released
+May 2024:
+Early Release Observations
+March 2025:
+Euclid Quick Release 1
+IRSA Services - Euclid Releases
+Euclid Quick Release 1 (Q1)
+Access Q1 data.
+Euclid Quick Release 2 (Q2)
+Access Q2 data.
+Euclid Early Release Observations (ERO)
+Access ERO data.
+Cloud Data Access
+Access Euclid data available on AWS S3 cloud storage.
+Other Resources
+Euclid NASA Science Center at IPAC (ENSCI) website
+ENSCI Home Page
+ESA Euclid website
+Euclid Home Page
+Euclid Consortium
+Euclid Consortium

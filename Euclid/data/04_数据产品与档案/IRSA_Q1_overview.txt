@@ -1,0 +1,116 @@
+Source URL: https://irsa.ipac.caltech.edu/data/Euclid/docs/overview_q1.html
+Title: Euclid Q1
+
+Euclid Q1
+Euclid Quick Release 1 (Q1) Overview
+Euclid Q1 Overview
+Euclid Data Explorer
+User Guide
+Overview
+Euclid Quick Release 1 (Q1) consists of approximately 35 TB of imaging, spectroscopy, and catalogs covering four non-contiguous fields: Euclid Deep Field North (22.9 sq deg), Euclid Deep Field Fornax (12.1 sq deg), Euclid Deep Field South (28.1 sq deg), and LDN1641.
+If you use Euclid Q1 data from the IRSA archive, please cite the journal article, cite the appropriate Digital Object Identifier (see
+below
+), and include the following acknowledgement: "This work has made use of the Quick Release (Q1) data from the Euclid mission of the European Space Agency (ESA)."
+Data Set Characteristics
+Data Access Mechanism
+Images
+Catalogs
+Spectra
+Euclid Data Explorer
+MER mosaics via direct search, associated NIR and VIS calibrated frames upon download.
+Level 2 MER catalog, MER Morphology catalog, MER Cutouts catalog
+Level 2 PHZ Photo-z Catalog, PHZ Star SED, PHZ Galaxy SED, PHZ Classification, PHZ QSO Physical Parameters, PHZ NIR Physical Parameters, PHZ Star Template
+Level 2 SPE Redshift Catalog - Quality, Galaxy Candidates, Star Candidates, QSO Candidates
+Level 2 SPE Lines Catalog - Spectral Lines, Atomic Indices, Molecular Indices, Continuum Features
+Level 2 SPE Models Catalog, SPE Star Models Catalog
+SIR 1D combined spectra
+Interactive Catalog Search Tool
+Same as Euclid Data Explorer
+IRSA Astroquery Python module
+MER mosaics and NIR/VIS calibrated frames via
+SIA
+Same as Euclid Data Explorer
+SIR 1D combined spectra via
+SSA
+Virtual Observatory Protocols
+MER mosaics and NIR/VIS calibrated frames via
+SIA
+Same as Euclid Data Explorer, via
+TAP
+and
+SCS
+.
+SIR 1D combined spectra via
+SSA
+Browsable directories
+All Q1 data products. (
+checksums
+)
+Cloud data access
+All Q1 data products.
+Documentation
+Euclid Explanatory Supplement Data Release Q1
+Euclid Science Team Memo EUCL-EST-ME-8-018 describing the Q1 release
+Euclid Archive at IRSA User Guide
+ESA Release Notes
+ENSCI: Euclid NASA Science Center
+Related Python Tutorials
+DOIs
+Data Product
+DOI
+Euclid Q1 Level 2 MER multiwavelength mosaics
+https://doi.org/10.26131/IRSA601
+Euclid Q1 Euclid Q1 Level 2 NIR calibrated NISP imaging data
+https://doi.org/10.26131/IRSA600
+Euclid Q1 Level 2 calibrated VIS imaging data
+https://doi.org/10.26131/IRSA599
+Euclid Q1 Level 1 Raw VIS and NISP Frames
+https://doi.org/10.26131/IRSA614
+Euclid Q1 Level 2 SIR Calibrated 2-D Science Frames
+https://doi.org/10.26131/IRSA615
+Euclid Q1 Level 2 SIR 1-D Spectra
+https://doi.org/10.26131/IRSA616
+Euclid Q1 MER Catalog
+https://doi.org/10.26131/IRSA602
+Euclid Q1 MER Morphology catalog
+https://doi.org/10.26131/IRSA603
+Euclid Q1 MER Cutouts catalog
+https://doi.org/10.26131/IRSA619
+Euclid Q1 PHZ Photo-z catalog
+https://doi.org/10.26131/IRSA604
+Euclid Q1 PHZ Star SED catalog
+https://doi.org/10.26131/IRSA620
+Euclid Q1 PHZ Galaxy SED catalog
+https://doi.org/10.26131/IRSA621
+Euclid Q1 PHZ Classification catalog
+https://doi.org/10.26131/IRSA622
+Euclid Q1 PHZ QSO Physical Parameters catalog
+https://doi.org/10.26131/IRSA623
+Euclid Q1 PHZ NIR Physical Parameters catalog
+https://doi.org/10.26131/IRSA624
+Euclid Q1 PHZ Star Template catalog
+https://doi.org/10.26131/IRSA625
+Euclid Q1 SPE Redshift Catalog - Quality
+https://doi.org/10.26131/IRSA605
+Euclid Q1 SPE Redshift Catalog - Classification
+https://doi.org/10.26131/IRSA606
+Euclid Q1 SPE Redshift Catalog - Galaxy Candidates
+https://doi.org/10.26131/IRSA607
+Euclid Q1 SPE Redshift Catalog - QSO Candidates
+https://doi.org/10.26131/IRSA608
+Euclid Q1 SPE Redshift Catalog - Star Candidates
+https://doi.org/10.26131/IRSA609
+Euclid Q1 SPE Lines Catalog - Spectral Lines
+https://doi.org/10.26131/IRSA610
+Euclid Q1 SPE Lines Catalog - Continuum Features
+https://doi.org/10.26131/IRSA611
+Euclid Q1 SPE Lines Catalog - Atomic Indices
+https://doi.org/10.26131/IRSA612
+Euclid Q1 SPE Lines Catalog - Molecular Indices
+https://doi.org/10.26131/IRSA613
+Euclid Q1 SPE Models catalog
+https://doi.org/10.26131/IRSA626
+Euclid Q1 SPE Star Models catalog
+https://doi.org/10.26131/IRSA627
+Euclid Q1 Level 3 Visibility Masks
+https://doi.org/10.26131/IRSA617

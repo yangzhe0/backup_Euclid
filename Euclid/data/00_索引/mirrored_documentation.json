@@ -1,0 +1,840 @@
+[
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/master.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\master.html",
+    "bytes": 27299,
+    "sha256": "b5c4801abcfb843133ec9859c6fed07bd78ff55b63691ebe09c13a12957ede89",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch1.html",
+    "bytes": 5749,
+    "sha256": "e09addf7c7564a01262041b395391d940621d82e6c6c1cea6bd2cea887faff4d",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ax1.Sx5.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ax1.Sx5.html",
+    "bytes": 7462,
+    "sha256": "cb97ef34ac00251ec423c450e87de745503603f268496367fe6d3bc1112335e9",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch1.S1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch1.S1.html",
+    "bytes": 5543,
+    "sha256": "5411e36088c2734b399c8a2c4f3111be544960777bad2017628d49d38f07c2b2",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Pt1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Pt1.html",
+    "bytes": 6792,
+    "sha256": "57cabc06b26d5dd0a8fba3914015678aa0222417a2eeb1311f788ae137963d5c",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch2.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch2.html",
+    "bytes": 6369,
+    "sha256": "7810791eb5b72e64468043359b0e1454df2522522c3482ee3a27532c5318f635",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch2.S1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch2.S1.html",
+    "bytes": 6398,
+    "sha256": "87542d279b96fbcc8a17452930edba732e6414c94cf4a4115e417d8db3f9f7d7",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch3.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch3.html",
+    "bytes": 6543,
+    "sha256": "b95fc9c3904137323fd094d46c83d648c907c3e54131114cb7131cf545b778ef",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch3.S1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch3.S1.html",
+    "bytes": 6403,
+    "sha256": "b19fab8d63695fb08c5ebf05571a2d1b40af963f78bab1d9b1bac5f799d4a30d",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch4.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch4.html",
+    "bytes": 6577,
+    "sha256": "269b89ccc8611dad48ecc523c611667327f570b109065ee8c163212481f8d192",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch4.S1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch4.S1.html",
+    "bytes": 6451,
+    "sha256": "a90d8e91eeaa165955af43ec8ff0c82b9487fc7372af45aed3adabbb6da6257e",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Pt2.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Pt2.html",
+    "bytes": 10884,
+    "sha256": "10213bec83a588069e47bfec0c021eee676eee791dc5a2d159e0677f30548b64",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch5.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch5.html",
+    "bytes": 8090,
+    "sha256": "a64bc12b5516afdfedd1de830a5d4614d5dd6e86c7d25ae74663477c4cb72d4b",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch5.S1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch5.S1.html",
+    "bytes": 8209,
+    "sha256": "7ab834bfcbbcbf33b2b30698f9c1007de9cd035c25de73b219ca424828974c5e",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch6.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch6.html",
+    "bytes": 9073,
+    "sha256": "628043582a55d7bed0073c12dfc702d9114d13935f481e76dba765cc02caab3e",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch6.S1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch6.S1.html",
+    "bytes": 8634,
+    "sha256": "8129e8b129a5c78a90fe67ee0fd70a85ee3fffc3515287558c63c49188225aed",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch6.S2.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch6.S2.html",
+    "bytes": 9191,
+    "sha256": "2edd07b650d457a1d932e47c4ae2cf9ff3bfc5c4af5144a8e27819e271a4a850",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch7.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch7.html",
+    "bytes": 9129,
+    "sha256": "de66e3d21d9dfccf93ec0f5ef7871fcc240ce4c565e78a64c7de8a30c0d43370",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch7.S1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch7.S1.html",
+    "bytes": 8702,
+    "sha256": "39914e0bb48e91f802396cf73de07fa32eed37fef7c7d7f3900917c97c9091c3",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch7.S2.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch7.S2.html",
+    "bytes": 9170,
+    "sha256": "38528563c250b2f57c79e11b484015d87a0f698936a55eab37b9c5a32625ad73",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch8.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch8.html",
+    "bytes": 8998,
+    "sha256": "5d803a67fe9bd664144ed8a92a224d307e4f59239cfd138907eb743bebf773d3",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch8.S1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch8.S1.html",
+    "bytes": 8497,
+    "sha256": "caea2193d45cd343ab9d76995af50192abf29bccb5af10254276834288af7f77",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch8.S2.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch8.S2.html",
+    "bytes": 8365,
+    "sha256": "3c3fa9c1042e6ef3a9d687b34cb61e47f1f0cf6741ec6f7a2d3eb9d6aa9ef9c4",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch9.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch9.html",
+    "bytes": 10375,
+    "sha256": "fd15f2ce6b0f9e6bfc9e6fadaabd383384b09baff1d600cae01c7ec23ec08913",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch9.S1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch9.S1.html",
+    "bytes": 9129,
+    "sha256": "301af3d21acb521fdec6b05da091f30885b4654264ca229ee4cd0047b5d92a32",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch9.S2.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch9.S2.html",
+    "bytes": 10041,
+    "sha256": "3fee76eef36814e5c9bb564a45be574946f1b1820f10666a808a376a54a3183b",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch9.S3.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch9.S3.html",
+    "bytes": 9132,
+    "sha256": "760ce1b66bcfe192aee8c86a915a3c456f1f6450fd17544cc8f71a522d1188a3",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch9.S4.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch9.S4.html",
+    "bytes": 9053,
+    "sha256": "ac6cb2b9484510fa102a1512cf93dd44ec49908026469e43cc1fc0fecceda2ab",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch10.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch10.html",
+    "bytes": 9096,
+    "sha256": "a9a4cd00f04e4c83e50845d142376ebc7e9815ed17bc0cf7606bc5a42248f897",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch10.S1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch10.S1.html",
+    "bytes": 8674,
+    "sha256": "64f17722331d7c14b9935a966ce23a9231a66cf39f4ddd4e1e487fabba8fa34f",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch10.S2.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch10.S2.html",
+    "bytes": 9198,
+    "sha256": "5bf1580c7fffeac00390c32dbc1937a0a639d6a9fe3034108abdcbc267cd2076",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch11.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch11.html",
+    "bytes": 9121,
+    "sha256": "33915b330fcd38b7db1d7f47859a52c447155d483e634b3462ba74a77726b1a4",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch11.S1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch11.S1.html",
+    "bytes": 8746,
+    "sha256": "bd96359a523f8bce3fad0a64f52dee67a22bcda7fc591b1ed41e0c17cac1392c",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch11.S2.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch11.S2.html",
+    "bytes": 9181,
+    "sha256": "079870d9cbfa2be93b9de1fc7c778e34523e4380900a1555b3e3fa02aa1442c9",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch12.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch12.html",
+    "bytes": 9112,
+    "sha256": "b2a17625dfd48bc545902462f45f5c65466b308811a093f1cd6f77fdf327acae",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch12.S1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch12.S1.html",
+    "bytes": 8689,
+    "sha256": "dcc4cd9b0dec3d2597ba4c2bd8cf345839340a50f07112562b4bad6d490f1581",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch12.S2.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch12.S2.html",
+    "bytes": 8891,
+    "sha256": "4a3f2e4930380555c4761d472ece13145e359394385ce66107a3657e0576664e",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch13.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch13.html",
+    "bytes": 9215,
+    "sha256": "0cebebd55ed108596a2fd693eecfad23e5a51efe1ceee1e4969f6bc450c58f3f",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch13.S1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch13.S1.html",
+    "bytes": 8796,
+    "sha256": "3b3a3fff607da250497d1880c33f3c27f29504fe70e0ba03f94ea46cf1fb6164",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch13.S2.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch13.S2.html",
+    "bytes": 10107,
+    "sha256": "a00a1b1aa0cbac86a233f5a09f84c0af2bd5add935a3e125d6233450755898f5",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Pt3.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Pt3.html",
+    "bytes": 5968,
+    "sha256": "099e473eea733f6d825403473ead194979c0cd6ae5149f6b01cc218068a7d989",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch14.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch14.html",
+    "bytes": 6100,
+    "sha256": "d3812c069d505faf41b7ba8b660c2cb096c92330bb402dadac891e934a408393",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch14.S1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch14.S1.html",
+    "bytes": 5900,
+    "sha256": "0ca0f248a66eac314747331aed04db29e07bd203af37c29817e55172a926b8ca",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Pt4.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Pt4.html",
+    "bytes": 7997,
+    "sha256": "e0ebbea0f004c19c2fa6d504f94b28720bebd8afd588b32f14861587bfad46d8",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch15.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch15.html",
+    "bytes": 7604,
+    "sha256": "2648346b68b48a615242f891aa284c609666c845b7ffc1152fc273c48b86c85c",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch15.S1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch15.S1.html",
+    "bytes": 7270,
+    "sha256": "32b4a99eee03c44312b8cb630ae773c435eaf3aec7e450182af5b498b430449f",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch15.S2.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch15.S2.html",
+    "bytes": 10174,
+    "sha256": "d2e3eb3b28f08f049bfab421a7f33a580731e7cb9fc551ba8bc74d5a4b93ebf5",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch15.S2.SS1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch15.S2.SS1.html",
+    "bytes": 10113,
+    "sha256": "8456717f1bc6f0436d753318f2668c0cd78dcc7c3062843e476a7ea594eaf7be",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch15.S2.SS2.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch15.S2.SS2.html",
+    "bytes": 9857,
+    "sha256": "1548821a455d32bf2b127674e82cfbec645c70d937246689855ffd230331f873",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch15.S2.SS3.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch15.S2.SS3.html",
+    "bytes": 22475,
+    "sha256": "d01956ceaa058e139c1e486021d43be412ef5992c8aae0fc2d9cbd460f53c545",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch16.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch16.html",
+    "bytes": 7277,
+    "sha256": "09e9875f4959c8a7516ef297f142c5a9ae93b4e2d1b371126744655b9a2ca1b0",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch16.S1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch16.S1.html",
+    "bytes": 8167,
+    "sha256": "9da887ce938591e2168446fcffa90d2eb81c8148aadc9dddad0c96683b109b56",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch17.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch17.html",
+    "bytes": 7180,
+    "sha256": "666a798100df742cd9435d40a9e225c98ca49fade1899493fa23ecc3db8c328a",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ch17.S1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ch17.S1.html",
+    "bytes": 13478,
+    "sha256": "eef58ebf4819d56df06abcb1a079d8fa1e4e753dbeb3774feebf41e3fded1d6d",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ax1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ax1.html",
+    "bytes": 8846,
+    "sha256": "01b6258f4efde90ca87eea6d365bbe81cb4c4d5f3f1f5f61de8af4a8d4332e70",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ax1.Sx1.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ax1.Sx1.html",
+    "bytes": 10178,
+    "sha256": "970741e2c2b79f8e5494d30c946b3afd46fbf625170c89eca66669355f6044af",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ax1.Sx2.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ax1.Sx2.html",
+    "bytes": 7794,
+    "sha256": "9088bd2fcc387f25a7c5ed0f43e1b2bd395c5934f64f5f00fac68bcc7c356fde",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ax1.Sx3.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ax1.Sx3.html",
+    "bytes": 8653,
+    "sha256": "f4caf258c89cdd46739f43f1c618da4a01dbbc67ab0a039bf9a006a6ba1a4900",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/Ax1.Sx4.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\Ax1.Sx4.html",
+    "bytes": 7363,
+    "sha256": "e8797ef501e788e966873ceac75c9dc24f0eae59109f03e103b09584482293a3",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/expsup/bib.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_Explanatory_Supplement\\bib.html",
+    "bytes": 6695,
+    "sha256": "7f9d4ec3c547b755e471b05ebe447e968d829af1c45a36b51c435953486cd04f",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/frontpage.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\frontpage.html",
+    "bytes": 12382,
+    "sha256": "14c61e9c2da4ff8301bf872170e09041ca20e87f531d657e37776e7b9880b2b5",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/genindex.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\genindex.html",
+    "bytes": 8652,
+    "sha256": "9db6d57908a54128432d642673da5cce518dd9e7c0b17687537001cc6d410b6e",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/purpose.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\purpose.html",
+    "bytes": 10373,
+    "sha256": "9647315ebdbee42843b5972f17edd18d99d22c19d1716e5598a92b4c18fecb8c",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/index.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\index.html",
+    "bytes": 7888,
+    "sha256": "5a3729062386eca5579839b4bee31b99a074b88bb7002b37eb6b443440c59d9a",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/acronyms.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\acronyms.html",
+    "bytes": 14642,
+    "sha256": "0943b5e88e8c3357f8c6a7c0defcc2f5b0a1f3879e6201113963e2744aed9085",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/related.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\related.html",
+    "bytes": 6514,
+    "sha256": "7a403e7bf977463eb69afa908307c87b38ef8e2820885f561e7d92fd0e29f37d",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/system.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\system.html",
+    "bytes": 8946,
+    "sha256": "2e9958c0988cf427b766262f411681416464a2843228d837c74e995d2f1d2e7d",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/custodians.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\custodians.html",
+    "bytes": 11498,
+    "sha256": "7153cd1a25a4bc064db4142e4a579caf5457ff004a92358504bb61b094df89a1",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/sasdataproducts.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\sasdataproducts.html",
+    "bytes": 11565,
+    "sha256": "8cf6d885d14e1e55fc04e2308867541352c1341172c0f19932e80901d9dae3ce",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/Introduction.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\Introduction.html",
+    "bytes": 12935,
+    "sha256": "040f4734123d6068136d39b8e38da7a1377285a76606a2cc4cd37eadf6a140c3",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/le1dpd/le1index.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\le1dpd\\le1index.html",
+    "bytes": 5214,
+    "sha256": "44c1db919a4cef4ac10d3073630da63f3014a1955bb06ea52ad147385d751594",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/simdpd/simindex.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\simdpd\\simindex.html",
+    "bytes": 5080,
+    "sha256": "2643b58604964bc075b173c69af9057c155e5fdb2e83e1fc263dd18848338054",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/visdpd/visindex.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\visdpd\\visindex.html",
+    "bytes": 5499,
+    "sha256": "7962ce2bf33bd29341a80d8a08ff05d38a8dd21de2f86d853379c5e09527d07f",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/nirdpd/nirindex.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\nirdpd\\nirindex.html",
+    "bytes": 5421,
+    "sha256": "ba7dcdf0c95b8f2c68c784646e3d67643f21886f60236da9b37ce297786e4864",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/sirdpd/sirindex.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\sirdpd\\sirindex.html",
+    "bytes": 5400,
+    "sha256": "88844be22cf4876de285400ad24d97779b22579747c944fe50b877dbc8d1e541",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/extdpd/extindex.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\extdpd\\extindex.html",
+    "bytes": 5108,
+    "sha256": "c296d181bd80f1af9f3a295d20a799a2b194a3ea417392a7ec831843b7c8241e",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/merdpd/merindex.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\merdpd\\merindex.html",
+    "bytes": 5597,
+    "sha256": "2e21610bf0b20c87797ac24b32277f550586f4a48cd9d71133ff016dbdd17482",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/phzdpd/phzindex.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\phzdpd\\phzindex.html",
+    "bytes": 5391,
+    "sha256": "69202b4b6fd64b3cf4179799109b1fa22619eabd4e092f3768e847d9cdbf096e",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/spedpd/speindex.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\spedpd\\speindex.html",
+    "bytes": 5299,
+    "sha256": "fa1f2075ce94d187e419d98245ee9ad23a5d7b26b621f4a56ad739e73f96f399",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/shedpd/sheindex.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\shedpd\\sheindex.html",
+    "bytes": 5140,
+    "sha256": "d3054c376260aa2608701f5434e5cd1d065f92a10d20847140a286d2a0d46f01",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/le3dpd/le3index.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\le3dpd\\le3index.html",
+    "bytes": 5326,
+    "sha256": "10beaf2c17522968709880e1a9bb5aa07a122efe94f5b877257ac6edf374a4f4",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/missing/missing-index.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\missing\\missing-index.html",
+    "bytes": 4788,
+    "sha256": "285db96a622dde5558cce02f481286553a11db24da6fd94030c152ac9720735c",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/py-modindex.html",
+    "status": "failed",
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://euclid.esac.esa.int/dr/q1/dpdd/py-modindex.html"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/search.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\search.html",
+    "bytes": 3637,
+    "sha256": "22201ee6cc513b4dfb2d4e39baadedc2918f699f6a583b04b18d6eb498ebf440",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/le1dpd/dpcards/le1_visrawframe.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\le1dpd\\dpcards\\le1_visrawframe.html",
+    "bytes": 40172,
+    "sha256": "175e21565f9847ac32be464e09de830a6f226fb540df29d7b04608f9bca56ca6",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/le1dpd/dpcards/le1_nisprawframe.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\le1dpd\\dpcards\\le1_nisprawframe.html",
+    "bytes": 40981,
+    "sha256": "1dfabfd08db1674a282ff36e61fe2a1f9dd5022536d7f9c3fc92729f8175dc3c",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/visdpd/visintro.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\visdpd\\visintro.html",
+    "bytes": 13496,
+    "sha256": "5695e7065a0b47bc1fd40f606e39120c44b887c077978cd9c06332a81994d6a6",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/visdpd/dpcards/vis_calibratedquadframe.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\visdpd\\dpcards\\vis_calibratedquadframe.html",
+    "bytes": 55686,
+    "sha256": "02707187ede118d9b94183427029a15a4eb53e5efd41cc2c3ef03dc23acc3aa6",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/visdpd/dpcards/vis_calibratedframecatalog.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\visdpd\\dpcards\\vis_calibratedframecatalog.html",
+    "bytes": 56742,
+    "sha256": "b2ea10dc057b60a2a64bbc36392bbca27a5eef65052401f3cea91d5e7d553baf",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/nirdpd/nirintro.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\nirdpd\\nirintro.html",
+    "bytes": 12794,
+    "sha256": "f493946637e71429a6b1954764c1a855d4e1b16e5c8696a8482d7fde89666d94",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/nirdpd/dpcards/nir_calibratedframe.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\nirdpd\\dpcards\\nir_calibratedframe.html",
+    "bytes": 48357,
+    "sha256": "77d7234756804a3c970ce74abeaf020388d468e71e93bbd6c6f981fa9273943e",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/nirdpd/dpcards/nir_calibratedframecatalog.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\nirdpd\\dpcards\\nir_calibratedframecatalog.html",
+    "bytes": 28215,
+    "sha256": "2aea4170fcf62f14a5e5507f30b271fd8ff6981789d561b472ca0595ca8b9fd5",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/merdpd/merintro.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\merdpd\\merintro.html",
+    "bytes": 11082,
+    "sha256": "6f2379a6b4b0fc7a1d4a54a2dbe09e76767a7cafb34394d3381cf4c3b4c9ea30",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/merdpd/dpcards/mer_bksmosaic.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\merdpd\\dpcards\\mer_bksmosaic.html",
+    "bytes": 55154,
+    "sha256": "2e354d105832793bdbb8766b0a98331eaa0e642b12169c06c777ead5951aac42",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/merdpd/dpcards/mer_finalcatalog.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\merdpd\\dpcards\\mer_finalcatalog.html",
+    "bytes": 305391,
+    "sha256": "f5490aae5a40003ab5101ca80c30e55a264be2ee7e63c98e23f719a9b8786963",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/merdpd/dpcards/mer_segmentationmap.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\merdpd\\dpcards\\mer_segmentationmap.html",
+    "bytes": 19198,
+    "sha256": "b382386adb82252ca3e7ee30a63394216713e8bf1399430d5a1ba1610ddae598",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/phzdpd/phzintro.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\phzdpd\\phzintro.html",
+    "bytes": 8246,
+    "sha256": "4275f3ba95e172985668c251d2d9b0f0c91f294f41fbd67899a4238678d0d5dc",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/phzdpd/dpcards/phz_phzpfoutputcatalog.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\phzdpd\\dpcards\\phz_phzpfoutputcatalog.html",
+    "bytes": 41216,
+    "sha256": "0e5bf6e0dadf1cd6f6baabf8630b75a109de20d2736b72457b0ed8137b4c405d",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/phzdpd/dpcards/phz_phzpfoutputforl3.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\phzdpd\\dpcards\\phz_phzpfoutputforl3.html",
+    "bytes": 59896,
+    "sha256": "82de4ac0d6ee33528d11b8a61f9fdc406925c1b1bb45dbc778de81b2fb691676",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/sirdpd/sirintro.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\sirdpd\\sirintro.html",
+    "bytes": 18763,
+    "sha256": "14a2ea6de2d79d267dba66ef3ff0d2619bc21424755f779298b837efc53d58d2",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/sirdpd/dpcards/sir_scienceframe.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\sirdpd\\dpcards\\sir_scienceframe.html",
+    "bytes": 11529,
+    "sha256": "db3174360790716a31fe2363c461f1017b3acdf4555ab4d85d33b64487a67f4a",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/sirdpd/dpcards/sir_combinedspectra.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\sirdpd\\dpcards\\sir_combinedspectra.html",
+    "bytes": 28318,
+    "sha256": "b6d642088942c810f1e654719b25da2be881664fdbd7351afd3f2247ad47a118",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/spedpd/speintro.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\spedpd\\speintro.html",
+    "bytes": 9058,
+    "sha256": "bae1503c449f7be765777a4132cb455e18f7d8ff2a0f609ffe8938f19ac4763b",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/spedpd/dpcards/spe_spepfoutputcatalog.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\spedpd\\dpcards\\spe_spepfoutputcatalog.html",
+    "bytes": 75421,
+    "sha256": "69b16b64a8fdcd1076be36ba59440f70e88d76b16cdf5918c27c643f1ab22380",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/le3dpd/id/vmpz-id/vmpz-idintro.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\le3dpd\\id\\vmpz-id\\vmpz-idintro.html",
+    "bytes": 16019,
+    "sha256": "e575a7db46240e504c0dff5f0d47ce4ac792873ed66a0aca3544a0dbcfe07c3c",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/le3dpd/id/vmpz-id/dpcards/vmpzid_healpix_bitmask.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\le3dpd\\id\\vmpz-id\\dpcards\\vmpzid_healpix_bitmask.html",
+    "bytes": 19206,
+    "sha256": "3d655b6ba8ff45e90e593ea9114adf451caaf5b0c4df123255c24abfb887a379",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/le3dpd/id/vmpz-id/dpcards/vmpzid_healpix_coverage.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\le3dpd\\id\\vmpz-id\\dpcards\\vmpzid_healpix_coverage.html",
+    "bytes": 19361,
+    "sha256": "ce1e7770b8f701fb5a91104f91bbee954eb34371b8b1664c27839a48dfb8cef4",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/le3dpd/id/vmpz-id/dpcards/vmpzid_healpix_depthmap.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\le3dpd\\id\\vmpz-id\\dpcards\\vmpzid_healpix_depthmap.html",
+    "bytes": 19737,
+    "sha256": "c1c92ac73107c5d6dd58d092e889d8793c7c50d2b87a1376f4b317a205ee923b",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/le3dpd/id/vmpz-id/dpcards/vmpzid_healpix_footprint.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\le3dpd\\id\\vmpz-id\\dpcards\\vmpzid_healpix_footprint.html",
+    "bytes": 19945,
+    "sha256": "c446d4bfe8a01b72e224d8b4b8fbf210db37a033b2bcfb3dd1ff6396d183784c",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/le3dpd/id/vmpz-id/dpcards/vmpzid_healpix_infomap.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\le3dpd\\id\\vmpz-id\\dpcards\\vmpzid_healpix_infomap.html",
+    "bytes": 21420,
+    "sha256": "01018cd9774aa28b116e3674b5896b57d5a094a2c63775aae65f9a3a13d4db39",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/le1dpd/le1intro.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\le1dpd\\le1intro.html",
+    "bytes": 8582,
+    "sha256": "96010c96df4972e5f34d4f79a5a07dc61ea764407f7e5983348a89567d6b6b39",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/simdpd/simintro.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\simdpd\\simintro.html",
+    "bytes": 5134,
+    "sha256": "5a900ee080451efa5caacd5d594e449dd964292e3181b337cc6674a6f82130b2",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/extdpd/extintro.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\extdpd\\extintro.html",
+    "bytes": 5108,
+    "sha256": "209623393af52451a8d7408e5b1c69dc6af8e2e38207bfba9531020f761a46f4",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/merdpd/merphotometrycookbook.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\merdpd\\merphotometrycookbook.html",
+    "bytes": 19623,
+    "sha256": "d22b9b744793a0fa7b2dcf5b25c5be5354e5a098132eb66ad7a02ebe8eaf8b82",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/merdpd/mermorphologycookbook.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\merdpd\\mermorphologycookbook.html",
+    "bytes": 28007,
+    "sha256": "434e59a6e7813fcb8b8b121649116f91d61ab96b3870bb1f02d6e1a6b6817879",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/shedpd/sheintro.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\shedpd\\sheintro.html",
+    "bytes": 5119,
+    "sha256": "c133d84b35689404b5148fb21420575c25bc519c0b7aa13e08f2597ed20baa88",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/le3dpd/le3intro.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\le3dpd\\le3intro.html",
+    "bytes": 9598,
+    "sha256": "9e3b08e7f35f0ec5e9b6b9001202e411e14f73bfb7035c46014528656261853f",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/le3dpd/id/idindex.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\le3dpd\\id\\idindex.html",
+    "bytes": 5426,
+    "sha256": "758456a9c69ae436999a293fc09218f55767f02e433bc0d2067f50be61130201",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/le3dpd/id/idintro.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\le3dpd\\id\\idintro.html",
+    "bytes": 5964,
+    "sha256": "1ec8ac52d9d27a6b64aaf67c71053e8bd33909760f6349b74ae3b2c73391a8e8",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://euclid.esac.esa.int/dr/q1/dpdd/le3dpd/id/vmpz-id/vmpz-idindex.html",
+    "local_path": "data\\04_数据产品与档案\\Q1_DPDD\\le3dpd\\id\\vmpz-id\\vmpz-idindex.html",
+    "bytes": 6309,
+    "sha256": "e3bb1da2a10b13ba672d34af018c29f143fa1a324a18547bea989a6b00fa956b",
+    "status": "downloaded"
+  }
+]

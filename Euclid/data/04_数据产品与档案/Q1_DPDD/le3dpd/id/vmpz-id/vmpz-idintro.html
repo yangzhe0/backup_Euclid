@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>Introduction &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/classic.css" />
+    
+    <script data-url_root="../../../" id="documentation_options" src="../../../_static/documentation_options.js"></script>
+    <script src="../../../_static/jquery.js"></script>
+    <script src="../../../_static/underscore.js"></script>
+    <script src="../../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../../../_static/doctools.js"></script>
+    <script src="../../../_static/sphinx_highlight.js"></script>
+    
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+    <link rel="next" title="Output Product: HEALPix Bit Mask" href="dpcards/vmpzid_healpix_bitmask.html" />
+    <link rel="prev" title="VMPZ-ID Data Products" href="vmpz-idindex.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="dpcards/vmpzid_healpix_bitmask.html" title="Output Product: HEALPix Bit Mask"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="vmpz-idindex.html" title="VMPZ-ID Data Products"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../../le3index.html" >LE3 Data Products</a> &#187;</li>
+          <li class="nav-item nav-item-2"><a href="../idindex.html" >Internal Data Data Products</a> &#187;</li>
+          <li class="nav-item nav-item-3"><a href="vmpz-idindex.html" accesskey="U">VMPZ-ID Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Introduction</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="introduction">
+<span id="vmpzidintro"></span><h1>Introduction<a class="headerlink" href="#introduction" title="Permalink to this heading">¶</a></h1>
+<p>VMPZ-ID products, used in other LE3 Processing Functions, consist in (with increasing complexity):</p>
+<ul class="simple">
+<li><p>Reconstructing accurate <a class="reference internal" href="#intrafootprint"><span class="std std-ref">survey footprint</span></a> (using MER tiling in HEALPix MOC)</p></li>
+<li><p>Collecting <a class="reference internal" href="#intrabitmasks"><span class="std std-ref">bit Masks</span></a> derived at previous levels (VIS, NIR, EXT) and construction
+the coverage mask (footprint+not masked regions in bit masks)</p></li>
+<li><p>Collecting <a class="reference internal" href="#intrainfo"><span class="std std-ref">instrumental/environmental information</span></a> needed to compute the limiting magnitude and visibility masks</p></li>
+<li><p>estimating the <a class="reference internal" href="#intradepth"><span class="std std-ref">depth maps</span></a> based on rms Noise</p></li>
+<li><p>estimating the <a class="reference internal" href="#intravisibility"><span class="std std-ref">photometric visibility mask and the random catalog</span></a> for
+a given selection used for 2PCF-WL, PK-WL, 2PCF-GC, 3PCF-GC, PK-GC, DET-CL, PROF-CL and VMSP-ID. They are also expected to be used by SWG-GC, SWG-WL and SWG-CL..</p></li>
+</ul>
+<p>VMPZ-ID is triggered at the MER tile level, where all products are first produced as (potentially weighted) MOC Healpix maps, at a given MOC order. In the following, this stage is named the stage 1.</p>
+<p>A second step, prior to triggering other “client” LE3 processing functions implies “merging” the MOC maps, and a HEALPix partial map or MOC map is produced at the resolution prescribed by the user in the parameter files. Potential mangle maps could be derived from this product. In the following, this stage is named the stage 2.</p>
+<p>VMPZ-ID masks and random catalogs will be available by tiles and for the full survey.</p>
+<section id="survey-footprint">
+<span id="intrafootprint"></span><h2>Survey footprint<a class="headerlink" href="#survey-footprint" title="Permalink to this heading">¶</a></h2>
+<p>For the survey footprint, beside parameters <span class="xref std std-ref">VMPZIDParamsFootprint</span>
+the footprint requires:</p>
+<ul class="simple">
+<li><p>for stage 1 (processing on MER tiles), products containing the list of coordinates describing
+the geometry of the survey for the set of given band/instrument are first ingested
+(e.g.: the ReconsFPAPointing in VIS <span class="xref std std-ref">VISObsFrame</span> for NIR/VIS,
+the ImgSpatialFootprint in EXT <a class="reference external" href="https://gitlab.euclid-sgs.uk/ST-DM/ST_DataModel/raw/develop/dpd/ext/euc-test-ext-ExtCalibratedFrame.xsd">CalibratedFrame</a>
+if precise enough). The fraction of HEALPix pixel covered is reported in a
+<span class="xref std std-ref">VMPZIDMOCFootprintMask</span>.
+This is the processing run for Q1</p></li>
+<li><p>for stage 2 (processing at skypatch level), a set of MOC HEALPix Maps
+<span class="xref std std-ref">VMPZIDMOCFootprintMask</span> are processed on the
+different MER tiles overlapping with the prescribed region. This stage is not run at Q1.</p></li>
+</ul>
+<p>The two stages will produce a <a class="reference internal" href="dpcards/vmpzid_healpix_footprint.html#vmpzidhealpixfootprintmask"><span class="std std-ref">VMPZIDHEALPixFootprintMask</span></a> or
+<span class="xref std std-ref">VMPZIDMOCFootprintMask</span>.</p>
+</section>
+<section id="bit-masks-and-coverage-mask">
+<span id="intrabitmasks"></span><h2>Bit Masks and coverage mask<a class="headerlink" href="#bit-masks-and-coverage-mask" title="Permalink to this heading">¶</a></h2>
+<p>The coverage masks correspond to regions of the survey footprint that have not been
+flagged using the bitmask. It is therefore the same format as the survey footprint,
+but the flagged areas are set to 1. Parameters are set in <span class="xref std std-ref">VMPZIDParamsCoverage</span>.</p>
+<p>The two stages will produce the product <a class="reference internal" href="dpcards/vmpzid_healpix_coverage.html#vmpzidhealpixcoveragemask"><span class="std std-ref">VMPZIDHEALPixCoverageMask</span></a> or
+<span class="xref std std-ref">VMPZIDMOCCoverageMask</span>.
+In case of sky patch processing, or a mangle file <span class="xref std std-ref">VMPZIDMangleCoverageMask</span>
+can also be outputted, using <span class="xref std std-ref">VMPZIDParamsMangle</span>  parameter files.</p>
+<p>For the bit masks, besides parameters <span class="xref std std-ref">VMPZIDParamsBitMask</span>,
+and a HEALPix <span class="xref std std-ref">VMPZIDMOCFootprintMask</span>, one would need:</p>
+<ul class="simple">
+<li><p>for stage 1, the pixel flag maps defined in MER <span class="xref std std-ref">MERMosaic</span> or
+(see in <a class="reference external" href="https://euclid.roe.ac.uk/projects/eucrma/wiki/ImageBitMasks?parent=20120410UserStories">human readable format</a>)
+for the different bands/instruments, to produce <span class="xref std std-ref">VMPZIDMOCBitMask</span></p></li>
+<li><p>for stage 2, a set of  <span class="xref std std-ref">VMPZIDMOCBitMask</span> computed on
+the different MER tiles overlapping with the prescribed region to produce
+<a class="reference internal" href="dpcards/vmpzid_healpix_bitmask.html#vmpzidhealpixbitmask"><span class="std std-ref">VMPZIDHEALPixBitMask</span></a> or <span class="xref std std-ref">VMPZIDMOCBitMask</span> This stage is not    run at Q1.</p></li>
+</ul>
+</section>
+<section id="instrumental-environmental-information">
+<span id="intrainfo"></span><h2>Instrumental/Environmental Information<a class="headerlink" href="#instrumental-environmental-information" title="Permalink to this heading">¶</a></h2>
+<p>Using parameters <span class="xref std std-ref">VMPZIDParamsInfoMaps</span>, MOC maps of
+instrumental and environmental effects are first collected in a product <span class="xref std std-ref">VMPZIDMOCCollectInfoMaps</span>.
+This implies to have access to all relevant statistics (mean/median/max/min?) on
+relevant quantities to compute the limiting magnitude, such as PSF/seeing FWHM,
+background level, RMS map, exposureTime, airmass,solar aspect angle, zodiacal light emissions.</p>
+<p>In the table below are listed a series of potential inputs to collect this maps.</p>
+</section>
+<section id="depth-maps">
+<span id="intradepth"></span><h2>Depth Maps<a class="headerlink" href="#depth-maps" title="Permalink to this heading">¶</a></h2>
+<p>The depth map is then estimated using parameters <span class="xref std std-ref">VMPZIDParamsDepth</span>,
+and information collected in <span class="xref std std-ref">VMPZIDMOCCollectInfoMaps</span>.
+In stage 1  MOC HEALPix maps <span class="xref std std-ref">VMPZIDMOCDepth</span> are produced
+at the MER level, while in stage 2 the data is gathered at the sky patch level
+in either partial HEALPix maps <a class="reference internal" href="dpcards/vmpzid_healpix_depthmap.html#vmpzidhealpixdepth"><span class="std std-ref">VMPZIDHEALPixDepth</span></a> or
+<span class="xref std std-ref">VMPZIDMOCDepth</span>.</p>
+</section>
+<section id="photometric-visibility-mask-and-random-catalog">
+<span id="intravisibility"></span><h2>Photometric Visibility Mask and Random Catalog<a class="headerlink" href="#photometric-visibility-mask-and-random-catalog" title="Permalink to this heading">¶</a></h2>
+<p>Along with parameters <span class="xref std std-ref">VMPZIDParamsVisibility</span> and the
+ref:<cite>VMPZIDMOCDepth &lt;VMPZIDMOCDepth&gt;</cite> maps, the photometric visibility mask
+can be produced and stored as partial HEALPix map <span class="xref std std-ref">VMPZIDHEALPixVisibility</span>
+or MOC <span class="xref std std-ref">VMPZIDMOCVisibility</span>. A random catalog
+<span class="xref std std-ref">VMPZIDRandomCatalog</span> can then be produced using luminosity
+function representative of the bin/population selected, or a proxy where to draw samples (deep survey).</p>
+<p>Input products</p>
+<ul class="simple">
+<li><p>VMPZIDParamsBitMask</p></li>
+<li><p>VMPZIDParamsCoverage</p></li>
+<li><p>VMPZIDParamsDepth</p></li>
+<li><p>VMPZIDParamsFootprint</p></li>
+<li><p>VMPZIDParamsInfoMap</p></li>
+<li><p>VMPZIDParamsRandom</p></li>
+<li><p>VMPZIDParamsVisibility</p></li>
+</ul>
+<p>Output products</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="dpcards/vmpzid_healpix_bitmask.html#vmpzidhealpixbitmask"><span class="std std-ref">Output Product: HEALPix Bit Mask</span></a></p></li>
+<li><p><a class="reference internal" href="dpcards/vmpzid_healpix_coverage.html#vmpzidhealpixcoveragemask"><span class="std std-ref">Output Product: HEALPix Coverage Mask</span></a></p></li>
+<li><p><a class="reference internal" href="dpcards/vmpzid_healpix_depthmap.html#vmpzidhealpixdepth"><span class="std std-ref">Output Product: HEALPix Depth Map</span></a></p></li>
+<li><p><a class="reference internal" href="dpcards/vmpzid_healpix_footprint.html#vmpzidhealpixfootprintmask"><span class="std std-ref">Output Product: HEALPix Footprint Mask</span></a></p></li>
+<li><p><a class="reference internal" href="dpcards/vmpzid_healpix_infomap.html#vmpzidhealpixinfomap"><span class="std std-ref">Output Product: HEALPix Information Maps</span></a></p></li>
+<li><p>VMPZIDHEALPixVisibility</p></li>
+<li><p>VMPZIDMOCBitMask</p></li>
+<li><p>VMPZIDMOCCoverageMask</p></li>
+<li><p>VMPZIDMOCDepth</p></li>
+<li><p>VMPZIDMOCFootprintMask</p></li>
+<li><p>VMPZIDMOCInfoMap</p></li>
+<li><p>VMPZIDMOCVisibility</p></li>
+<li><p>VMPZIDRandomCatalog</p></li>
+</ul>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../../../index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Introduction</a><ul>
+<li><a class="reference internal" href="#survey-footprint">Survey footprint</a></li>
+<li><a class="reference internal" href="#bit-masks-and-coverage-mask">Bit Masks and coverage mask</a></li>
+<li><a class="reference internal" href="#instrumental-environmental-information">Instrumental/Environmental Information</a></li>
+<li><a class="reference internal" href="#depth-maps">Depth Maps</a></li>
+<li><a class="reference internal" href="#photometric-visibility-mask-and-random-catalog">Photometric Visibility Mask and Random Catalog</a></li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="vmpz-idindex.html"
+                          title="previous chapter">VMPZ-ID Data Products</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="dpcards/vmpzid_healpix_bitmask.html"
+                          title="next chapter">Output Product: HEALPix Bit Mask</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../../../_sources/le3dpd/id/vmpz-id/vmpz-idintro.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../../../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="dpcards/vmpzid_healpix_bitmask.html" title="Output Product: HEALPix Bit Mask"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="vmpz-idindex.html" title="VMPZ-ID Data Products"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../../le3index.html" >LE3 Data Products</a> &#187;</li>
+          <li class="nav-item nav-item-2"><a href="../idindex.html" >Internal Data Data Products</a> &#187;</li>
+          <li class="nav-item nav-item-3"><a href="vmpz-idindex.html" >VMPZ-ID Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Introduction</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

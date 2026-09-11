@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>从像素到宇宙数据库</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#07111b;color:#eef8fc;font-family:"Microsoft YaHei UI",system-ui,sans-serif}.wrap{width:min(1120px,calc(100% - 28px));margin:35px auto}a{color:#6eddf5}h1{font-size:clamp(34px,5vw,58px);margin:20px 0 6px}.note{color:#9bb2c0}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:24px}button{padding:12px;border:1px solid #31576d;background:#132b3a;color:white;cursor:pointer}button.active{background:#68dcf5;color:#061018}.stage{display:grid;grid-template-columns:1fr 310px;border:1px solid #29495d;background:#0d1d29;margin-top:8px}.view{min-height:590px;display:flex;align-items:center;justify-content:center;background:#020507;padding:10px}.view img{max-width:100%;max-height:570px}.side{padding:24px;border-left:1px solid #29495d}.side h2{font-size:28px}.metric{padding:14px 0;border-bottom:1px solid #29495d}.metric span{color:#91aab8;font-size:11px}.metric b{display:block;font-size:19px;margin-top:5px}.boundary{margin-top:18px;color:#8da5b3;font-size:12px;line-height:1.6}@media(max-width:760px){.steps{grid-template-columns:1fr 1fr}.stage{grid-template-columns:1fr}.side{border-left:0;border-top:1px solid #29495d}.view{min-height:420px}}
+  </style>
+</head>
+<body><main class="wrap">
+  <a href="../index.html">← 返回</a><h1>从像素到宇宙数据库</h1><p class="note">数字来自本地 Q1 FITS 实测。各步骤展示产品层级，不宣称是同一对象。</p>
+  <div class="steps"><button class="step active" data-step="0">1 图像</button><button class="step" data-step="1">2 对象目录</button><button class="step" data-step="2">3 红移目录</button><button class="step" data-step="3">4 谱线特征</button></div>
+  <div class="stage"><div class="view"><img id="image" src="assets/products.png" alt="数据产品"></div><aside class="side">
+    <h2 id="title">像素级产品</h2><p class="note" id="desc">科学信号必须与噪声、质量标志和PSF一起使用。</p>
+    <div class="metric"><span>本地实测</span><b id="size">MER VIS：19,200 × 19,200</b></div>
+    <div class="metric"><span>数据粒度</span><b id="grain">每个像素一个测量值</b></div>
+    <div class="boundary">当前 MER 为 tile 102018211，PHZ/SPE 为 tile 102018212，因此不能拼成虚构的单对象链。</div>
+  </aside></div>
+</main><script>
+  const steps=[
+    ["像素级产品","科学信号必须与噪声、质量标志和PSF一起使用。","MER VIS：19,200 × 19,200","每个像素一个测量值","assets/products.png"],
+    ["对象目录","检测结果被整理为可查询的对象与属性。","MER FINAL：465 行 × 469 列","每个对象一行","assets/catalog.png"],
+    ["红移目录","颜色和模型给出红移估计及不确定区间。","PHZ：40,601 行 × 93 列","每个对象一组估计","assets/photoz.png"],
+    ["谱线特征","同一对象可以有多条谱线测量记录。","SPE：202,120 行 × 34 列","每条谱线一行","assets/products.png"]
+  ];
+  document.querySelectorAll(".step").forEach(b=>b.onclick=()=>{const d=steps[+b.dataset.step];document.getElementById("title").textContent=d[0];document.getElementById("desc").textContent=d[1];document.getElementById("size").textContent=d[2];document.getElementById("grain").textContent=d[3];document.getElementById("image").src=d[4];document.querySelectorAll(".step").forEach(q=>q.classList.toggle("active",q===b))});
+</script></body></html>

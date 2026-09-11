@@ -1,0 +1,410 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>Segmentation Map Product &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/classic.css" />
+    
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/sphinx_highlight.js"></script>
+    <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="PHZ Data Products" href="../../phzdpd/phzindex.html" />
+    <link rel="prev" title="Final Catalog Product" href="mer_finalcatalog.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="../../phzdpd/phzindex.html" title="PHZ Data Products"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="mer_finalcatalog.html" title="Final Catalog Product"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../merindex.html" accesskey="U">MER Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Segmentation Map Product</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="segmentation-map-product">
+<span id="mersegmentationmap"></span><h1>Segmentation Map Product<a class="headerlink" href="#segmentation-map-product" title="Permalink to this heading">¶</a></h1>
+<section id="data-product-name">
+<h2>Data Product Name<a class="headerlink" href="#data-product-name" title="Permalink to this heading">¶</a></h2>
+<p>DpdMerSegmentationMap</p>
+</section>
+<section id="data-product-custodian">
+<h2>Data Product Custodian<a class="headerlink" href="#data-product-custodian" title="Permalink to this heading">¶</a></h2>
+<p>MER</p>
+</section>
+<section id="name-of-the-schema-file">
+<h2>Name of the Schema File<a class="headerlink" href="#name-of-the-schema-file" title="Permalink to this heading">¶</a></h2>
+<a href="https://gitlab.euclid-sgs.uk/ST-DM/ST_DataModel/-/blob/10.0.4/ST_DM_Schema/auxdir/ST_DM_Schema/dpd/mer/euc-mer-SegmentationMap.xsd" target="_blank">euc-mer-SegmentationMap.xsd</a></section>
+<section id="last-edited-for-dpdd-version">
+<h2>Last Edited for DPDD Version<a class="headerlink" href="#last-edited-for-dpdd-version" title="Permalink to this heading">¶</a></h2>
+<p>2.0</p>
+</section>
+<section id="processing-elements-creating-updating-using-the-product">
+<h2>Processing Elements Creating / Updating / Using the Product<a class="headerlink" href="#processing-elements-creating-updating-using-the-product" title="Permalink to this heading">¶</a></h2>
+<p><strong>Creators:</strong></p>
+<ul class="simple">
+<li><p>MER_Detection</p></li>
+<li><p>MER_Deblending</p></li>
+<li><p>MER_MBCombine</p></li>
+<li><p>MER_Compression</p></li>
+</ul>
+<p><strong>Consumers:</strong></p>
+<ul class="simple">
+<li><p>MER_Deblending</p></li>
+<li><p>MER_MBCombine</p></li>
+<li><p>MER_Photometry</p></li>
+<li><p>MER_Compression</p></li>
+<li><p>MER_Validation</p></li>
+</ul>
+</section>
+<section id="processing-function-using-the-product">
+<h2>Processing Function Using the Product<a class="headerlink" href="#processing-function-using-the-product" title="Permalink to this heading">¶</a></h2>
+<p>MER, SIR, SHE</p>
+</section>
+<section id="proposed-for-inclusion-in-eas-sas">
+<h2>Proposed for Inclusion in EAS/SAS<a class="headerlink" href="#proposed-for-inclusion-in-eas-sas" title="Permalink to this heading">¶</a></h2>
+<p>This product is proposed for inclusion in the SAS: yes.</p>
+<p>These products contain the segmentation map produced by the object detection
+and deblending steps. It is useful to have them in the SAS in case
+scientist want to replicate the morphology and photometry calculations
+performed by MER.</p>
+</section>
+<section id="data-product-elements">
+<h2>Data Product Elements<a class="headerlink" href="#data-product-elements" title="Permalink to this heading">¶</a></h2>
+<dl class="field-list simple">
+<dt class="field-odd">Header<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type sys:genericHeader</p>
+</dd>
+<dt class="field-even">Data<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type mer:merSegmentationMap</p>
+</dd>
+<dt class="field-odd">QualityFlags<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type dqc:sqfDpdMerSegmentationMap</p>
+</dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type ppr:genericKeyValueParameters</p>
+</dd>
+</dl>
+</section>
+<section id="detailed-description-of-the-data-product">
+<h2>Detailed Description of the Data Product<a class="headerlink" href="#detailed-description-of-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>Map showing the connected pixels of the objects detected on the corresponding
+<span class="xref std std-ref">MER detection mosaics</span>.</p>
+<p>The segmentation map returned by the MER pipeline is a combination of the VIS
+and NIR segmentation maps produced by the MER object detection and object
+deblending steps. These steps run in parallel on the VIS and NIR-stack detection
+mosaics and produce two independent source catalogs and segmentaion maps. The
+combination of the segmentation maps gives preferece to VIS over NIR. The
+segmented pixels associated to a given VIS source are never modified, even when
+a NIR-only source spatially overlaps with them. In that case, the overlapping
+pixels will be removed from the NIR-only source segmented area. The reason for
+that is that SHE measurements are based only on the VIS-detected sources and
+should not be biased by the NIR-only sources.</p>
+<p>The object id numbers in the segmentation map coincide with the
+<code class="docutils literal notranslate"><span class="pre">SEGMENTATION_MAP_ID</span></code> column values in the
+<a class="reference internal" href="mer_finalcatalog.html#merfinalcatalog"><span class="std std-ref">MER final catalog</span></a>. <code class="docutils literal notranslate"><span class="pre">SEGMENTATION_MAP_ID</span></code> is computed
+combining the reference tile index and the source detection ids via:</p>
+<div class="math notranslate nohighlight" id="equation-semap-id-equ-1">
+<span class="eqno">(12)<a class="headerlink" href="#equation-semap-id-equ-1" title="Permalink to this equation">¶</a></span>\[\text{SEGMENTATION_MAP_ID} = \text{TILE_INDEX} \times 10^6 + \text{SOURCE_DETECTION_ID}\]</div>
+<p>This makes sure that the segmentation map ids are unique for a given data
+release. For all the sources laying outside the <span class="xref std std-ref">MER tile</span> core
+area (i.e. not included in the associated MER final catalog),
+<code class="docutils literal notranslate"><span class="pre">SEGMENTATION_MAP_ID</span></code> is set to -1.</p>
+<p>The main elements inside the MER segmentation map product are:</p>
+<ul class="simple">
+<li><p><strong>FilterList</strong>: List of filters that were used to produce the segmentation map
+(normally VIS and/or NIR filters).</p></li>
+<li><p><strong>WCS</strong>: The segmentation map astrometric parameters (e.g., CTYPE1, CRVAL2,
+CRPIX1, CD1_1).</p></li>
+<li><p><strong>ImgSpatialFootprint</strong>: The segmentation map spatial footprint.</p></li>
+<li><p><strong>TileIndex</strong>: The MER tile index.</p></li>
+<li><p><strong>PatchIdList</strong>: The sky patch ids associated to the product.</p></li>
+<li><p><strong>ObservationIdList</strong>: List of unique IDs identifying the Euclid observations
+that were used to generate the product.</p></li>
+<li><p><strong>CalblockIdList</strong> (optional): The calibration block ids associated to the
+product.</p></li>
+<li><p><strong>CalblockVariantList</strong>: The calibration block variants associated to the
+product.</p></li>
+<li><p><strong>ProcessingMode</strong>: The MER pipeline processing mode (e.g. WIDE, DEEP) used to
+generate the product.</p></li>
+<li><p><a class="reference internal" href="#mer-segmentation-map-fits"><span class="std std-ref">DataStorage</span></a>: Element that links to a FITS
+file containing the segmentation map data set.</p></li>
+<li><p><a class="reference internal" href="#mer-segmentation-map-quality-parameters"><span class="std std-ref">QualityParams</span></a>: The
+segmentation map quality parameters.</p></li>
+</ul>
+<section id="sementation-map-fits-file">
+<span id="mer-segmentation-map-fits"></span><h3>Sementation map FITS file<a class="headerlink" href="#sementation-map-fits-file" title="Permalink to this heading">¶</a></h3>
+<p>This FITS file contains contains information about the pixels associated to
+each individual source in the <a class="reference internal" href="mer_finalcatalog.html#merfinalcatalog"><span class="std std-ref">MER final catalog</span></a>.</p>
+<p>PRIMARY extension header keywords:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>PRIMARY</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="31"><p>Keywords</p></td>
+<td><p>BITPIX</p></td>
+<td><p>array data type</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>CDELT1</p></td>
+<td><p>[deg] Coordinate increment at reference</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CDELT2</p></td>
+<td><p>[deg] Coordinate increment at reference</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CRPIX1</p></td>
+<td><p>Reference pixel on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRPIX2</p></td>
+<td><p>Reference pixel on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CRVAL1</p></td>
+<td><p>World coordinate on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRVAL2</p></td>
+<td><p>World coordinate on this axis</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>CTYPE1</p></td>
+<td><p>WCS projection type for this axis</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CTYPE2</p></td>
+<td><p>WCS projection type for this axis</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>CUNIT1</p></td>
+<td><p>Axis unit</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>CUNIT2</p></td>
+<td><p>Axis unit</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>DATASETR</p></td>
+<td><p>The pipeline data set release</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>EQUINOX</p></td>
+<td><p>Mean equinox</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>LATPOLE</p></td>
+<td><p>[deg] Native latitude of celestial pole</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>LONPOLE</p></td>
+<td><p>[deg] Native longitude of celestial pol</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>MJDREF</p></td>
+<td><p>[d] MJD of fiducial time</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS</p></td>
+<td><p>number of array dimensions</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS1</p></td>
+<td><p>NUMBER OF ELEMENTS ALONG THIS AXIS</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS2</p></td>
+<td><p>NUMBER OF ELEMENTS ALONG THIS AXIS</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NIR_OFF</p></td>
+<td><p>Offset of the NIR detected source IDs</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>ORIGIN</p></td>
+<td><p>Where it was done (Swarp keyword)</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>PC1_1</p></td>
+<td><p>Coordinate transformation matrix elemen</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-odd"><td><p>PC2_2</p></td>
+<td><p>Coordinate transformation matrix elemen</p></td>
+<td><p>double</p></td>
+</tr>
+<tr class="row-even"><td><p>PIPDEFID</p></td>
+<td><p>The pipeline definition id</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PPLANID</p></td>
+<td><p>The parent plan id</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>PPOID</p></td>
+<td><p>The pipeline processing order id</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>PSWNAME</p></td>
+<td><p>The pipeline software name</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>PSWREL</p></td>
+<td><p>The pipeline software release</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>RADESYS</p></td>
+<td><p>Astrometric system</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>SIMPLE</p></td>
+<td><p>conforms to FITS standard</p></td>
+<td><p>logical</p></td>
+</tr>
+<tr class="row-odd"><td><p>WCSAXES</p></td>
+<td><p>Number of coordinate axes</p></td>
+<td><p>integer</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="segmentation-map-quality-parameters">
+<span id="mer-segmentation-map-quality-parameters"></span><h3>Segmentation map quality parameters<a class="headerlink" href="#segmentation-map-quality-parameters" title="Permalink to this heading">¶</a></h3>
+<p>The following list of quality parameters is calculated for each MER segmentation
+map. Their values can be used to select an specific subset of segmentation maps,
+to study global trends, or to detect potencial problems in the MER pipeline or
+its input products.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Quality parameter</p></th>
+<th class="head"><p>Descriptiom</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>NonZeroFraction</p></td>
+<td><p>The fraction of pixels larger than 0</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../../index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Segmentation Map Product</a><ul>
+<li><a class="reference internal" href="#data-product-name">Data Product Name</a></li>
+<li><a class="reference internal" href="#data-product-custodian">Data Product Custodian</a></li>
+<li><a class="reference internal" href="#name-of-the-schema-file">Name of the Schema File</a></li>
+<li><a class="reference internal" href="#last-edited-for-dpdd-version">Last Edited for DPDD Version</a></li>
+<li><a class="reference internal" href="#processing-elements-creating-updating-using-the-product">Processing Elements Creating / Updating / Using the Product</a></li>
+<li><a class="reference internal" href="#processing-function-using-the-product">Processing Function Using the Product</a></li>
+<li><a class="reference internal" href="#proposed-for-inclusion-in-eas-sas">Proposed for Inclusion in EAS/SAS</a></li>
+<li><a class="reference internal" href="#data-product-elements">Data Product Elements</a></li>
+<li><a class="reference internal" href="#detailed-description-of-the-data-product">Detailed Description of the Data Product</a><ul>
+<li><a class="reference internal" href="#sementation-map-fits-file">Sementation map FITS file</a></li>
+<li><a class="reference internal" href="#segmentation-map-quality-parameters">Segmentation map quality parameters</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="mer_finalcatalog.html"
+                          title="previous chapter">Final Catalog Product</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="../../phzdpd/phzindex.html"
+                          title="next chapter">PHZ Data Products</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../../_sources/merdpd/dpcards/mer_segmentationmap.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="../../phzdpd/phzindex.html" title="PHZ Data Products"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="mer_finalcatalog.html" title="Final Catalog Product"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../merindex.html" >MER Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Segmentation Map Product</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

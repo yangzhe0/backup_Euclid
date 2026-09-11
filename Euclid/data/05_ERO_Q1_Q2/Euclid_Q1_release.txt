@@ -1,0 +1,341 @@
+Source URL: https://www.euclid-ec.org/science/q1/
+Title: Euclid data release: Q1 – Euclid Consortium
+
+Euclid data release: Q1 – Euclid Consortium
+Skip to content
+Euclid Consortium
+A space mission to map the Dark Universe
+The Mission
+Science
+Core Science
+Legacy Science
+Mission Components
+Satellite
+Telescope
+VIS
+NISP
+Data
+Surveys
+Simulations
+Ground Segment
+Timeline
+Public & Media
+Galleries
+Instrumentation
+Telescope
+Euclid Anniversary
+Morphology Tuning Fork
+Euclid Videos
+Euclid 3d model
+Press Releases
+Press Contacts
+Media Response
+For Scientists
+Overview
+Data release Q1
+Data release Q2
+Newsletter
+Publications
+Careers
+The Consortium
+About the EC
+Euclid Community
+Points of contact
+Equity, Diversity, and Conduct
+EC Founders
+EC Builders
+EC Roles
+STAR Prize
+2026
+2025
+2024
+2023
+2022
+2021
+2020
+2019
+2018
+2017
+Getting-Started Guide
+Internal (login required)
+The Euclid Blog
+Euclid Consortium
+A space mission to map the Dark Universe
+The Mission
+Science
+Core Science
+Legacy Science
+Mission Components
+Satellite
+Telescope
+VIS
+NISP
+Data
+Surveys
+Simulations
+Ground Segment
+Timeline
+Public & Media
+Galleries
+Instrumentation
+Telescope
+Euclid Anniversary
+Morphology Tuning Fork
+Euclid Videos
+Euclid 3d model
+Press Releases
+Press Contacts
+Media Response
+For Scientists
+Overview
+Data release Q1
+Data release Q2
+Newsletter
+Publications
+Careers
+Consortium
+About
+Euclid Community
+Points of Contact
+Equity, Diversity, and Conduct
+EC Founders
+EC Builders
+EC Roles
+STAR Prize
+Getting-Started Guide
+Internal (login required)
+Euclid Consortium Blog
+Euclid data release: Q1
+Euclid has a number of planned data releases to the world. The first one is the “Quick Data Release 1” or Q1 for short, that released 63.1 deg² of wide-survey science data on 19 March 2025. This release, containing approximately 26 million detections, is not a cosmology release but primarily aimed at a variety of astrophysical studies, providing VIS and NISP images, NISP spectroscopy, external ground-based data, catalogues, and masks. A total of seven technical publications and a supplement describe the content of the release. An overview is given in
+Euclid Collaboration: Aussel et al., 2025
+, “Euclid Quick Data Release (Q1) – Data release overview”. A constantly updated list of Q1 reference and science papers is given below. Complete information is available at
+ESA’s Q1 data release page
+, with a detailed description in the release’s
+Explanatory Supplement
+, and with a specific pointer to the
+Release Notes
+.
+Basic data release information
+Fields
+Layout of the Q1 are covered (squares) and the future Euclid Deep Survey area (blue line).
+Source:
+EC: Aussel et al. (2025)
+, Fig. 1
+Field
+Q1 area
+[deg²]
+DR3-depth area [deg²]
+RA
+[deg]
+Dec
+[deg]
+λ
+[deg]
+β
+[deg]
+DR3 visits
+EDF-N
+22.9
+20
+269.733
++66.018
+258.690
++89.446
+40
+EDF-S
+28.1
+23
+61.241
+–48.423
+36.493
+–66.599
+45
+EDF-F
+12.1
+10
+52.932
+–28.088
+40.772
+–45.397
+52
+DC
+0.5
+–
+85.75
+–8.367
+85.05
+–31.733
+17 (Q1)
+DC is the `Dark Cloud’, Lynd’s Catalogue of Dark Nebulae (LDN) 1641 in Orion A, observed as a guiding calibration field during Euclid commissioning.
+Data products released
+VIS and NISP calibrated single epoch image and 2d spectra frames
+Merged (MER) mosaics stacked tiles of VIS and NISP images
+Ground-based EXTernal calibrated Euclid images as MER stacked tiles in the
+g
+,
+r
+,
+i
+, and
+z
+bands
+NISP calibrated coadded 1d spectra
+Spectroscopic redshift catalogues
+Catalogues of detections based on VIS with information in all bands
+Masks for RMS, sky coverage, point-spread-functions, and more
+DS9 region maps
+for the three Q1 deep field visits
+Data access
+Q1 data can be accessed through ESA’s Euclid Science Archive (
+https://eas.esac.esa.int/sas
+) where catalogues can be queried and a cutout service is available.
+These data are also available through Python with the Euclid
+astroquery
+toolkit. Due to the large size of the FITS files we promote the use of the ESA Datalabs platform (
+https://datalabs.esa.int
+).
+A subset of the data can be accessed through ESA Sky (
+https://sky.esa.int
+).
+The data and their structure are described in the
+Q1 Data Product Description Document (DPDD)
+.
+A small cutout of the Dark Cloud, here in the center HOPS 221, a young stellar object with prominent outflows. The field is 7 arcmin wide.
+Source:
+EC: Aussel et al. (2025)
+, Fig. 3
+Q1 publications
+Euclid Q1 overview, data products and processing:
+Euclid Quick Data Release (Q1) – I. Data Release Overview
+, Euclid Collaboration: Aussel et al. (2025)
+Euclid Quick Data Release (Q1) – II. VIS processing and data products
+, Euclid Collaboration: McCracken et al. (2025)
+Euclid Quick Data Release (Q1) – III. NIR processing and data products
+, Euclid Collaboration: Polenta et al. (2025)
+Euclid Quick Data Release (Q1) –IV. From Images to Multiwavelength Catalogues: the Euclid MERge Processing Function
+, Euclid Collaboration: Romelli et al. (2025)
+Euclid Quick Data Release (Q1) – V. Photometric redshifts and physical properties of galaxies through the PHZ processing function
+, Euclid Collaboration: Tucci et al. (2025)
+Euclid Quick Data Release (Q1) – VI. From spectrograms to spectra: the SIR spectroscopic processing function
+, Euclid Collaboration: Copin et al. (2025)
+Euclid Quick Data Release (Q1) – VII. SPE Processing and Data Products
+, Euclid Collaboration: Le Brun et al. (2025)
+Scientific results using Euclid Q1 data:
+Euclid Quick Data Release (Q1) – VIII. Exploring galaxy morphology across cosmic time through Sérsic fits
+, Euclid Collaboration: Quilley et al. (2025)
+Euclid Quick Data Release (Q1) – IX. First Visual Morphology Catalogue
+, Euclid Collaboration: Walmsley et al. (2025b)
+Euclid: Quick Data Release (Q1) – X. A census of dwarf galaxies across a range of distances and environments
+, Marleau et al. (2025)
+Euclid Quick Data Release (Q1) – XI. A first look at the fraction of bars in massive galaxies at z < 1
+, Euclid Collaboration: Huertas-Company et al. (2025)
+Euclid Quick Data Release (Q1) – XII: Quenching precedes bulge formation in dense environments but follows it in the field
+,
+Gentile et al. (2025)
+Euclid Quick Data Release (Q1) – XIII. A first look at a multimodal autoregressive foundation model for exploring galaxy properties
+, Euclid Collaboration: Siudek et al. (2025)
+Euclid Quick Data Release (Q1) – XIV. A first view of the star-forming main sequence in the Euclid Deep Fields
+, Euclid Collaboration: Enia et al. (2025)
+Euclid Quick Data Release (Q1) – XV. A probabilistic classification of quenched galaxies
+, Euclid Collaboration: Corcho-Caballero et al. (2025)
+Euclid Quick Data Release (Q1) – XVI. Optical and near-infrared identification and classification of point-like X-ray selected sources in Q1
+, Euclid Collaboration: Roster et al. (2025)
+Euclid Quick Data Release (Q1) –XVII: First Euclid statistical study of galaxy mergers and their connection to Active Galactic Nuclei
+, Euclid Collaboration: La Marca et al. (2025)
+Euclid Quick Data Release (Q1) – XVIII. First Euclid statistical study of AGN power fraction
+, Euclid Collaboration: Margalef-Bentabol et al. (2025)
+Euclid Quick Data Release (Q1) – XIX. First study of red quasars selection
+, Euclid Collaboration: Tarsitano et al. (2025)
+Euclid Quick Data Release (Q1) – XX. The active galaxies of Euclid
+, Euclid Collaboration: Matamoro Zatarain et al. (2025)
+Euclid Quick Data Release (Q1) – XXI. AGN identification using diffusion-based inpainting of Euclid VIS images
+, Euclid Collaboration: Stevens et al. (2025)
+Euclid Quick Data Release (Q1) – XXII. An investigation of optically faint, red objects in the Euclid Deep Fields
+, Euclid Collaboration: Girardi et al. (2025)
+Euclid Quick Data Release (Q1) – XXIII. The average far-infrared properties of Euclid-selected star-forming galaxies
+,
+Hill et al.: (2025)
+Euclid Quick Data Release (Q1) – XXIV. Extending the quest for little red dots to z < 4
+, Euclid Collaboration: Bisigello et al. (2025)
+Euclid Quick Data Release (Q1) – XXV. Hunting for luminous z > 6 galaxies in the Euclid Deep Fields — forecasts and first bright detections
+,
+Allen et al. (2025)
+Euclid Quick Data Release (Q1) – XXVI. The Strong Lensing Discovery Engine A – System Overview and First Lens Sample
+, Euclid Collaboration: Walmsley et al. (2025a)
+Euclid Quick Data Release (Q1) – XXVII. The Strong Lensing Discovery Engine B – Early strong lens candidates from visual inspection of high velocity dispersion galaxies
+, Euclid Collaboration: Rojas et al. (2025)
+Euclid Quick Data Release (Q1) – XXVIII. The Strong Lensing Discovery Engine C – Finding Lenses with Machine Learning
+, Euclid Collaboration: Lines et al. (2025)
+Euclid Quick Data Release (Q1) – XXIX. The strong lensing discovery engine D – double source plane lens candidates and cosmological forecast
+, Euclid Collaboration: Li et al. (2025)
+Euclid Quick Data Release (Q1) – XXX. The strong lensing discovery engine E – ensemble classification of strong gravitational lenses: lessons for Data Release 1
+, Euclid Collaboration: Holloway et al. (2025)
+Euclid Quick Data Release (Q1) – XXXI. LEMON — Lens Modelling with Neural networks. Automated and fast modelling of Euclid gravitational lenses with singular isothermal ellipsoid mass profile
+, Euclid Collaboration: Busillo et al. (2025)
+Euclid Quick Data Release (Q1) – XXXII. From simulations to sky: Advancing machine-learning lens detection with real Euclid data
+, Lines et al. (2025)
+Euclid Quick Data Release (Q1) – XXXIII. The first catalogue of strong-lensing galaxy clusters
+, Euclid Collaboration: Bergamini et al. (2025)
+Euclid Quick Data Release (Q1) – XXXIV. First detections from the galaxy cluster workflow
+, Bhargava et al. (2025)
+Euclid Quick Data Release (Q1) – XXXV. The role of cosmic web connectivity in shaping galaxy clusters
+, Euclid Collaboration: Gouin et al. (2025)
+Euclid Quick Data Release (Q1) – XXXVI. Galaxy shapes and alignments in the cosmic web
+, Euclid Collaboration: Laigle et al. (2025)
+Euclid Quick Data Release (Q1): A photometric search for ultracool dwarfs in the Euclid Deep Fields
+, Zerjal et al. (2025)
+Euclid: Quick Data Release (Q1): Photometric studies of known transients
+, Duffy et al. (2025)
+Euclid: Quick Data Release (Q1): On the occurrence of secondary nuclei in early-type galaxies
+,
+Fabricius et al. (2025)
+Euclid: Quick Data Release (Q1): The connection between galaxy close encounters and radio activity
+,
+Magliocchetti et al. (2025)
+Euclid: Quick Data Release (Q1): Watching ICM-selected galaxy clusters with Euclid eyes – prospects of Euclid data in the context of large SZ and X-ray based surveys
+,
+Klein et al. (2005)
+Euclid Quick Data Release (Q1) – XXXVII. Searching for giant gravitational arcs in galaxy clusters with mask region-based convolutional neural networks
+,
+Bazzanini et al. (2025)
+Euclid Quick Data Release (Q1) – XXXVIII. Euclid spectroscopy of quasars. 1. Identification and redshift determination of 3500 bright quasars
+, Fu et al. (2025)
+Euclid Quick Data Release (Q1) – XXXIX. The evolution of the passive-density and morphology-density relations up to z ∼ 1 in Q1
+, Euclid Collaboration: Cleland et al. (2025)
+Euclid Quick Data Release (Q1) – XL. The impact of AGN emission on SED-derived physical properties
+, Laloux et al. (2026)
+Euclid Quick Data Release (Q1) – XLI. AgileLens: A scalable CNN-based pipeline for strong gravitational lens identification
+, Xu et al. (2026)
+Euclid Quick Data Release (Q1): A catalogue of Spitzer galaxy overdensities at z>1.3 in the Q1 data release
+, Euclid Collaboration: Mai et al. (2025)
+Euclid Quick Data Release (Q1): The Euclid view on Planck galaxy protocluster candidates: towards a probe of the highest sites of star formation at cosmic noon
+, Dusserre et al. (2025)
+Euclid Quick Data Release (Q1): Ultracool dwarfs in the Euclid Deep Field North
+, Mohandasan et al. (2025)
+Euclid: Quick Data Release (Q1): A machine-learning search for dual and lensed AGN at sub-arcsec separations
+,
+Ulivi et al. (2005)
+Euclid Quick Data Release (Q1): Spectroscopic unveiling of highly ionised lines at z = 2.48–3.88
+,
+Vergani et al. (2025)
+Euclid Quick Data Release (Q1): The geometry of dark matter halos from extragalactic streams
+, Starkman et al. (2026)
+Euclid Quick Data Release (Q1): The Strong Lensing Discovery Engine F – Bright and low-redshift strong lenses
+, Ecker et al. (2026)
+Euclid: Quick Data Release (Q1): Dual AGN in low-mass galaxies
+, Mezcua et al. (2026)
+Euclid Quick Data Release (Q1): AstroVink: A vision transformer approach to find strong gravitational lens systems
+, Vincken et al. (2026)
+Euclid: Quick Data Release (Q1): LensMC shear measurement catalogue for cluster lensing science
+, Congedo et al. (2026)
+Euclid Quick Data Release (Q1): The geometry of dark matter halos from extragalactic streams
+, Starkman et al. (2026)
+Updated: 2026-06-30, KJ
+© 2026 Euclid Consortium
+Contact
+Terms & Conditions
+Mastodon
+Bluesky
+Instagram
+YouTube
+Scroll to Top

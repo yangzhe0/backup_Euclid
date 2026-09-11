@@ -1,0 +1,26 @@
+Source URL: https://euclid.esac.esa.int/dr/q1/expsup/Ch12.html
+Title: Chapter 12 Spectroscopic redshift determination ‣ Part II Euclid data processing and products ‣ Euclid Explanatory Supplement Data Release Q1 Documentation release 1
+
+Chapter 12 Spectroscopic redshift determination ‣ Part II Euclid data processing and products ‣ Euclid Explanatory Supplement Data Release Q1 Documentation release 1
+II
+Euclid data processing and products
+11.2
+Data products
+12.1
+Introduction and overview
+Chapter 12
+Spectroscopic redshift determination
+12.1
+Introduction and overview
+12.2
+Data products
+11.2
+Data products
+12.1
+Introduction and overview
+Generated  on Wed Mar 19 02:06:10 2025 by
+L
+a
+T
+e
+XML

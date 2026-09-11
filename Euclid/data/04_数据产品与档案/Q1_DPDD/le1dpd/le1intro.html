@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>Introduction &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/classic.css" />
+    
+    <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+    <script src="../_static/jquery.js"></script>
+    <script src="../_static/underscore.js"></script>
+    <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
+    
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="NISP Raw Frame Product" href="dpcards/le1_nisprawframe.html" />
+    <link rel="prev" title="LE1 Data Products" href="le1index.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="dpcards/le1_nisprawframe.html" title="NISP Raw Frame Product"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="le1index.html" title="LE1 Data Products"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="le1index.html" accesskey="U">LE1 Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Introduction</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="introduction">
+<h1>Introduction<a class="headerlink" href="#introduction" title="Permalink to this heading">¶</a></h1>
+<p>The LE1 (Level 1) <a class="reference internal" href="../acronyms.html#term-Processing-Function"><span class="xref std std-term">Processing Function</span></a> is in charge of transforming the Euclid telemetry in data products that contain all the information that will be needed by the Euclid pipeline for further processing. While the telemetry files are obviously archived, there is no plan to access them again passed the creation of the level 1 products. The general organisation of the PF is shown on <a class="reference internal" href="#le1flowchart"><span class="std std-numref">Fig. 2</span></a>. This graph is extracted from the Level 1 Requirements Specification Document (EUCL-CEA-RS-8-001).</p>
+<figure class="align-default" id="id1">
+<span id="le1flowchart"></span><img alt="../_images/LE1_activity_diagram_v2.png" src="../_images/LE1_activity_diagram_v2.png" />
+<figcaption>
+<p><span class="caption-number">Fig. 2 </span><span class="caption-text">: Flow chart for the LE1 processing function, starting from all the elements of the Euclid telemetry and going all the way to the LE1 product. For clarity, the chart does not differentiate the VIS and NISP LE1 data products at the end of the processing.</span><a class="headerlink" href="#id1" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<p>One particularity of the LE1 PF is that it does not have a corresponding OU. Instead its core elements are provided by the VIS and NIR (and SIR) processing functions, and are integrated at <a class="reference internal" href="../acronyms.html#term-SOC"><span class="xref std std-term">SOC</span></a> where all the components that interface with <a class="reference internal" href="../acronyms.html#term-MOC"><span class="xref std std-term">MOC</span></a> products are developped and maintained. Also unlike other PF, the LE1 PF is only executed at the SOC <a class="reference internal" href="../acronyms.html#term-SDC"><span class="xref std std-term">SDC</span></a>.</p>
+<section id="general-considerations">
+<h2>General Considerations<a class="headerlink" href="#general-considerations" title="Permalink to this heading">¶</a></h2>
+<p>In this section we discuss elements that are common to all three “branches” of the LE1 PF.</p>
+<p><strong>Coordinates:</strong></p>
+<p>Pointing information is available in many flavor, as usual: there is the commanded pointing, the achieved pointing, and given that Euclid exposure are long, there is also the history of pointing during the observation (at the 0.5Hz rate). This is usually expressed in the form of quaternions.</p>
+<p>Currently the plan is to add the commanded pointing in form of quaternion to the LE1 metadata. A transformation into (Right Ascension, Declination, Roll Angle) can be performed as well, but it remains to be seen whether this transformation is needed as the instruments on board Euclid will have excellent imaging quality, sufficient to reconstruct their pointing information autonomously.</p>
+<p>The history of pointing must however be preserved in the Level 1 product as we will later on need to estimate the pointing jitter that occured during the observations (for the VIS PSF model at least).</p>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Introduction</a><ul>
+<li><a class="reference internal" href="#general-considerations">General Considerations</a></li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="le1index.html"
+                          title="previous chapter">LE1 Data Products</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="dpcards/le1_nisprawframe.html"
+                          title="next chapter">NISP Raw Frame Product</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../_sources/le1dpd/le1intro.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="dpcards/le1_nisprawframe.html" title="NISP Raw Frame Product"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="le1index.html" title="LE1 Data Products"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="le1index.html" >LE1 Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Introduction</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

@@ -1,0 +1,129 @@
+Source URL: https://www.euclid-ec.org/public/data/surveys/
+Title: Surveys – Euclid Consortium
+
+Surveys – Euclid Consortium
+Skip to content
+Euclid Consortium
+A space mission to map the Dark Universe
+The Mission
+Science
+Core Science
+Legacy Science
+Mission Components
+Satellite
+Telescope
+VIS
+NISP
+Data
+Surveys
+Simulations
+Ground Segment
+Timeline
+Public & Media
+Galleries
+Instrumentation
+Telescope
+Euclid Anniversary
+Morphology Tuning Fork
+Euclid Videos
+Euclid 3d model
+Press Releases
+Press Contacts
+Media Response
+For Scientists
+Overview
+Data release Q1
+Data release Q2
+Newsletter
+Publications
+Careers
+The Consortium
+About the EC
+Euclid Community
+Points of contact
+Equity, Diversity, and Conduct
+EC Founders
+EC Builders
+EC Roles
+STAR Prize
+2026
+2025
+2024
+2023
+2022
+2021
+2020
+2019
+2018
+2017
+Getting-Started Guide
+Internal (login required)
+The Euclid Blog
+Euclid Consortium
+A space mission to map the Dark Universe
+The Mission
+Science
+Core Science
+Legacy Science
+Mission Components
+Satellite
+Telescope
+VIS
+NISP
+Data
+Surveys
+Simulations
+Ground Segment
+Timeline
+Public & Media
+Galleries
+Instrumentation
+Telescope
+Euclid Anniversary
+Morphology Tuning Fork
+Euclid Videos
+Euclid 3d model
+Press Releases
+Press Contacts
+Media Response
+For Scientists
+Overview
+Data release Q1
+Data release Q2
+Newsletter
+Publications
+Careers
+Consortium
+About
+Euclid Community
+Points of Contact
+Equity, Diversity, and Conduct
+EC Founders
+EC Builders
+EC Roles
+STAR Prize
+Getting-Started Guide
+Internal (login required)
+Euclid Consortium Blog
+The Euclid Surveys
+The Euclid mission will conduct primarily two different surveys: a “Wide Survey”, covering about 14,000 square degrees on the sky, and a “Deep Survey” of about 50 square degrees, where the instruments will observe three fields much longer than the rest of the sky to capture much fainter galaxies. Overall, these surveys will take 6 years – Euclid’s nominal mission time.
+The Euclid Wide Survey
+Euclid’s Wide Survey is, as the name suggests, aimed at covering a very large area. 14,000 square degrees are more than a third of the total sky. The area chosen for Euclid to look at comprises most of the sky that is both neither too close to the Milky Way nor the Solar System plane. The reason is that Euclid will use distant galaxies as its main diagnostic.
+The plane of the Milky Way, which the Solar System sits in, simply has too many Milky Way stars in each image, as well as a lot of obscuring dust that makes observations of galaxies behind the Milky Way both very “contaminated” with images of stars, as well as the light dampened by dust. Any distant galaxy would simply look much fainter than without that dust obscuration.
+All areas also lie outside the plane of the Solar System. All planets orbit the Sun approximately in one plane. That plane also contains a lot of residual dust and gas from the early days of the Solar System’s formation and this dust and gas reflects sunlight, the so-called “zodiacal light”, which would appear as additional background light on any Euclid image. For this reason Euclid’s survey areas keep a good distance from both these planes – and basically Euclid will observe all “good” area of the sky that is not affected.
+The Euclid Deep Survey
+For the Wide Survey, Euclid will observe each patch on the sky only once, with a footprint of 0.57 square degrees, about 3x the surface of the full moon, about every hour. For a much smaller area of 53 square degrees, however, Euclid will observe much longer, 40-53x longer than in the Wide Survey. This deep survey will allow to calibrate many aspects of the mission, and will later be used for a lot of legacy science projects.
+All-sky map in a 2D projection of the Euclid “Region of Interest” in blue, where the Wide Survey will be carried out. The three Euclid Deep Fields are marked in yellow, and popular auxilliary fields in red (Credit: Euclid Consortium Survey Group/J.-C. Cuillandre)
+While ~50 square degrees sounds little in comparison to 14,000, this area is about the same area that the Hubble Space Telescope observed total in the past 30+ years.
+The Deep Survey will cover three different fields that are at the so-called ecliptic poles, away from the Solar System plane, as well as in the region of the constellation Fornax.
+Our
+overview page for scientists
+has all the numbers on these surveys as well as links to background literature.
+© 2026 Euclid Consortium
+Contact
+Terms & Conditions
+Mastodon
+Bluesky
+Instagram
+YouTube
+Scroll to Top

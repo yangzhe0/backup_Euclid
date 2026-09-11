@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>为什么要巡天</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#07111b;color:#eef8fc;font-family:"Microsoft YaHei UI",system-ui,sans-serif}.wrap{width:min(1100px,calc(100% - 28px));margin:35px auto}a{color:#6eddf5}h1{font-size:clamp(34px,5vw,60px);margin:20px 0 6px}.note{color:#9bb2c0}.stage{display:grid;grid-template-columns:1fr 280px;border:1px solid #29495d;background:#0d1d29;margin-top:25px}canvas{width:100%;height:auto;background:#030912}.side{padding:22px;border-left:1px solid #29495d}button{width:100%;padding:12px;margin:0 0 8px;border:1px solid #31576d;background:#132b3a;color:white;cursor:pointer}button.active{background:#68dcf5;color:#061018}.metric{padding:14px 0;border-bottom:1px solid #29495d}.metric span{color:#91aab8;font-size:11px}.metric b{display:block;font-size:24px;margin-top:5px}input{width:100%;accent-color:#68dcf5}.boundary{margin-top:18px;color:#8da5b3;font-size:12px;line-height:1.6}@media(max-width:760px){.stage{grid-template-columns:1fr}.side{border-left:0;border-top:1px solid #29495d}}
+  </style>
+</head>
+<body><main class="wrap">
+  <a href="../index.html">← 返回</a><h1>为什么要巡天</h1>
+  <p class="note">比较两种采样方式。亮点和数值均为教学模拟，不是 Euclid 测量结果。</p>
+  <div class="stage"><canvas id="sky" width="780" height="600"></canvas><aside class="side">
+    <button class="mode active" data-mode="target">只挑最亮目标</button>
+    <button class="mode" data-mode="survey">按统一网格采样</button>
+    <div class="metric"><span>样本数量</span><b id="n">40</b><input id="size" type="range" min="20" max="100" value="40"></div>
+    <div class="metric"><span>天空网格覆盖率</span><b id="coverage">—</b></div>
+    <div class="metric"><span>样本平均亮度偏差</span><b id="bias">—</b></div>
+    <div class="boundary">巡天不保证没有偏差；它让选区、深度和选择规则可以被描述和校正。</div>
+  </aside></div>
+</main>
+<script>
+  const c=document.getElementById("sky"),x=c.getContext("2d"),size=document.getElementById("size");let mode="target";
+  const sources=Array.from({length:420},(_,i)=>{const px=((i*137)%997)/997,py=((i*263+71)%991)/991;const cluster=Math.exp(-((px-.72)**2+(py-.35)**2)/.025);return{x:px*c.width,y:py*c.height,b:.18+((i*47)%100)/150+cluster*.8}});
+  const truth=sources.reduce((s,o)=>s+o.b,0)/sources.length;
+  function choose(){
+    const n=+size.value;
+    if(mode==="target")return [...sources].sort((a,b)=>b.b-a.b).slice(0,n);
+    const cells=[...Array(80)].map(()=>[]);
+    sources.forEach(o=>cells[Math.min(79,Math.floor(o.x/c.width*10)+10*Math.floor(o.y/c.height*8))].push(o));
+    const ordered=[];for(let round=0;ordered.length<n&&round<10;round++)cells.forEach(cell=>{if(cell[round]&&ordered.length<n)ordered.push(cell[round])});
+    return ordered;
+  }
+  function draw(){
+    const sample=choose(),selected=new Set(sample);x.clearRect(0,0,c.width,c.height);
+    x.strokeStyle="#173245";for(let i=1;i<10;i++){x.beginPath();x.moveTo(i*c.width/10,0);x.lineTo(i*c.width/10,c.height);x.stroke()}for(let i=1;i<8;i++){x.beginPath();x.moveTo(0,i*c.height/8);x.lineTo(c.width,i*c.height/8);x.stroke()}
+    sources.forEach(o=>{x.beginPath();x.fillStyle=selected.has(o)?"#ffd166":"rgba(130,190,220,.26)";x.arc(o.x,o.y,selected.has(o)?3.7:2,0,Math.PI*2);x.fill()});
+    const occupied=new Set(sample.map(o=>Math.floor(o.x/c.width*10)+10*Math.floor(o.y/c.height*8))).size;
+    const mean=sample.reduce((s,o)=>s+o.b,0)/sample.length;
+    document.getElementById("n").textContent=sample.length;document.getElementById("coverage").textContent=(occupied/80*100).toFixed(0)+"%";document.getElementById("bias").textContent=((mean-truth)/truth*100).toFixed(0)+"%";
+  }
+  document.querySelectorAll(".mode").forEach(b=>b.onclick=()=>{mode=b.dataset.mode;document.querySelectorAll(".mode").forEach(q=>q.classList.toggle("active",q===b));draw()});size.oninput=draw;draw();
+</script></body></html>

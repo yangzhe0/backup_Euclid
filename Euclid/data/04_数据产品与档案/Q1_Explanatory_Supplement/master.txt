@@ -1,0 +1,152 @@
+Source URL: https://euclid.esac.esa.int/dr/q1/expsup/master.html
+Title: Euclid Explanatory Supplement Data Release Q1 Documentation release 1
+
+Euclid Explanatory Supplement Data Release Q1 Documentation release 1
+1
+Introduction
+Euclid Explanatory Supplement
+Data Release Q1
+Documentation release 1
+European Space Agency (ESA)
+and
+Euclid Consortium
+(March 19, 2025)
+Executive summary
+The first Euclid Quick Data Release, Q1, comprises 63.1 deg
+2
+of the Euclid Deep Fields (EDFs) to nominal wide-survey depth. It encompasses visible and near-infrared space-based imaging and spectroscopic data, ground-based photometry in the
+u
+,
+g
+,
+r
+,
+i
+, and
+z
+bands, as well as corresponding masks. Overall, Q1 contains about 30 million objects in three areas near the ecliptic poles arou
+nd the EDF-North and EDF-South, as well as the EDF-Fornax field in the constellation of the same name. Q1 also contains observations of a star-forming area in Lynd’s Dark Nebula 1641 in the Orion A Cloud, observed for technical purposes during
+Euclid
+’s performance-verification phase. This is a unique target, of a type not commonly found in
+Euclid
+’s nominal sky survey.
+Contents
+1
+Introduction
+1.1
+Introduction and overview
+I
+The Euclid Mission
+2
+VIS Instrument
+2.1
+VIS Design
+3
+NISP Instrument
+3.1
+NISP Design
+4
+Euclid Survey
+4.1
+Survey Requirements
+II
+Euclid data processing and products
+5
+Data processing overview
+5.1
+Introduction and overview
+6
+VIS image processing and calibration
+6.1
+Introduction and overview
+6.2
+Data products
+7
+NISP photometric processing and calibration
+7.1
+Introduction and overview
+7.2
+Data products
+8
+External data processing
+8.1
+Introduction and overview
+8.2
+Data products
+9
+Photometric catalogue generation
+9.1
+Introduction and overview
+9.2
+Data products
+9.3
+MER Photometry Cookbook
+9.4
+MER Morphology Cookbook
+10
+Photometric redshift determination
+10.1
+Introduction and overview
+10.2
+Data products
+11
+NISP spectra extraction and calibration
+11.1
+Introduction and overview
+11.2
+Data products
+12
+Spectroscopic redshift determination
+12.1
+Introduction and overview
+12.2
+Data products
+13
+Level 3 Internal Data:Photometric Visibility Masks
+13.1
+Introduction and overview
+13.2
+Data products
+III
+Calibration
+14
+Calibration products
+14.1
+Introduction and overview
+IV
+User Guide
+15
+Release Notes
+15.1
+Release content
+15.2
+Known issues and limitation
+15.2.1
+Slitless Spectroscopy
+15.2.2
+Low Surface Brightness features
+15.2.3
+MER Release Notes
+16
+Science Archive System
+16.1
+Introduction and overview
+17
+ESA Datalabs
+17.1
+Overview
+Miscellaneous
+Acknowledgements
+Credit and citation instructions
+Colophon
+Acronyms
+Documentation change log
+References
+1
+Introduction
+Generated  on Wed Mar 19 02:06:10 2025 by
+L
+a
+T
+e
+XML

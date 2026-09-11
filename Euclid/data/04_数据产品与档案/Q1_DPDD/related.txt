@@ -1,0 +1,61 @@
+Source URL: https://euclid.esac.esa.int/dr/q1/dpdd/related.html
+Title: Related documents — EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+
+Related documents — EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+Navigation
+index
+next
+|
+previous
+|
+EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+»
+Related documents
+Related documents
+¶
+This section lists the applicable and reference documents that support the production of the Data Product Description Document.
+Applicable documents
+¶
+An applicable document is a document that contains provisions which, through reference in the source document, constitute additional provisions of the source document.
+Reference documents
+¶
+This section list all the documents referred in the text that are not applicable documents.
+RD
+Title/Author
+Document Reference
+Issue
+Date
+6
+The Euclid SGS Data and Processing Flow
+Document
+EUCL-OTS-ADD-8-002
+2.2
+23/10/17
+Table of Contents
+Related documents
+Applicable documents
+Reference documents
+Previous topic
+Purpose and scope
+Next topic
+Acronyms, abbreviations and definitions of terms
+This Page
+Show Source
+Quick search
+Navigation
+index
+next
+|
+previous
+|
+EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+»
+Related documents
+© Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+Created using
+Sphinx
+5.3.0.

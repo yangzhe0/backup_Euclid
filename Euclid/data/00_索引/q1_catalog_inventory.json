@@ -1,0 +1,290 @@
+[
+  {
+    "name": "EUC_MER_FINAL-CAT_TILE102018211-CC66F6_20241018T214045.289017Z_00.00.fits",
+    "href": "EUC_MER_FINAL-CAT_TILE102018211-CC66F6_20241018T214045.289017Z_00.00.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/MER_FINAL_CATALOG/102018211/EUC_MER_FINAL-CAT_TILE102018211-CC66F6_20241018T214045.289017Z_00.00.fits",
+    "is_dir": false,
+    "display_size": "1.0M",
+    "product": "MER_FINAL_CATALOG",
+    "bytes": 1002240
+  },
+  {
+    "name": "EUC_MER_FINAL-CUTOUTS-CAT_TILE102018211-5D3C98_20241018T205138.115943Z_00.00.fits",
+    "href": "EUC_MER_FINAL-CUTOUTS-CAT_TILE102018211-5D3C98_20241018T205138.115943Z_00.00.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/MER_FINAL_CATALOG/102018211/EUC_MER_FINAL-CUTOUTS-CAT_TILE102018211-5D3C98_20241018T205138.115943Z_00.00.fits",
+    "is_dir": false,
+    "display_size": "101K",
+    "product": "MER_FINAL_CATALOG",
+    "bytes": 103680
+  },
+  {
+    "name": "EUC_MER_FINAL-MORPH-CAT_TILE102018211-6BBC77_20241018T214045.022142Z_00.00.fits",
+    "href": "EUC_MER_FINAL-MORPH-CAT_TILE102018211-6BBC77_20241018T214045.022142Z_00.00.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/MER_FINAL_CATALOG/102018211/EUC_MER_FINAL-MORPH-CAT_TILE102018211-6BBC77_20241018T214045.022142Z_00.00.fits",
+    "is_dir": false,
+    "display_size": "225K",
+    "product": "MER_FINAL_CATALOG",
+    "bytes": 230400
+  },
+  {
+    "name": "EUC_NIR_W-CALIB-CAT_2681-H-0_20240930T180213.881297Z.fits",
+    "href": "EUC_NIR_W-CALIB-CAT_2681-H-0_20240930T180213.881297Z.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-H-0_20240930T180213.881297Z.fits",
+    "is_dir": false,
+    "display_size": "8.9M",
+    "product": "NIR_CAL_CATALOG",
+    "bytes": 9316800
+  },
+  {
+    "name": "EUC_NIR_W-CALIB-CAT_2681-H-1_20240930T180203.110884Z.fits",
+    "href": "EUC_NIR_W-CALIB-CAT_2681-H-1_20240930T180203.110884Z.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-H-1_20240930T180203.110884Z.fits",
+    "is_dir": false,
+    "display_size": "8.9M",
+    "product": "NIR_CAL_CATALOG",
+    "bytes": 9282240
+  },
+  {
+    "name": "EUC_NIR_W-CALIB-CAT_2681-H-2_20240930T180206.972045Z.fits",
+    "href": "EUC_NIR_W-CALIB-CAT_2681-H-2_20240930T180206.972045Z.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-H-2_20240930T180206.972045Z.fits",
+    "is_dir": false,
+    "display_size": "8.3M",
+    "product": "NIR_CAL_CATALOG",
+    "bytes": 8671680
+  },
+  {
+    "name": "EUC_NIR_W-CALIB-CAT_2681-H-3_20240930T180210.665209Z.fits",
+    "href": "EUC_NIR_W-CALIB-CAT_2681-H-3_20240930T180210.665209Z.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-H-3_20240930T180210.665209Z.fits",
+    "is_dir": false,
+    "display_size": "8.3M",
+    "product": "NIR_CAL_CATALOG",
+    "bytes": 8660160
+  },
+  {
+    "name": "EUC_NIR_W-CALIB-CAT_2681-J-0_20240930T190110.008182Z.fits",
+    "href": "EUC_NIR_W-CALIB-CAT_2681-J-0_20240930T190110.008182Z.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-J-0_20240930T190110.008182Z.fits",
+    "is_dir": false,
+    "display_size": "8.1M",
+    "product": "NIR_CAL_CATALOG",
+    "bytes": 8447040
+  },
+  {
+    "name": "EUC_NIR_W-CALIB-CAT_2681-J-1_20240930T190115.774676Z.fits",
+    "href": "EUC_NIR_W-CALIB-CAT_2681-J-1_20240930T190115.774676Z.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-J-1_20240930T190115.774676Z.fits",
+    "is_dir": false,
+    "display_size": "8.0M",
+    "product": "NIR_CAL_CATALOG",
+    "bytes": 8435520
+  },
+  {
+    "name": "EUC_NIR_W-CALIB-CAT_2681-J-2_20240930T190118.777849Z.fits",
+    "href": "EUC_NIR_W-CALIB-CAT_2681-J-2_20240930T190118.777849Z.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-J-2_20240930T190118.777849Z.fits",
+    "is_dir": false,
+    "display_size": "8.1M",
+    "product": "NIR_CAL_CATALOG",
+    "bytes": 8447040
+  },
+  {
+    "name": "EUC_NIR_W-CALIB-CAT_2681-J-3_20240930T190112.748417Z.fits",
+    "href": "EUC_NIR_W-CALIB-CAT_2681-J-3_20240930T190112.748417Z.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-J-3_20240930T190112.748417Z.fits",
+    "is_dir": false,
+    "display_size": "8.0M",
+    "product": "NIR_CAL_CATALOG",
+    "bytes": 8441280
+  },
+  {
+    "name": "EUC_NIR_W-CALIB-CAT_2681-Y-0_20240930T184645.788411Z.fits",
+    "href": "EUC_NIR_W-CALIB-CAT_2681-Y-0_20240930T184645.788411Z.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-Y-0_20240930T184645.788411Z.fits",
+    "is_dir": false,
+    "display_size": "6.7M",
+    "product": "NIR_CAL_CATALOG",
+    "bytes": 7070400
+  },
+  {
+    "name": "EUC_NIR_W-CALIB-CAT_2681-Y-1_20240930T184643.777645Z.fits",
+    "href": "EUC_NIR_W-CALIB-CAT_2681-Y-1_20240930T184643.777645Z.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-Y-1_20240930T184643.777645Z.fits",
+    "is_dir": false,
+    "display_size": "5.7M",
+    "product": "NIR_CAL_CATALOG",
+    "bytes": 5976000
+  },
+  {
+    "name": "EUC_NIR_W-CALIB-CAT_2681-Y-2_20240930T184647.848291Z.fits",
+    "href": "EUC_NIR_W-CALIB-CAT_2681-Y-2_20240930T184647.848291Z.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-Y-2_20240930T184647.848291Z.fits",
+    "is_dir": false,
+    "display_size": "5.4M",
+    "product": "NIR_CAL_CATALOG",
+    "bytes": 5627520
+  },
+  {
+    "name": "EUC_NIR_W-CALIB-CAT_2681-Y-3_20240930T184641.209495Z.fits",
+    "href": "EUC_NIR_W-CALIB-CAT_2681-Y-3_20240930T184641.209495Z.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-Y-3_20240930T184641.209495Z.fits",
+    "is_dir": false,
+    "display_size": "6.8M",
+    "product": "NIR_CAL_CATALOG",
+    "bytes": 7099200
+  },
+  {
+    "name": "EUC_PHZ_GALAXYSED__20241120T170955.183337Z_00.00.fits",
+    "href": "EUC_PHZ_GALAXYSED__20241120T170955.183337Z_00.00.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/PHZ_PF_OUTPUT_CATALOG/102018212/EUC_PHZ_GALAXYSED__20241120T170955.183337Z_00.00.fits",
+    "is_dir": false,
+    "display_size": "22M",
+    "product": "PHZ_PF_OUTPUT_CATALOG",
+    "bytes": 22821120
+  },
+  {
+    "name": "EUC_PHZ_PHZCAT__20241120T170933.961008Z_00.00.fits",
+    "href": "EUC_PHZ_PHZCAT__20241120T170933.961008Z_00.00.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/PHZ_PF_OUTPUT_CATALOG/102018212/EUC_PHZ_PHZCAT__20241120T170933.961008Z_00.00.fits",
+    "is_dir": false,
+    "display_size": "235M",
+    "product": "PHZ_PF_OUTPUT_CATALOG",
+    "bytes": 246124800
+  },
+  {
+    "name": "EUC_PHZ_STARSED__20241120T170949.152529Z_00.00.fits",
+    "href": "EUC_PHZ_STARSED__20241120T170949.152529Z_00.00.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/PHZ_PF_OUTPUT_CATALOG/102018212/EUC_PHZ_STARSED__20241120T170949.152529Z_00.00.fits",
+    "is_dir": false,
+    "display_size": "22M",
+    "product": "PHZ_PF_OUTPUT_CATALOG",
+    "bytes": 22821120
+  },
+  {
+    "name": "EUC_PHZ_CLASSCAT__20241119T224501.397412Z_00.00.fits",
+    "href": "EUC_PHZ_CLASSCAT__20241119T224501.397412Z_00.00.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/PHZ_PF_OUTPUT_FOR_L3/102018212/EUC_PHZ_CLASSCAT__20241119T224501.397412Z_00.00.fits",
+    "is_dir": false,
+    "display_size": "5.4M",
+    "product": "PHZ_PF_OUTPUT_FOR_L3",
+    "bytes": 5616000
+  },
+  {
+    "name": "EUC_PHZ_PHYSPARAMNIR__20241119T224630.523885Z_00.00.fits",
+    "href": "EUC_PHZ_PHYSPARAMNIR__20241119T224630.523885Z_00.00.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/PHZ_PF_OUTPUT_FOR_L3/102018212/EUC_PHZ_PHYSPARAMNIR__20241119T224630.523885Z_00.00.fits",
+    "is_dir": false,
+    "display_size": "59M",
+    "product": "PHZ_PF_OUTPUT_FOR_L3",
+    "bytes": 61721280
+  },
+  {
+    "name": "EUC_PHZ_PHYSPARAMQSO__20241119T224626.638295Z_00.00.fits",
+    "href": "EUC_PHZ_PHYSPARAMQSO__20241119T224626.638295Z_00.00.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/PHZ_PF_OUTPUT_FOR_L3/102018212/EUC_PHZ_PHYSPARAMQSO__20241119T224626.638295Z_00.00.fits",
+    "is_dir": false,
+    "display_size": "6.5M",
+    "product": "PHZ_PF_OUTPUT_FOR_L3",
+    "bytes": 6825600
+  },
+  {
+    "name": "EUC_PHZ_PHYSPARAM__20241119T224622.918962Z_00.00.fits",
+    "href": "EUC_PHZ_PHYSPARAM__20241119T224622.918962Z_00.00.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/PHZ_PF_OUTPUT_FOR_L3/102018212/EUC_PHZ_PHYSPARAM__20241119T224622.918962Z_00.00.fits",
+    "is_dir": false,
+    "display_size": "33M",
+    "product": "PHZ_PF_OUTPUT_FOR_L3",
+    "bytes": 34453440
+  },
+  {
+    "name": "EUC_PHZ_STARCLASS__20241119T224633.106531Z_00.00.fits",
+    "href": "EUC_PHZ_STARCLASS__20241119T224633.106531Z_00.00.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/PHZ_PF_OUTPUT_FOR_L3/102018212/EUC_PHZ_STARCLASS__20241119T224633.106531Z_00.00.fits",
+    "is_dir": false,
+    "display_size": "2.0M",
+    "product": "PHZ_PF_OUTPUT_FOR_L3",
+    "bytes": 2145600
+  },
+  {
+    "name": "EUC_SPE_WIDE-CAT-LIN-102018212_N_20241107T124503.510030Z_00.00.fits",
+    "href": "EUC_SPE_WIDE-CAT-LIN-102018212_N_20241107T124503.510030Z_00.00.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/SPE_PF_OUTPUT_CATALOG/102018212/EUC_SPE_WIDE-CAT-LIN-102018212_N_20241107T124503.510030Z_00.00.fits",
+    "is_dir": false,
+    "display_size": "33M",
+    "product": "SPE_PF_OUTPUT_CATALOG",
+    "bytes": 34433280
+  },
+  {
+    "name": "EUC_SPE_WIDE-CAT-MOD-102018212_N_20241107T124508.423582Z_00.00.fits",
+    "href": "EUC_SPE_WIDE-CAT-MOD-102018212_N_20241107T124508.423582Z_00.00.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/SPE_PF_OUTPUT_CATALOG/102018212/EUC_SPE_WIDE-CAT-MOD-102018212_N_20241107T124508.423582Z_00.00.fits",
+    "is_dir": false,
+    "display_size": "29M",
+    "product": "SPE_PF_OUTPUT_CATALOG",
+    "bytes": 30913920
+  },
+  {
+    "name": "EUC_SPE_WIDE-CAT-Z-102018212_N_20241107T124458.855551Z_00.00.fits",
+    "href": "EUC_SPE_WIDE-CAT-Z-102018212_N_20241107T124458.855551Z_00.00.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/SPE_PF_OUTPUT_CATALOG/102018212/EUC_SPE_WIDE-CAT-Z-102018212_N_20241107T124458.855551Z_00.00.fits",
+    "is_dir": false,
+    "display_size": "20M",
+    "product": "SPE_PF_OUTPUT_CATALOG",
+    "bytes": 21024000
+  },
+  {
+    "name": "EUC_VIS_SWL-CAT-002681-00-1-0000000__20241017T043336.876287Z.fits",
+    "href": "EUC_VIS_SWL-CAT-002681-00-1-0000000__20241017T043336.876287Z.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/VIS_CAL_CATALOG/2681/EUC_VIS_SWL-CAT-002681-00-1-0000000__20241017T043336.876287Z.fits",
+    "is_dir": false,
+    "display_size": "284M",
+    "product": "VIS_CAL_CATALOG",
+    "bytes": 297564480
+  },
+  {
+    "name": "EUC_VIS_SWL-CAT-002681-00-2-0000000__20241017T043450.003945Z.fits",
+    "href": "EUC_VIS_SWL-CAT-002681-00-2-0000000__20241017T043450.003945Z.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/VIS_CAL_CATALOG/2681/EUC_VIS_SWL-CAT-002681-00-2-0000000__20241017T043450.003945Z.fits",
+    "is_dir": false,
+    "display_size": "96M",
+    "product": "VIS_CAL_CATALOG",
+    "bytes": 100140480
+  },
+  {
+    "name": "EUC_VIS_SWL-CAT-002681-01-1-0000000__20241017T043518.953005Z.fits",
+    "href": "EUC_VIS_SWL-CAT-002681-01-1-0000000__20241017T043518.953005Z.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/VIS_CAL_CATALOG/2681/EUC_VIS_SWL-CAT-002681-01-1-0000000__20241017T043518.953005Z.fits",
+    "is_dir": false,
+    "display_size": "285M",
+    "product": "VIS_CAL_CATALOG",
+    "bytes": 298393920
+  },
+  {
+    "name": "EUC_VIS_SWL-CAT-002681-01-2-0000000__20241017T043449.851087Z.fits",
+    "href": "EUC_VIS_SWL-CAT-002681-01-2-0000000__20241017T043449.851087Z.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/VIS_CAL_CATALOG/2681/EUC_VIS_SWL-CAT-002681-01-2-0000000__20241017T043449.851087Z.fits",
+    "is_dir": false,
+    "display_size": "97M",
+    "product": "VIS_CAL_CATALOG",
+    "bytes": 101252160
+  },
+  {
+    "name": "EUC_VIS_SWL-CAT-002681-02-1-0000000__20241017T043417.119006Z.fits",
+    "href": "EUC_VIS_SWL-CAT-002681-02-1-0000000__20241017T043417.119006Z.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/VIS_CAL_CATALOG/2681/EUC_VIS_SWL-CAT-002681-02-1-0000000__20241017T043417.119006Z.fits",
+    "is_dir": false,
+    "display_size": "284M",
+    "product": "VIS_CAL_CATALOG",
+    "bytes": 297694080
+  },
+  {
+    "name": "EUC_VIS_SWL-CAT-002681-03-1-0000000__20241017T043301.858384Z.fits",
+    "href": "EUC_VIS_SWL-CAT-002681-03-1-0000000__20241017T043301.858384Z.fits",
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/VIS_CAL_CATALOG/2681/EUC_VIS_SWL-CAT-002681-03-1-0000000__20241017T043301.858384Z.fits",
+    "is_dir": false,
+    "display_size": "284M",
+    "product": "VIS_CAL_CATALOG",
+    "bytes": 297440640
+  }
+]

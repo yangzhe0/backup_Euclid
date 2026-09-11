@@ -1,0 +1,228 @@
+Source URL: https://www.cosmos.esa.int/web/euclid/ero-public-release
+Title: COSMOS Euclid Early Release Observations - Euclid - Cosmos
+
+COSMOS Euclid Early Release Observations - Euclid - Cosmos
+Navigation
+Skip to Content
+SIGN IN
+Science missions
+Explore ESA online
+The European Space Agency
+Science Programme
+Sign in
+Science
+Missions
+Explore ESA online
+The European Space Agency
+Science Programme
+My settings
+COSMOS
+My Account
+Privacy Options
+Browser
+Clear Cosmos cookies
+Clear MOTD cache
+Sign out
+Science Missions
+Explore ESA Online
+The European Space Agency
+Science Programme
+COSMOS Portal
+Sign in
+euclid
+Navigation
+Home
+Data
+Public Data Releases
+Quick Data Release Q2
+Euclid Q2 Overview
+Euclid Q2 Contents
+Euclid Q2 Papers
+Euclid Q2 Documentation
+Euclid Q2 Data Access
+Euclid Q2 Visualize Images
+Euclid Q2 Known Issues
+Euclid Q2 Tutorials
+Euclid Q2 Data Licence and Credits
+Euclid Q2 Public Outreach Material
+Euclid Q2 Data Related Events
+Euclid Q2 Data Model
+Euclid Q2 Questions and Helpdesk
+Euclid Galactic Bulge Survey
+Quick Data Release Q1
+Euclid Q1 Overview
+Euclid Q1 Contents
+Euclid Q1 Papers
+Euclid Q1 Interviews
+Euclid Q1 Documentation
+Euclid Q1 Data Access
+Euclid Q1 Data Model
+Euclid Q1 Known Issues
+Euclid Q1 Auxiliary Data
+Euclid Q1 Tutorials
+Euclid Q1 Data License and Credits
+Euclid Q1 Public Outreach Material
+Euclid Q1 Data Related Events
+Euclid Q1 Questions and Helpdesk
+Euclid Early Release Observations
+ERO Call
+Data Credits & Acknowledgements
+Future Releases
+Euclid Data Release DR1
+Euclid DR1 Overview
+DR1 Timeline
+DR1 Contents
+Euclid Data Space
+Euclid credits and DOI
+Mission
+Euclid Overview
+Mission Status
+Euclid Survey
+Where is Euclid observing
+Instruments
+Frequently Asked Questions
+People and Teams
+Euclid at ESA
+ESA organisation overview
+Euclid at ESTEC
+Euclid at ESAC
+Euclid at ESOC
+Euclid at NASA
+Euclid Science Team EST
+Euclid Consortium EC
+Euclid Data Space User Group
+News
+News Archive 2026
+News Archive 2025
+News Archive 2024
+News Archive 2023
+News Archive 2022 and older
+Science Results
+Q1 Data Release Papers
+ERO Data Release Papers
+SPIE Publications
+Resources
+Euclid Science Team Public Documents
+Press Releases
+PhD Theses
+Multimedia
+Images
+Videos
+Multimedia in ESA Sci-Tech
+Infographics
+Euclid at SciTech
+Euclid 3D Model
+Euclid Launch Kit
+Colouring Drawings
+For Euclid Scientists
+Mission Database
+Timeline
+Meetings
+Helpdesk
+Euclid Early Release Observations - Euclid
+Euclid Early Release Observations (ERO): Public data release May 2024
+The
+ERO programme
+is an initiative of ESA and the
+Euclid Science Team
+: it includes one day of observations, taken before the start of the nominal survey, to showcase the capabilities of the ESA Euclid mission. These observations are not part of the nominal survey, and address legacy science rather than Euclid core science. These are the first Euclid data released to the general community, starting 23rd May 2024. Here you can find the
+ESA press release of 23rd May 2024
+.
+Selected ERO Projects
+In February 2023, a
+call for proposals
+was issued within the Euclid Science Collaboration (ESA, Euclid Consortium and the Independent Legacy Scientists). The objective was to identify Euclid observations with both communication/outreach and scientific merit. The
+ERO programme committee
+selected
+6 proposals, covering observations including a variety of objects at different distances and scales in the Universe. The teams supporting these proposals carried out the data analyses.
+The selected projects, their targets and lead scientists are:
+The Fornax galaxy cluster seen with Euclid - Lead scientist: Ariane Lançon (Strasbourg Observatory).
+Euclid view of Milky Way globular clusters - Lead scientist: Davide Massari (INAF-OAS Bologna).
+A first glance at free-floating baby Jupiters with Euclid - Lead scientist: Eduardo Martín (Instituto de Astrofísica de Canarias).
+A Glimpse into Euclid’s Universe through a giant magnifying lens - Lead scientist: Hakim Atek (Institut d’Astrophysique de Paris).
+The Perseus cluster of galaxies - Lead scientist: Jean-Charles Cuillandre (CEA, AIM, Université Paris-Saclay).
+A Euclid showcase of nearby galaxies - Lead Scientist: Leslie Hunt (INAF-AO Arcetri, Firenze).
+Data Collection
+The ERO proposals and initial observations were selected before Euclid launch assuming the pre-launch schedule for the commissioning and the start of the nominal survey. The actual schedule had to account for the update of the
+Fine Guidance Sensor
+(FGS) software update, causing the start of the Performance Verification Phase in which the EROs should have been collected, several weeks later than planned.
+Before the re-start of the Performance Verification Phase, the operations teams managed to schedule a number of observations before they would move out of the visibility window of Euclid. A subset of these observations could be executed successfully without guiding errors, and are used as ERO showcases. However, the majority of the successful ERO observations have been collected during the Performance Verification Phase in the period from 29 September until 3 December 2023.
+All 17 ERO fields
+are illustrated here.
+Data Products
+The imaging data have been processed using processing pipelines developed by J.-C. Cuillandre (CEA, AIM, Université Paris-Saclay).
+The detailed description of the ERO processing is described in this overview paper
+, which is part of the set of the
+ERO papers
+released in May 2024.
+The ERO pipeline is designed from the ground up for diffuse emission science (low surface brightness Universe, LSB) and standard point/compact source science. It is a direct legacy from proven imaging pipelines developed for CCD and FPA mosaics at the CFHT over the past two decades with several steps relying on E. Bertin's AstrOmatic toolbox. It is fully independent from the processing functions developed by the Euclid Science Ground Segment, which are optimised for the generation of data products supporting the core cosmology and will be used for the nominal survey.
+ERO Public DATA Release: 23 MAY 2024
+These data are associated with all products released during the media briefing on 7 Nov 2023 and on 23 May 2024. The data include processed image stacks and validation catalogues of fields of all 6 selected ERO projects, in the VIS Euclid bands, for a total of 17 fields on the sky.
+A total of 10 million unique sources were extracted from the VIS images.
+How to access the images
+ERO images are available on
+ESASky
+, where you can explore each of them in great detail:
+Abell 2390
+NGC 6744
+Dorado
+M78
+Abell 2764
+.
+The
+ESA press release of 23rd May 2024
+also contains direct links to all 5 full-view images. Within each image page the links to the related cutouts are also available.
+How to access the data files
+You are welcome to access, use and analyse Euclid ERO data. When doing so, please make sure you credit the work necessary to release these data
+by following
+these instructions
+.
+The links to the data can be found here:
+https://euclid.esac.esa.int/dr/ero/
+How to access the ERO scientific papers
+Scientific papers associated to the ERO Release in May 2024 are
+available here
+.
+CREDITS
+Please acknowledge the work of the people involved by using the appropriate credits for images and data. All instructions are available here:
+ERO Credits - Euclid - Cosmos (esa.int)
+.
+Hidden
+SCI Directorate
+Science Advisory Structure
+Announcements and Calls
+Job Vacancies
+Contact our Directorate
+About SCI
+Science Resources
+Science Archives
+Document Portal
+Mission Publications
+Conferences & Workshops
+Tech-Talks
+Mailing Lists
+Science Faculty
+Space Science Faculty
+Research Fellowships
+Science Seminars
+Visiting us
+EDUROAM
+ESTEC
+ESAC
+Support
+SciOps IT Services (SITU)
+SITU Service Desk
+Cosmos Portal Help & FAQ
+Cross Mission Activities
+SciOps Product Assurance
+Privacy Policy
+European Space Agency
+My account
+placeholder
+PeopleEditorPersonalDetails
+portlet
+Close
+ESA uses cookies to track visits to our website only, no personal information is collected.
+By continuing to use the site you are agreeing to our use of cookies.
+OK
+Find out more about our cookie policy.

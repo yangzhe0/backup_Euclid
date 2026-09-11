@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>Science Frame Product &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/classic.css" />
+    
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/sphinx_highlight.js"></script>
+    
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="Combined Spectra Product" href="sir_combinedspectra.html" />
+    <link rel="prev" title="Introduction" href="../sirintro.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="sir_combinedspectra.html" title="Combined Spectra Product"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="../sirintro.html" title="Introduction"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../sirindex.html" accesskey="U">SIR Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Science Frame Product</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="science-frame-product">
+<span id="sirscienceframe"></span><h1>Science Frame Product<a class="headerlink" href="#science-frame-product" title="Permalink to this heading">¶</a></h1>
+<section id="data-product-name">
+<h2>Data product name<a class="headerlink" href="#data-product-name" title="Permalink to this heading">¶</a></h2>
+<p>DpdSirScienceFrame</p>
+</section>
+<section id="data-product-custodian">
+<h2>Data product custodian<a class="headerlink" href="#data-product-custodian" title="Permalink to this heading">¶</a></h2>
+<p>SIR</p>
+</section>
+<section id="data-model-tag">
+<h2>Data model tag<a class="headerlink" href="#data-model-tag" title="Permalink to this heading">¶</a></h2>
+<p>R-10.0</p>
+</section>
+<section id="name-of-the-schema-file">
+<h2>Name of the Schema file<a class="headerlink" href="#name-of-the-schema-file" title="Permalink to this heading">¶</a></h2>
+<a href="https://gitlab.euclid-sgs.uk/ST-DM/ST_DataModel/-/blob/10.0.4/ST_DM_Schema/auxdir/ST_DM_Schema/dpd/sir/euc-sir-ScienceFrame.xsd" target="_blank">euc-sir-ScienceFrame.xsd</a></section>
+<section id="last-edited-for-dpdd-version">
+<h2>Last Edited for DPDD Version<a class="headerlink" href="#last-edited-for-dpdd-version" title="Permalink to this heading">¶</a></h2>
+<p>2.0</p>
+</section>
+<section id="processing-elements-creating-updating-using-the-product">
+<h2>Processing Elements Creating / Updating / Using the Product<a class="headerlink" href="#processing-elements-creating-updating-using-the-product" title="Permalink to this heading">¶</a></h2>
+<dl class="simple">
+<dt><strong>Creators:</strong></dt><dd><ul class="simple">
+<li><p>SIR_Extract_Spectra</p></li>
+</ul>
+</dd>
+<dt><strong>Consumers:</strong></dt><dd><ul class="simple">
+<li><p>SIR_Extract_Spectra</p></li>
+<li><p>SIR_Calibration_Opt</p></li>
+<li><p>SIR_Calibration_Crv</p></li>
+<li><p>SIR_Calibration_Ids</p></li>
+<li><p>SIR_Calibration_Rel</p></li>
+<li><p>SIR_Calibration_Abs</p></li>
+</ul>
+</dd>
+</dl>
+</section>
+<section id="processing-function-using-the-data-product">
+<h2>Processing function using the data product<a class="headerlink" href="#processing-function-using-the-data-product" title="Permalink to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>SIR</p></li>
+<li><p>LE3</p></li>
+</ul>
+</section>
+<section id="proposed-for-inclusion-in-eas-sas">
+<h2>Proposed for inclusion in EAS/SAS<a class="headerlink" href="#proposed-for-inclusion-in-eas-sas" title="Permalink to this heading">¶</a></h2>
+<p>This product is proposed for inclusion in the SAS: yes</p>
+<p>This product is used to store background subtracted frames.
+These frames will also contain the pointing correction computed by SIR.</p>
+</section>
+<section id="data-product-elements">
+<h2>Data product elements<a class="headerlink" href="#data-product-elements" title="Permalink to this heading">¶</a></h2>
+<dl class="field-list simple">
+<dt class="field-odd">Header<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type sys:genericHeader</p>
+</dd>
+<dt class="field-even">Data<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type sir:scienceFrame</p>
+</dd>
+<dt class="field-odd">QualityFlags<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type dqc:sqfPlaceHolder</p>
+</dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type ppr:genericKeyValueParameters</p>
+</dd>
+</dl>
+</section>
+<section id="detailed-description-of-the-data-product">
+<h2>Detailed description of the data product<a class="headerlink" href="#detailed-description-of-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>The <strong>Science Frame</strong> is produced at the end of the preprocessing steps and it represents data contained in the whole field of view.
+It is serialized into a multi extension <a class="reference external" href="https://fits.gsfc.nasa.gov/fits_standard.html">FITS</a> file.
+The primary extension does not contains data but only metadata about the pointing.</p>
+<p>Data are stored into 48 extensions: 3 for each detector.
+The extensions are:</p>
+<ul class="simple">
+<li><p>DETn.SCI: the extension containing dispersed image values on the n-th detector</p></li>
+<li><p>DETn.VAR: the extension containing variance on image values</p></li>
+<li><p>DETn.DQ: the extension containing pixel data quality. This layer is used to mark non-useful data values: bad pixels, cosmic rays, persistence and so on. The value of this layer is a bit mask which follow this convention:</p>
+<ul>
+<li><p>0: hot pixel</p></li>
+<li><p>1: cold pixel</p></li>
+<li><p>2: saturated pixel</p></li>
+<li><p>3: cosmic ray</p></li>
+<li><p>4: satellite trail</p></li>
+<li><p>5: interpolated pixel</p></li>
+<li><p>6: bleeding</p></li>
+<li><p>7: on-board masking</p></li>
+<li><p>8: bad pixel</p></li>
+<li><p>9: non-linear pixel</p></li>
+<li><p>10: persistent charge pixel</p></li>
+<li><p>11: ghost masking</p></li>
+<li><p>12: transient object</p></li>
+<li><p>13: extended object</p></li>
+<li><p>14: scattered light pixel</p></li>
+<li><p>15: charge injection</p></li>
+<li><p>16: near charge injection</p></li>
+</ul>
+</li>
+</ul>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../../index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Science Frame Product</a><ul>
+<li><a class="reference internal" href="#data-product-name">Data product name</a></li>
+<li><a class="reference internal" href="#data-product-custodian">Data product custodian</a></li>
+<li><a class="reference internal" href="#data-model-tag">Data model tag</a></li>
+<li><a class="reference internal" href="#name-of-the-schema-file">Name of the Schema file</a></li>
+<li><a class="reference internal" href="#last-edited-for-dpdd-version">Last Edited for DPDD Version</a></li>
+<li><a class="reference internal" href="#processing-elements-creating-updating-using-the-product">Processing Elements Creating / Updating / Using the Product</a></li>
+<li><a class="reference internal" href="#processing-function-using-the-data-product">Processing function using the data product</a></li>
+<li><a class="reference internal" href="#proposed-for-inclusion-in-eas-sas">Proposed for inclusion in EAS/SAS</a></li>
+<li><a class="reference internal" href="#data-product-elements">Data product elements</a></li>
+<li><a class="reference internal" href="#detailed-description-of-the-data-product">Detailed description of the data product</a></li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="../sirintro.html"
+                          title="previous chapter">Introduction</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="sir_combinedspectra.html"
+                          title="next chapter">Combined Spectra Product</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../../_sources/sirdpd/dpcards/sir_scienceframe.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="sir_combinedspectra.html" title="Combined Spectra Product"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="../sirintro.html" title="Introduction"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../sirindex.html" >SIR Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Science Frame Product</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

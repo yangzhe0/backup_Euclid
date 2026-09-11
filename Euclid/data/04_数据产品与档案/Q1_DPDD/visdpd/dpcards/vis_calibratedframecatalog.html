@@ -1,0 +1,1730 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>Vis Calibrated Catalogue Product &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/classic.css" />
+    
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/sphinx_highlight.js"></script>
+    <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="Vis Calibrated Quad Frame Product" href="vis_calibratedquadframe.html" />
+    <link rel="prev" title="Introduction" href="../visintro.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="vis_calibratedquadframe.html" title="Vis Calibrated Quad Frame Product"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="../visintro.html" title="Introduction"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../visindex.html" accesskey="U">VIS Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Vis Calibrated Catalogue Product</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="vis-calibrated-catalogue-product">
+<span id="dpdviscalibratedframecatalog"></span><h1>Vis Calibrated Catalogue Product<a class="headerlink" href="#vis-calibrated-catalogue-product" title="Permalink to this heading">¶</a></h1>
+<section id="data-product-name">
+<h2>Data product name<a class="headerlink" href="#data-product-name" title="Permalink to this heading">¶</a></h2>
+<p>DpdVisCalibratedFrameCatalog</p>
+</section>
+<section id="data-product-custodian">
+<h2>Data product custodian<a class="headerlink" href="#data-product-custodian" title="Permalink to this heading">¶</a></h2>
+<p>VIS</p>
+</section>
+<section id="name-of-the-schema-file">
+<h2>Name of the Schema file<a class="headerlink" href="#name-of-the-schema-file" title="Permalink to this heading">¶</a></h2>
+<a href="https://gitlab.euclid-sgs.uk/ST-DM/ST_DataModel/-/blob/10.0.4/ST_DM_Schema/auxdir/ST_DM_Schema/dpd/vis/euc-vis-CalibratedFrameCatalog.xsd" target="_blank">euc-vis-CalibratedFrameCatalog.xsd</a></section>
+<section id="last-edited-for-dpdd-version">
+<h2>Last Edited for DPDD Version<a class="headerlink" href="#last-edited-for-dpdd-version" title="Permalink to this heading">¶</a></h2>
+<p>2.0</p>
+</section>
+<section id="processing-element-s-creating-using-the-data-product">
+<h2>Processing Element(s) creating/using the data product<a class="headerlink" href="#processing-element-s-creating-using-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>VIS_science_xml_out</p>
+</section>
+<section id="processing-function-using-the-data-product">
+<h2>Processing function using the data product<a class="headerlink" href="#processing-function-using-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>SHE processing functions.</p>
+</section>
+<section id="proposed-for-inclusion-in-eas-sas">
+<h2>Proposed for inclusion in EAS/SAS<a class="headerlink" href="#proposed-for-inclusion-in-eas-sas" title="Permalink to this heading">¶</a></h2>
+<p>Yes</p>
+</section>
+<section id="data-product-elements">
+<h2>Data product elements<a class="headerlink" href="#data-product-elements" title="Permalink to this heading">¶</a></h2>
+<dl class="field-list simple">
+<dt class="field-odd">Header<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type sys:genericHeader</p>
+</dd>
+<dt class="field-even">Data<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type vis:visCalibratedFrameCatalogData</p>
+</dd>
+<dt class="field-odd">QualityFlags<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type dqc:sqfPlaceHolder</p>
+</dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type ppr:genericKeyValueParameters</p>
+</dd>
+</dl>
+</section>
+<section id="detailed-description-of-the-data-product">
+<h2>Detailed description of the data product<a class="headerlink" href="#detailed-description-of-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>The VIS processing function provides a series of catalogues delivered in FITS “LDAC” format. These catalogues are produced using SExtractor (Bertin &amp; Arnouts 1996).</p>
+<p>The <span class="xref std std-ref">VisPSFModel</span> is given in entry of the VIS pipeline for fitting a spread model.
+The spread model is then used to calculate a zero point by comparing to Gaia data.</p>
+<p>This calibrated catalogue contains 2 types of tables :</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>The LDAC_IMHEAD table, a 1-column catalogue containing the header and some information (like SE parameters) of the original image.</p></li>
+<li><p>The LDAC_OBJECTS table, a 84-colum catalogue. These columns are described below.</p></li>
+</ul>
+</div></blockquote>
+<p>We calculate the magnitude in 4 apertures : 7, 13, 26 and 50 pixels.</p>
+<p>An aperture correction is calculated with the differences between magAper 13 and magAper 50.
+Then the relevant aperture to use is mag_aper 13 with this aperture correction (APERCORR).</p>
+<section id="changes-introduced-by-the-pf-version">
+<h3>Changes introduced by the PF version<a class="headerlink" href="#changes-introduced-by-the-pf-version" title="Permalink to this heading">¶</a></h3>
+<section id="pf-17-0">
+<h4>PF 17.0<a class="headerlink" href="#pf-17-0" title="Permalink to this heading">¶</a></h4>
+<ul class="simple">
+<li><p>MAG_AUTO is now a calibrated magnitude, and the raw value is stored in the new column MAG_AUTO_RAW</p></li>
+<li><p>MAG_APER[0] (7-pixel aperture), MAG_APER[2] (26-pixel aperture), MAG_APER[3] (50-pixel aperture) are now calibrated magnitudes</p></li>
+<li><p>raw values of 7, 13, 26, 50-pixel aperture magnitudes are stored in new columns MAG_APER_RAW[0-3]</p></li>
+<li><p>calibrated fluxes and associated errors are stored in new columns FLUX_AUTO_CAL / FLUX_APER_CAL and FLUXERR_AUTO_CAL / FLUXERR_APER_CAL</p></li>
+</ul>
+</section>
+</section>
+<section id="column-descriptions">
+<h3>Column descriptions<a class="headerlink" href="#column-descriptions" title="Permalink to this heading">¶</a></h3>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Name</p></th>
+<th class="head"><p>Units</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>FLAGS</p></td>
+<td><p>NA</p></td>
+<td><p>SExtractor extraction flags, basic warnings about the source extraction process, in order of increasing concern.</p></td>
+</tr>
+<tr class="row-odd"><td><p>FLAGS_WIN</p></td>
+<td><p>NA</p></td>
+<td><p>SExtractor flag  for various issues which may happen with <a class="reference external" href="https://sextractor.readthedocs.io/en/latest/PositionWin.html#flags-win-def">windowed measurements</a>.</p></td>
+</tr>
+<tr class="row-even"><td><p>FLAGS_MODEL</p></td>
+<td><p>NA</p></td>
+<td><p>SExtractor flag  for various issues which may happen during the <a class="reference external" href="https://sextractor.readthedocs.io/en/latest/Model.html#flags-model-def">fitting process</a>.</p></td>
+</tr>
+<tr class="row-odd"><td><p>IMAFLAGS_ISO</p></td>
+<td><p>NA</p></td>
+<td><p>Flags from the flag map maid during the processing. See <span class="xref std std-ref">VisFlagMap</span> for flags details.</p></td>
+</tr>
+<tr class="row-even"><td><p>NIMAFLAGS_ISO</p></td>
+<td><p>NA</p></td>
+<td><p>Number(s) of relevant flag map pixels.</p></td>
+</tr>
+<tr class="row-odd"><td><p>SPREAD_MODEL</p></td>
+<td><p>NA</p></td>
+<td><p>Spread parameter from model-fitting. Stars are object with: abs(SPREAD_MODEL) <span class="math notranslate nohighlight">\(&lt; 0.003\)</span>.</p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_AUTO</p></td>
+<td><p>Count</p></td>
+<td><p>Flux within a Kron-like elliptical aperture. This flux is not calibrated.</p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_APER</p></td>
+<td><p>Count</p></td>
+<td><p>Flux in an aperture. This flux is not calibrated.</p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_AUTO</p></td>
+<td><p>Count</p></td>
+<td><p>RMS error for AUTO flux.</p></td>
+</tr>
+<tr class="row-odd"><td><p>MAG_AUTO</p></td>
+<td><p>mag</p></td>
+<td><p>Kron-like elliptical aperture magnitude. This magnitude is calibrated.</p></td>
+</tr>
+<tr class="row-even"><td><p>MAGERR_AUTO</p></td>
+<td><p>mag</p></td>
+<td><p>RMS error for AUTO magnitude.</p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_RADIUS</p></td>
+<td><p>Count</p></td>
+<td><p>Fraction-of-light radii (pixels).</p></td>
+</tr>
+<tr class="row-even"><td><p>MAG_APER</p></td>
+<td><p>mag</p></td>
+<td><p>Magnitude calibrated in a defined aperture.</p></td>
+</tr>
+<tr class="row-odd"><td><p>MAGERR_APER</p></td>
+<td><p>mag</p></td>
+<td><p>Error of the calibrated magnitude in aperture.</p></td>
+</tr>
+<tr class="row-even"><td><p>MAG_APER_RAW</p></td>
+<td><p>mag</p></td>
+<td><p>Raw values of mag aper, i.e without the zero point. It is the instrumental magnitude.</p></td>
+</tr>
+<tr class="row-odd"><td><p>MAG_AUTO_RAW</p></td>
+<td><p>mag</p></td>
+<td><p>Raw values of MAG_AUTO.</p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_AUTO_CAL</p></td>
+<td><p>uJy</p></td>
+<td><p>Flux calibrated by applying the zero-point.</p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_AUTO_CAL</p></td>
+<td><p>uJy</p></td>
+<td><p>Error in calibrated flux auto.</p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_APER_CAL</p></td>
+<td><p>uJy</p></td>
+<td><p>Flux in aperture calibrated.</p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_APER_CAL</p></td>
+<td><p>uJy</p></td>
+<td><p>Errors in flux aperture calibrated.</p></td>
+</tr>
+<tr class="row-even"><td><p>NUMBER</p></td>
+<td><p>NA</p></td>
+<td><p>Running object number</p></td>
+</tr>
+<tr class="row-odd"><td><p>X_IMAGE</p></td>
+<td><p>pixel</p></td>
+<td><p>Object position along x</p></td>
+</tr>
+<tr class="row-even"><td><p>Y_IMAGE</p></td>
+<td><p>pixel</p></td>
+<td><p>Object position along y</p></td>
+</tr>
+<tr class="row-odd"><td><p>XPSF_IMAGE</p></td>
+<td><p>pixel</p></td>
+<td><p>X coordinate from PSF-fitting</p></td>
+</tr>
+<tr class="row-even"><td><p>YPSF_IMAGE</p></td>
+<td><p>pixel</p></td>
+<td><p>Y coordinate from PSF-fitting</p></td>
+</tr>
+<tr class="row-odd"><td><p>X_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>Barycenter position along world x axis</p></td>
+</tr>
+<tr class="row-even"><td><p>Y_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>Barycenter position along world y axis</p></td>
+</tr>
+<tr class="row-odd"><td><p>ERRA_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>Major axis of the isophotal image centroid error ellipse</p></td>
+</tr>
+<tr class="row-even"><td><p>ERRB_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>Minor axis of the isophotal image centroid error ellipse</p></td>
+</tr>
+<tr class="row-odd"><td><p>ERRTHETA_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>Position angle of the isophotal image centroid ellipse</p></td>
+</tr>
+<tr class="row-even"><td><p>XPSF_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>PSF position along world x axis</p></td>
+</tr>
+<tr class="row-odd"><td><p>YPSF_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>PSF position along world y axis</p></td>
+</tr>
+<tr class="row-even"><td><p>ERRAPSF_WORLD</p></td>
+<td><p>pixel</p></td>
+<td><p>Major axis of the PSF</p></td>
+</tr>
+<tr class="row-odd"><td><p>ERRBPSF_WORLD</p></td>
+<td><p>pixel</p></td>
+<td><p>Minor axis of the PSF</p></td>
+</tr>
+<tr class="row-even"><td><p>ERRTHETAPSF_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>Position angle of the PSF</p></td>
+</tr>
+<tr class="row-odd"><td><p>A_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>Profile RMS along major axis (world units)</p></td>
+</tr>
+<tr class="row-even"><td><p>B_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>Profile RMS along minor axis (world units)</p></td>
+</tr>
+<tr class="row-odd"><td><p>THETA_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>Position angle (CCW/world-x)</p></td>
+</tr>
+<tr class="row-even"><td><p>ERRX2_WORLD</p></td>
+<td><p>deg**2</p></td>
+<td><p>Estimated variance of isophotal image centroid x coordinate</p></td>
+</tr>
+<tr class="row-odd"><td><p>ERRY2_WORLD</p></td>
+<td><p>deg**2</p></td>
+<td><p>Estimated variance of isophotal image centroid y coordinate</p></td>
+</tr>
+<tr class="row-even"><td><p>ALPHA_J2000</p></td>
+<td><p>deg</p></td>
+<td><p>J2000 right ascension of the isophotal image centroid</p></td>
+</tr>
+<tr class="row-odd"><td><p>DELTA_J2000</p></td>
+<td><p>deg</p></td>
+<td><p>J2000 declination of the isophotal image centroid</p></td>
+</tr>
+<tr class="row-even"><td><p>ERRTHETA_J2000</p></td>
+<td><p>deg</p></td>
+<td><p>J2000 Position angle of the isophotal image centroid ellipse</p></td>
+</tr>
+<tr class="row-odd"><td><p>THETA_J2000</p></td>
+<td><p>deg</p></td>
+<td><p>Isophotal image position angle</p></td>
+</tr>
+<tr class="row-even"><td><p>XWIN_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>x coordinate of windowed image centroid</p></td>
+</tr>
+<tr class="row-odd"><td><p>YWIN_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>y coordinate of windowed image centroid</p></td>
+</tr>
+<tr class="row-even"><td><p>ALPHAPSF_J2000</p></td>
+<td><p>deg</p></td>
+<td><p>Right ascension of the fitted PSF (J2000)</p></td>
+</tr>
+<tr class="row-odd"><td><p>DELTAPSF_J2000</p></td>
+<td><p>deg</p></td>
+<td><p>Declination of the fitted PSF (J2000)</p></td>
+</tr>
+<tr class="row-even"><td><p>ERRTHETAPSF_J2000</p></td>
+<td><p>deg</p></td>
+<td><p>Position angle of the fitted PSF (J2000)</p></td>
+</tr>
+<tr class="row-odd"><td><p>ALPHAWIN_J2000</p></td>
+<td><p>deg</p></td>
+<td><p>Right ascension of the windowed image</p></td>
+</tr>
+<tr class="row-even"><td><p>DELTAWIN_J2000</p></td>
+<td><p>deg</p></td>
+<td><p>Declinaison of of the windowed image</p></td>
+</tr>
+<tr class="row-odd"><td><p>ERRAWIN_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>Major axis of the windowed image centroid error ellipse</p></td>
+</tr>
+<tr class="row-even"><td><p>ERRBWIN_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>Minor axis of the windowed image centroid error ellipse</p></td>
+</tr>
+<tr class="row-odd"><td><p>ERRTHETAWIN_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>Position angle of the windowed image centroid ellipse</p></td>
+</tr>
+<tr class="row-even"><td><p>AWIN_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>Windowed image major axis</p></td>
+</tr>
+<tr class="row-odd"><td><p>BWIN_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>Windowed image minor axis</p></td>
+</tr>
+<tr class="row-even"><td><p>THETAWIN_WORLD</p></td>
+<td><p>deg</p></td>
+<td><p>Windowed image position angle</p></td>
+</tr>
+<tr class="row-odd"><td><p>ERRX2WIN_WORLD</p></td>
+<td><p>deg**2</p></td>
+<td><p>Estimated variance of windowed image centroid x coordinate</p></td>
+</tr>
+<tr class="row-even"><td><p>ERRY2WIN_WORLD</p></td>
+<td><p>deg**2</p></td>
+<td><p>Estimated variance of windowed image centroid y coordinate</p></td>
+</tr>
+<tr class="row-odd"><td><p>MU_THRESHOLD</p></td>
+<td><p><span class="math notranslate nohighlight">\(mag*arcsec^{-2}\)</span></p></td>
+<td><p>The surface brightness corresponding to the threshold</p></td>
+</tr>
+<tr class="row-even"><td><p>MU_MAX</p></td>
+<td><p><span class="math notranslate nohighlight">\(mag*arcsec^{-2}\)</span></p></td>
+<td><p>The surface brightness of the brightest pixel</p></td>
+</tr>
+<tr class="row-odd"><td><p>MU_MAX_MODEL</p></td>
+<td><p><span class="math notranslate nohighlight">\(mag*arcsec^{-2}\)</span></p></td>
+<td><p>Peak model surface brightness above the background</p></td>
+</tr>
+<tr class="row-even"><td><p>MU_EFF_MODEL</p></td>
+<td><p><span class="math notranslate nohighlight">\(mag*arcsec^{-2}\)</span></p></td>
+<td><p>Effective model surface brightness above the background</p></td>
+</tr>
+<tr class="row-odd"><td><p>MU_MEAN_MODEL</p></td>
+<td><p><span class="math notranslate nohighlight">\(mag*arcsec^{-2}\)</span></p></td>
+<td><p>Mean effective model surface brightness above the background</p></td>
+</tr>
+<tr class="row-even"><td><p>MU_MAX_SPHEROID</p></td>
+<td><p><span class="math notranslate nohighlight">\(mag*arcsec^{-2}\)</span></p></td>
+<td><p>Peak model surface brightness above the background using Sérsic (<span class="math notranslate nohighlight">\(R^{1/n}\)</span>) spheroid model</p></td>
+</tr>
+<tr class="row-odd"><td><p>MU_EFF_SPHEROID</p></td>
+<td><p><span class="math notranslate nohighlight">\(mag*arcsec^{-2}\)</span></p></td>
+<td><p>Effective model surface brightness above the background using Sérsic (<span class="math notranslate nohighlight">\(R^{1/n}\)</span>) spheroid model</p></td>
+</tr>
+<tr class="row-even"><td><p>MU_MEAN_SPHEROID</p></td>
+<td><p><span class="math notranslate nohighlight">\(mag*arcsec^{-2}\)</span></p></td>
+<td><p>Mean effective model surface brightness above the background using Sérsic (<span class="math notranslate nohighlight">\(R^{1/n}\)</span>) spheroid model</p></td>
+</tr>
+<tr class="row-odd"><td><p>MU_MAX_DISK</p></td>
+<td><p><span class="math notranslate nohighlight">\(mag*arcsec^{-2}\)</span></p></td>
+<td><p>Peak model surface brightness above the background using exponential disk model</p></td>
+</tr>
+<tr class="row-even"><td><p>MU_EFF_DISK</p></td>
+<td><p><span class="math notranslate nohighlight">\(mag*arcsec^{-2}\)</span></p></td>
+<td><p>Effective model surface brightness above the background using exponential disk model</p></td>
+</tr>
+<tr class="row-odd"><td><p>MU_MEAN_DISK</p></td>
+<td><p><span class="math notranslate nohighlight">\(mag*arcsec^{-2}\)</span></p></td>
+<td><p>Mean effective model surface brightness above the background using exponential disk model</p></td>
+</tr>
+<tr class="row-even"><td><p>BACKGROUND</p></td>
+<td><p>count</p></td>
+<td><p>Background at centroid position</p></td>
+</tr>
+<tr class="row-odd"><td><p>MAG_PSF</p></td>
+<td><p>mag</p></td>
+<td><p>Magnitude from PSF-fitting</p></td>
+</tr>
+<tr class="row-even"><td><p>MAGERR_PSF</p></td>
+<td><p>mag</p></td>
+<td><p>RMS magnitude error from PSF-fitting</p></td>
+</tr>
+<tr class="row-odd"><td><p>ELLIPTICITY</p></td>
+<td><p>NA</p></td>
+<td><p>1 - B IMAGE/A IMAGE</p></td>
+</tr>
+<tr class="row-even"><td><p>ELONGATION</p></td>
+<td><p>NA</p></td>
+<td><p>A IMAGE/B IMAGE</p></td>
+</tr>
+<tr class="row-odd"><td><p>FWHM_IMAGE</p></td>
+<td><p>pixel</p></td>
+<td><p>FWHM assuming a Gaussian core</p></td>
+</tr>
+<tr class="row-even"><td><p>SNR_WIN</p></td>
+<td><p>NA</p></td>
+<td><p>Signal to noise ratio of the windowed image</p></td>
+</tr>
+<tr class="row-odd"><td><p>ERRAWIN_IMAGE</p></td>
+<td><p>pixel</p></td>
+<td><p>Major axis of the windowed image centroid error ellipse</p></td>
+</tr>
+<tr class="row-even"><td><p>ERRBWIN_IMAGE</p></td>
+<td><p>pixel</p></td>
+<td><p>Minor axis of the windowed image centroid error ellipse</p></td>
+</tr>
+<tr class="row-odd"><td><p>ERRTHETAWIN_IMAGE</p></td>
+<td><p>pixel</p></td>
+<td><p>Position angle of the windowed image centroid ellipse</p></td>
+</tr>
+<tr class="row-even"><td><p>XWIN_IMAGE</p></td>
+<td><p>pixel</p></td>
+<td><p>x coordinate of windowed image centroid</p></td>
+</tr>
+<tr class="row-odd"><td><p>YWIN_IMAGE</p></td>
+<td><p>pixel</p></td>
+<td><p>y coordinate of windowed image centroid</p></td>
+</tr>
+<tr class="row-even"><td><p>SNR</p></td>
+<td><p>NA</p></td>
+<td><p>Signal to noise ratio</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="user-case">
+<h3>User case<a class="headerlink" href="#user-case" title="Permalink to this heading">¶</a></h3>
+<p><strong>Selection of Stars:</strong> You can use the spread model to select all the stars of the catalogue (i.e. abs(SPREAD_MODEL) <span class="math notranslate nohighlight">\(&lt; 0.003\)</span>).
+However this can also select cosmic rays that are not correctly detected. We recommend to also use a selection in magnitude and FLUX_RADIUS for better results.
+If you want no saturated star, you need also to select object with Flags=0.</p>
+<div class="line-block">
+<div class="line"><strong>Selection of valid pixels:</strong> To select an object with only valid pixels, you must use:</div>
+<div class="line"><em>IMAFLAGS_ISO != VIS_FLAG[INVALID]</em></div>
+<div class="line">which is equivalent to  <em>IMAFLAGS_ISO%2 == 0</em>.</div>
+</div>
+</section>
+<section id="header">
+<h3>Header<a class="headerlink" href="#header" title="Permalink to this heading">¶</a></h3>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head" colspan="2"><p>Primary Header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>SIMPLE</p></td>
+<td><p>This is a FITS file</p></td>
+</tr>
+<tr class="row-odd"><td><p>BITPIX</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>EXTEND</p></td>
+<td><p>This file may contain FITS extensions</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head" colspan="2"><p>LDAC_IMHEAD header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>XTENSION</p></td>
+<td><p>THIS IS A BINARY TABLE (FROM THE LDACTOOLS)</p></td>
+</tr>
+<tr class="row-odd"><td><p>BITPIX</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS1</p></td>
+<td><p>BYTES PER ROW</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS2</p></td>
+<td><p>NUMBER OF ROWS</p></td>
+</tr>
+<tr class="row-odd"><td><p>PCOUNT</p></td>
+<td><p>RANDOM PARAMETER COUNT</p></td>
+</tr>
+<tr class="row-even"><td><p>GCOUNT</p></td>
+<td><p>GROUP COUNT</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFIELDS</p></td>
+<td><p>FIELDS PER ROWS</p></td>
+</tr>
+<tr class="row-even"><td><p>EXTNAME</p></td>
+<td><p>TABLE NAME</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE1</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>TFORM1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>TDIM1</p></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>LDAC_OBJECTS header</p></th>
+<th class="head"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>XTENSION</p></td>
+<td><p>binary table extension</p></td>
+</tr>
+<tr class="row-odd"><td><p>BITPIX</p></td>
+<td><p>array data type</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td><p>number of array dimensions</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS1</p></td>
+<td><p>length of dimension 1</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS2</p></td>
+<td><p>length of dimension 2</p></td>
+</tr>
+<tr class="row-odd"><td><p>PCOUNT</p></td>
+<td><p>number of group parameters</p></td>
+</tr>
+<tr class="row-even"><td><p>GCOUNT</p></td>
+<td><p>number of groups</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFIELDS</p></td>
+<td><p>number of table fields</p></td>
+</tr>
+<tr class="row-even"><td><p>EXTNAME</p></td>
+<td><p>‘TABLE NAME</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE1</p></td>
+<td><p>‘NUMBER  ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM1</p></td>
+<td><p>‘1J      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP1</p></td>
+<td><p>‘I10     ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE2</p></td>
+<td><p>‘X_IMAGE ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM2</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT2</p></td>
+<td><p>‘pixel   ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP2</p></td>
+<td><p>‘F11.4   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE3</p></td>
+<td><p>‘Y_IMAGE ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM3</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT3</p></td>
+<td><p>‘pixel   ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP3</p></td>
+<td><p>‘F11.4   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE4</p></td>
+<td><p>‘XPSF_IMAGE’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM4</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT4</p></td>
+<td><p>‘pixel   ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP4</p></td>
+<td><p>‘F11.4   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE5</p></td>
+<td><p>‘YPSF_IMAGE’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM5</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT5</p></td>
+<td><p>‘pixel   ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP5</p></td>
+<td><p>‘F11.4   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE6</p></td>
+<td><p>‘X_WORLD ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM6</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT6</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP6</p></td>
+<td><p>‘E18.10  ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE7</p></td>
+<td><p>‘Y_WORLD ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM7</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT7</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP7</p></td>
+<td><p>‘E18.10  ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE8</p></td>
+<td><p>‘ERRA_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM8</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT8</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP8</p></td>
+<td><p>‘G12.7   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE9</p></td>
+<td><p>‘ERRB_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM9</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT9</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP9</p></td>
+<td><p>‘G12.7   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE10</p></td>
+<td><p>‘ERRTHETA_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM10</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT10</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP10</p></td>
+<td><p>‘F6.2    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE11</p></td>
+<td><p>‘XPSF_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM11</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT11</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP11</p></td>
+<td><p>‘E18.10  ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE12</p></td>
+<td><p>‘YPSF_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM12</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT12</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP12</p></td>
+<td><p>‘E18.10  ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE13</p></td>
+<td><p>‘ERRAPSF_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM13</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT13</p></td>
+<td><p>‘pixel   ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP13</p></td>
+<td><p>‘G12.7   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE14</p></td>
+<td><p>‘ERRBPSF_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM14</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT14</p></td>
+<td><p>‘pixel   ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP14</p></td>
+<td><p>‘G12.7   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE15</p></td>
+<td><p>‘ERRTHETAPSF_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM15</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT15</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP15</p></td>
+<td><p>‘F6.2    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE16</p></td>
+<td><p>‘A_WORLD ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM16</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT16</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP16</p></td>
+<td><p>‘G12.7   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE17</p></td>
+<td><p>‘B_WORLD ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM17</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT17</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP17</p></td>
+<td><p>‘G12.7   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE18</p></td>
+<td><p>‘THETA_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM18</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT18</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP18</p></td>
+<td><p>‘F6.2    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE19</p></td>
+<td><p>‘ERRX2_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM19</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT19</p></td>
+<td><p>‘deg**2  ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP19</p></td>
+<td><p>‘E18.10  ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE20</p></td>
+<td><p>‘ERRY2_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM20</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT20</p></td>
+<td><p>‘deg**2  ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP20</p></td>
+<td><p>‘E18.10  ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE21</p></td>
+<td><p>‘ALPHA_J2000’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM21</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT21</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP21</p></td>
+<td><p>‘F11.7   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE22</p></td>
+<td><p>‘DELTA_J2000’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM22</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT22</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP22</p></td>
+<td><p>‘F11.7   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE23</p></td>
+<td><p>‘ERRTHETA_J2000’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM23</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT23</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP23</p></td>
+<td><p>‘F6.2    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE24</p></td>
+<td><p>‘THETA_J2000’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM24</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT24</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP24</p></td>
+<td><p>‘F6.2    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE25</p></td>
+<td><p>‘XWIN_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM25</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT25</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP25</p></td>
+<td><p>‘E18.10  ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE26</p></td>
+<td><p>‘YWIN_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM26</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT26</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP26</p></td>
+<td><p>‘E18.10  ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE27</p></td>
+<td><p>‘ALPHAPSF_J2000’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM27</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT27</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP27</p></td>
+<td><p>‘F11.7   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE28</p></td>
+<td><p>‘DELTAPSF_J2000’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM28</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT28</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP28</p></td>
+<td><p>‘F11.7   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE29</p></td>
+<td><p>‘ERRTHETAPSF_J2000’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM29</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT29</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP29</p></td>
+<td><p>‘F6.2    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE30</p></td>
+<td><p>‘ALPHAWIN_J2000’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM30</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT30</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP30</p></td>
+<td><p>‘F11.7   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE31</p></td>
+<td><p>‘DELTAWIN_J2000’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM31</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT31</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP31</p></td>
+<td><p>‘F11.7   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE32</p></td>
+<td><p>‘ERRAWIN_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM32</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT32</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP32</p></td>
+<td><p>‘G12.7   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE33</p></td>
+<td><p>‘ERRBWIN_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM33</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT33</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP33</p></td>
+<td><p>‘G12.7   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE34</p></td>
+<td><p>‘ERRTHETAWIN_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM34</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT34</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP34</p></td>
+<td><p>‘F6.2    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE35</p></td>
+<td><p>‘AWIN_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM35</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT35</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP35</p></td>
+<td><p>‘G12.7   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE36</p></td>
+<td><p>‘BWIN_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM36</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT36</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP36</p></td>
+<td><p>‘G12.7   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE37</p></td>
+<td><p>‘THETAWIN_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM37</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT37</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP37</p></td>
+<td><p>‘F6.2    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE38</p></td>
+<td><p>‘ERRX2WIN_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM38</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT38</p></td>
+<td><p>‘deg**2  ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP38</p></td>
+<td><p>‘E18.10  ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE39</p></td>
+<td><p>‘ERRY2WIN_WORLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM39</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT39</p></td>
+<td><p>‘deg**2  ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP39</p></td>
+<td><p>‘E18.10  ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE40</p></td>
+<td><p>‘MU_THRESHOLD’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM40</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT40</p></td>
+<td><p>‘mag * arcsec**(-2)’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP40</p></td>
+<td><p>‘F8.4    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE41</p></td>
+<td><p>‘MU_MAX  ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM41</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT41</p></td>
+<td><p>‘mag * arcsec**(-2)’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP41</p></td>
+<td><p>‘F8.4    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE42</p></td>
+<td><p>‘MU_MAX_MODEL’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM42</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT42</p></td>
+<td><p>‘mag * arcsec**(-2)’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP42</p></td>
+<td><p>‘F8.4    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE43</p></td>
+<td><p>‘MU_EFF_MODEL’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM43</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT43</p></td>
+<td><p>‘mag * arcsec**(-2)’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP43</p></td>
+<td><p>‘F8.4    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE44</p></td>
+<td><p>‘MU_MEAN_MODEL’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM44</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT44</p></td>
+<td><p>‘mag * arcsec**(-2)’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP44</p></td>
+<td><p>‘F8.4    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE45</p></td>
+<td><p>‘MU_MAX_SPHEROID’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM45</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT45</p></td>
+<td><p>‘mag * arcsec**(-2)’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP45</p></td>
+<td><p>‘F8.4    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE46</p></td>
+<td><p>‘MU_EFF_SPHEROID’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM46</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT46</p></td>
+<td><p>‘mag * arcsec**(-2)’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP46</p></td>
+<td><p>‘F8.4    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE47</p></td>
+<td><p>‘MU_MEAN_SPHEROID’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM47</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT47</p></td>
+<td><p>‘mag * arcsec**(-2)’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP47</p></td>
+<td><p>‘F8.4    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE48</p></td>
+<td><p>‘MU_MAX_DISK’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM48</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT48</p></td>
+<td><p>‘mag * arcsec**(-2)’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP48</p></td>
+<td><p>‘F8.4    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE49</p></td>
+<td><p>‘MU_EFF_DISK’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM49</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT49</p></td>
+<td><p>‘mag * arcsec**(-2)’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP49</p></td>
+<td><p>‘F8.4    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE50</p></td>
+<td><p>‘MU_MEAN_DISK’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM50</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT50</p></td>
+<td><p>‘mag * arcsec**(-2)’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP50</p></td>
+<td><p>‘F8.4    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE51</p></td>
+<td><p>‘ELLIPTICITY’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM51</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP51</p></td>
+<td><p>‘F8.3    ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE52</p></td>
+<td><p>‘FLUX_AUTO’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM52</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT52</p></td>
+<td><p>‘count   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP52</p></td>
+<td><p>‘G12.7   ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE53</p></td>
+<td><p>‘FLUXERR_AUTO’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM53</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT53</p></td>
+<td><p>‘count   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP53</p></td>
+<td><p>‘G12.7   ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE54</p></td>
+<td><p>‘MAG_AUTO’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM54</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT54</p></td>
+<td><p>‘mag     ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP54</p></td>
+<td><p>‘F8.4    ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE55</p></td>
+<td><p>‘MAGERR_AUTO’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM55</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT55</p></td>
+<td><p>‘mag     ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP55</p></td>
+<td><p>‘F8.4    ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE56</p></td>
+<td><p>‘BACKGROUND’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM56</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT56</p></td>
+<td><p>‘count   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP56</p></td>
+<td><p>‘G12.7   ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE57</p></td>
+<td><p>‘MAG_APER’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM57</p></td>
+<td><p>‘4E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT57</p></td>
+<td><p>‘mag     ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP57</p></td>
+<td><p>‘F8.4    ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE58</p></td>
+<td><p>‘MAGERR_APER’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM58</p></td>
+<td><p>‘4E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT58</p></td>
+<td><p>‘mag     ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP58</p></td>
+<td><p>‘F8.4    ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE59</p></td>
+<td><p>‘FLUX_APER’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM59</p></td>
+<td><p>‘4E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT59</p></td>
+<td><p>‘count   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP59</p></td>
+<td><p>‘G12.7   ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE60</p></td>
+<td><p>‘FLUXERR_APER’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM60</p></td>
+<td><p>‘4E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT60</p></td>
+<td><p>‘count   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP60</p></td>
+<td><p>‘G12.7   ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE61</p></td>
+<td><p>‘MAG_PSF ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM61</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT61</p></td>
+<td><p>‘mag     ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP61</p></td>
+<td><p>‘F8.4    ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE62</p></td>
+<td><p>‘MAGERR_PSF’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM62</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT62</p></td>
+<td><p>‘mag     ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP62</p></td>
+<td><p>‘F8.4    ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE63</p></td>
+<td><p>‘FLUX_RADIUS’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM63</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT63</p></td>
+<td><p>‘pixel   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP63</p></td>
+<td><p>‘F10.3   ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE64</p></td>
+<td><p>‘ELONGATION’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM64</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP64</p></td>
+<td><p>‘F8.3    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE65</p></td>
+<td><p>‘FWHM_IMAGE’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM65</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT65</p></td>
+<td><p>‘pixel   ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP65</p></td>
+<td><p>‘F8.2    ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE66</p></td>
+<td><p>‘SNR_WIN ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM66</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP66</p></td>
+<td><p>‘G10.4   ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE67</p></td>
+<td><p>‘SPREAD_MODEL’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM67</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP67</p></td>
+<td><p>‘G11.5   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE68</p></td>
+<td><p>‘FLAGS   ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM68</p></td>
+<td><p>‘1I      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP68</p></td>
+<td><p>‘I3      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE69</p></td>
+<td><p>‘FLAGS_WIN’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM69</p></td>
+<td><p>‘1I      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP69</p></td>
+<td><p>‘I3      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE70</p></td>
+<td><p>‘FLAGS_MODEL’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM70</p></td>
+<td><p>‘1B      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP70</p></td>
+<td><p>‘I3      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE71</p></td>
+<td><p>‘ERRAWIN_IMAGE’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM71</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT71</p></td>
+<td><p>‘pixel   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP71</p></td>
+<td><p>‘F9.5    ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE72</p></td>
+<td><p>‘ERRBWIN_IMAGE’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM72</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT72</p></td>
+<td><p>‘pixel   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP72</p></td>
+<td><p>‘F9.5    ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE73</p></td>
+<td><p>‘ERRTHETAWIN_IMAGE’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM73</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT73</p></td>
+<td><p>‘deg     ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP73</p></td>
+<td><p>‘F6.2    ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE74</p></td>
+<td><p>‘IMAFLAGS_ISO’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM74</p></td>
+<td><p>‘1J      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TDISP74</p></td>
+<td><p>‘I9      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE75</p></td>
+<td><p>‘NIMAFLAGS_ISO’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM75</p></td>
+<td><p>‘1J      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP75</p></td>
+<td><p>‘I9      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE76</p></td>
+<td><p>‘XWIN_IMAGE’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM76</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT76</p></td>
+<td><p>‘pixel   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP76</p></td>
+<td><p>‘F11.4   ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE77</p></td>
+<td><p>‘YWIN_IMAGE’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM77</p></td>
+<td><p>‘1D      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT77</p></td>
+<td><p>‘pixel   ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TDISP77</p></td>
+<td><p>‘F11.4   ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE78</p></td>
+<td><p>‘MAG_APER_RAW’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM78</p></td>
+<td><p>‘4E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT78</p></td>
+<td><p>‘mag     ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE79</p></td>
+<td><p>‘MAG_AUTO_RAW’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM79</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT79</p></td>
+<td><p>‘mag     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE80</p></td>
+<td><p>‘FLUX_APER_CAL’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM80</p></td>
+<td><p>‘4E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT80</p></td>
+<td><p>‘uJy     ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE81</p></td>
+<td><p>‘FLUXERR_APER_CAL’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM81</p></td>
+<td><p>‘4E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT81</p></td>
+<td><p>‘uJy     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE82</p></td>
+<td><p>‘FLUX_AUTO_CAL’</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM82</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TUNIT82</p></td>
+<td><p>‘uJy     ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TTYPE83</p></td>
+<td><p>‘FLUXERR_AUTO_CAL’</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFORM83</p></td>
+<td><p>‘1E      ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TUNIT83</p></td>
+<td><p>‘uJy     ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>TTYPE84</p></td>
+<td><p>‘SNR     ‘</p></td>
+</tr>
+<tr class="row-even"><td><p>TFORM84</p></td>
+<td><p>‘E       ‘</p></td>
+</tr>
+<tr class="row-odd"><td><p>CCDID</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>QUADID</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>WCSAXES</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>CTYPE1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>CTYPE2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>CUNIT1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>CUNIT2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>A_ORDER</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>B_ORDER</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>CRPIX1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>CRPIX2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>CD1_1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>CD1_2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>CD2_1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>CD2_2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>A_0_2</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>A_0_3</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>A_1_1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>A_1_2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>A_2_0</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>A_2_1</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>A_3_0</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>B_0_2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>B_0_3</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>B_1_1</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>B_1_2</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>B_2_0</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>B_2_1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>B_3_0</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>CRVAL1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>CRVAL2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>STDCRMS</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>NUMBRMS</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>AVGRESID</p></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../../index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Vis Calibrated Catalogue Product</a><ul>
+<li><a class="reference internal" href="#data-product-name">Data product name</a></li>
+<li><a class="reference internal" href="#data-product-custodian">Data product custodian</a></li>
+<li><a class="reference internal" href="#name-of-the-schema-file">Name of the Schema file</a></li>
+<li><a class="reference internal" href="#last-edited-for-dpdd-version">Last Edited for DPDD Version</a></li>
+<li><a class="reference internal" href="#processing-element-s-creating-using-the-data-product">Processing Element(s) creating/using the data product</a></li>
+<li><a class="reference internal" href="#processing-function-using-the-data-product">Processing function using the data product</a></li>
+<li><a class="reference internal" href="#proposed-for-inclusion-in-eas-sas">Proposed for inclusion in EAS/SAS</a></li>
+<li><a class="reference internal" href="#data-product-elements">Data product elements</a></li>
+<li><a class="reference internal" href="#detailed-description-of-the-data-product">Detailed description of the data product</a><ul>
+<li><a class="reference internal" href="#changes-introduced-by-the-pf-version">Changes introduced by the PF version</a><ul>
+<li><a class="reference internal" href="#pf-17-0">PF 17.0</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#column-descriptions">Column descriptions</a></li>
+<li><a class="reference internal" href="#user-case">User case</a></li>
+<li><a class="reference internal" href="#header">Header</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="../visintro.html"
+                          title="previous chapter">Introduction</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="vis_calibratedquadframe.html"
+                          title="next chapter">Vis Calibrated Quad Frame Product</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../../_sources/visdpd/dpcards/vis_calibratedframecatalog.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="vis_calibratedquadframe.html" title="Vis Calibrated Quad Frame Product"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="../visintro.html" title="Introduction"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../visindex.html" >VIS Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Vis Calibrated Catalogue Product</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

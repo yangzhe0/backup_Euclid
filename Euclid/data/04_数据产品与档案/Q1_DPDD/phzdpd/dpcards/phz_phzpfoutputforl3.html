@@ -1,0 +1,1524 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>PHZ PF output catalog product for LE3 &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/classic.css" />
+    
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/sphinx_highlight.js"></script>
+    
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="SPE Data Products" href="../../spedpd/speindex.html" />
+    <link rel="prev" title="PHZ PF output catalog product for WL" href="phz_phzpfoutputcatalog.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="../../spedpd/speindex.html" title="SPE Data Products"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="phz_phzpfoutputcatalog.html" title="PHZ PF output catalog product for WL"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../phzindex.html" accesskey="U">PHZ Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">PHZ PF output catalog product for LE3</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="phz-pf-output-catalog-product-for-le3">
+<span id="phzpfoutputforl3"></span><h1>PHZ PF output catalog product for LE3<a class="headerlink" href="#phz-pf-output-catalog-product-for-le3" title="Permalink to this heading">¶</a></h1>
+<blockquote>
+<div><p>[Output Product]</p>
+</div></blockquote>
+<section id="data-product-name">
+<h2>Data Product Name<a class="headerlink" href="#data-product-name" title="Permalink to this heading">¶</a></h2>
+<p>DpdPhzPfOutputForL3</p>
+</section>
+<section id="data-product-custodian">
+<h2>Data Product Custodian<a class="headerlink" href="#data-product-custodian" title="Permalink to this heading">¶</a></h2>
+<p>PHZ</p>
+</section>
+<section id="name-of-the-schema-file">
+<h2>Name of the Schema File<a class="headerlink" href="#name-of-the-schema-file" title="Permalink to this heading">¶</a></h2>
+<a href="https://gitlab.euclid-sgs.uk/ST-DM/ST_DataModel/-/blob/10.0.4/ST_DM_Schema/auxdir/ST_DM_Schema/dpd/phz/euc-phz-PhzPfOutputForL3.xsd" target="_blank">euc-phz-PhzPfOutputForL3.xsd</a></section>
+<section id="data-product-elements">
+<h2>Data Product Elements<a class="headerlink" href="#data-product-elements" title="Permalink to this heading">¶</a></h2>
+<dl class="field-list simple">
+<dt class="field-odd">Header<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type sys:genericHeader</p>
+</dd>
+<dt class="field-even">Data<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type phz:phzPfOutputForL3</p>
+</dd>
+<dt class="field-odd">QualityFlags<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type dqc:sqfPlaceHolder</p>
+</dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type ppr:genericKeyValueParameters</p>
+</dd>
+</dl>
+</section>
+<section id="schema-documentation-tag">
+<h2>Schema documentation tag<a class="headerlink" href="#schema-documentation-tag" title="Permalink to this heading">¶</a></h2>
+<p><em>Documentation for data product element dpdPhzPfOutputForL3:</em></p>
+<p>This product contains the PHZ PF output catalog destinated to L3 . This consists of 7 different files, one containing the classification columns, 4 containing the physical parameters columns (for the different type of objects) one containing the star class and the last containing the list of globular cluster.</p>
+<p><em>Documentation for data product element Header:</em></p>
+<p>The generic header of the product.</p>
+</section>
+<section id="detailed-description-of-the-data-product">
+<h2>Detailed Description of the Data Product<a class="headerlink" href="#detailed-description-of-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>The information carried by this product are split in 7 FITS files:</p>
+<ul class="simple">
+<li><p><em>Classification Catalog</em></p></li>
+<li><p><em>Physical Parameters Catalog</em></p></li>
+<li><p><em>AGN Physical Parameters Catalog</em> (not used for now)</p></li>
+<li><p><em>QSO Physical Parameters Catalog</em></p></li>
+<li><p><em>NIR Physical Parameters Catalog</em></p></li>
+<li><p><em>Globular Cluster Catalog</em></p></li>
+<li><p><em>Star Template</em></p></li>
+</ul>
+<section id="processing-element-s-creating-using-the-data-product">
+<h3>Processing Element(s) creating/using the data product<a class="headerlink" href="#processing-element-s-creating-using-the-data-product" title="Permalink to this heading">¶</a></h3>
+<ul class="simple">
+<li><p>This product is created by the <em>PHZ Catalog Merger</em> processing element of the PHZ PF, which merges the outputs of the following PHZ PF processing elements: <em>Phosphoros</em> (PHZ PDF and SED information), <em>NNPZ</em> (PHZ PDF and SED information), <em>PDF Statistics</em> (statistical information of the PDF) and <em>Classification</em> (Classification information).</p></li>
+</ul>
+</section>
+<section id="processing-function-using-the-data-product">
+<h3>Processing function using the data product<a class="headerlink" href="#processing-function-using-the-data-product" title="Permalink to this heading">¶</a></h3>
+<ul class="simple">
+<li><p>PHZ PF output product to be used by LE3 PFs.</p></li>
+</ul>
+<p>They are described in details bellow:</p>
+</section>
+<section id="classification-catalog">
+<span id="classificationcatalog"></span><h3>Classification Catalog<a class="headerlink" href="#classification-catalog" title="Permalink to this heading">¶</a></h3>
+<p>This part of the product is a FITS binary table containing the photometric redshift and its PDF, as it is computed by the PHZ PF. The table is expected to follow the format described by the phz.classificationCatalog version 0.9 description, which defines the following columns:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>Catalog</strong>: 11 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>CONFIGURATION</p></td>
+<td><p>Encode the Photometric band configuration (indicating also the number of missing columns)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>J</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_STAR_PROB</p></td>
+<td><p>The probability of the object to be a star</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_GAL_PROB</p></td>
+<td><p>The probability of the object to be a galaxy</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_QSO_PROB</p></td>
+<td><p>The probability of the object to be a QSO</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_GLOB_CL_PROB</p></td>
+<td><p>The probability of the object to be a Globular Cluster</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_CLASSIFICATION</p></td>
+<td><p>Classification flag: <a href="#id1"><span class="problematic" id="id2">|</span></a>1 if the source is accepted as star, <a href="#id3"><span class="problematic" id="id4">|</span></a>2 if it is accepted as a galaxy <a href="#id5"><span class="problematic" id="id6">|</span></a>4 if it is accepted as a QSO <a href="#id7"><span class="problematic" id="id8">|</span></a>8 if the source is accepted as a globular Cluster</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>J</em></p></td>
+</tr>
+<tr class="row-even"><td><p>STAR_THRESHOLD</p></td>
+<td><p>The star probability above which the object is accepted as a star</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>GALAXY_THRESHOLD</p></td>
+<td><p>The galaxy probability above which the object is accepted as a galaxy</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>QSO_THERSHOLD</p></td>
+<td><p>The QSO probability above which the object is accepted as a QSO</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>GLOBC_THRESHOLD</p></td>
+<td><p>The globular cluster probability above which the object is accepted as a globular cluster</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="physical-parameters-catalog">
+<span id="phzphysicalparameterscatalog"></span><h3>Physical parameters catalog<a class="headerlink" href="#physical-parameters-catalog" title="Permalink to this heading">¶</a></h3>
+<p>This part of the product is a FITS binary table containing the physical parameters and their PDFs, as they are computed by the PHZ PF. The table is expected to follow the format described by the phz.physicalParametersCatalog version 0.9 description, which defines the following columns:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>Catalog</strong>: 93 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHYS_PARAM_FLAGS</p></td>
+<td><p>A 64 bit integer containing the flags of the physical parameters processing (TBD)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>J</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PDF_NN_ID</p></td>
+<td><p>A vector containing the neighbor id</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>30J</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PDF_NN_WEIGHT</p></td>
+<td><p>A vector containing the neighbor weight</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>30E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PDF_NN_SCALE</p></td>
+<td><p>A vector containing the neighbor scale</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>30E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>QUALITY_FLAG</p></td>
+<td><p>Quality flag</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>J</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MEDIAN_REDSHIFT</p></td>
+<td><p>Point-estimate: Redshift median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MODE_REDSHIFT</p></td>
+<td><p>Point-estimate: Redshift mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_68_REDSHIFT</p></td>
+<td><p>Redshift median vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MEDIAN_SCALING</p></td>
+<td><p>Point-estimate: Absolute Scaling of the template [in solar Lum] median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MODE_SCALING</p></td>
+<td><p>Point-estimate: Absolute Scaling of the template [in solar Lum] mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_68_SCALING</p></td>
+<td><p>Absolute Scaling of the template [in solar Lum] vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MEDIAN_AGNEBV</p></td>
+<td><p>Point-estimate: AGN E(B-V) median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MODE_AGNEBV</p></td>
+<td><p>Point-estimate: AGN E(B-V) mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_68_AGNEBV</p></td>
+<td><p>AGN E(B-V) vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MEDIAN_AGNLBOL</p></td>
+<td><p>Point-estimate: AGN bolometric luminosity median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MODE_AGNLBOL</p></td>
+<td><p>Point-estimate: AGN bolometric luminosity median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_68_AGNLBOL</p></td>
+<td><p>AGN bolometric luminosity vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MEDIAN_AGNLUMFRAC</p></td>
+<td><p>Point-estimate: AGN LUM FRAC median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MODE_AGNLUMFRAC</p></td>
+<td><p>Point-estimate: AGN LUM FRAC mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_68_AGNLUMFRAC</p></td>
+<td><p>AGN LUM FRAC vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MEDIAN_AV</p></td>
+<td><p>Point-estimate: AV median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MODE_AV</p></td>
+<td><p>Point-estimate: AV mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_68_AV</p></td>
+<td><p>AV vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MEDIAN_DUSTLAWHEIGHT</p></td>
+<td><p>Point-estimate: DUST LAW HEIGHT median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MODE_DUSTLAWHEIGHT</p></td>
+<td><p>Point-estimate: DUST LAW HEIGHT mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_68_DUSTLAWHEIGHT</p></td>
+<td><p>DUST LAW HEIGHT vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MEDIAN_DUSTLAWSLOPE</p></td>
+<td><p>Point-estimate: DUST LAW SLOPE median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MODE_DUSTLAWSLOPE</p></td>
+<td><p>Point-estimate: DUST LAW SLOPE mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_68_DUSTLAWSLOPE</p></td>
+<td><p>DUST LAW SLOPE vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MEDIAN_DUSTLAWWIDTH</p></td>
+<td><p>Point-estimate: DUST LAW WIDTH median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MODE_DUSTLAWWIDTH</p></td>
+<td><p>Point-estimate: DUST LAW WIDTH mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_68_DUSTLAWWIDTH</p></td>
+<td><p>DUST LAW WIDTH vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MEDIAN_MB</p></td>
+<td><p>Point-estimate: absolute magnitude in the B median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MODE_MB</p></td>
+<td><p>Point-estimate: absolute magnitude in the B mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_68_MB</p></td>
+<td><p>Absolute magnitude in the band: B vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MEDIAN_MFUV</p></td>
+<td><p>Point-estimate: absolute magnitude in the FUV band: median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MODE_MFUV</p></td>
+<td><p>Point-estimate: absolute magnitude in the FUV band: mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_68_MFUV</p></td>
+<td><p>Absolute magnitude in the band: FUV vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MEDIAN_MH</p></td>
+<td><p>Point-estimate: absolute magnitude in the H band: median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MODE_MH</p></td>
+<td><p>Point-estimate: absolute magnitude in the H band: mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_68_MH</p></td>
+<td><p>Absolute magnitude in the band: H vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MEDIAN_MI</p></td>
+<td><p>Point-estimate: absolute magnitude in the I band: median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MODE_MI</p></td>
+<td><p>Point-estimate: absolute magnitude in the I band: mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_68_MI</p></td>
+<td><p>Absolute magnitude in the band: I vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MEDIAN_MJ</p></td>
+<td><p>Point-estimate: absolute magnitude in the J band: median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MODE_MJ</p></td>
+<td><p>Point-estimate: absolute magnitude in the J band: mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_68_MJ</p></td>
+<td><p>Absolute magnitude in the band: J vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MEDIAN_MKs</p></td>
+<td><p>Point-estimate: absolute magnitude in the KS band: median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MODE_MKs</p></td>
+<td><p>Point-estimate: absolute magnitude in the KS band: mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_68_MKs</p></td>
+<td><p>Absolute magnitude in the band: KS vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MEDIAN_MNUV</p></td>
+<td><p>Point-estimate: absolute magnitude in the NUV band: median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MODE_MNUV</p></td>
+<td><p>Point-estimate: absolute magnitude in the NUV band: mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_68_MNUV</p></td>
+<td><p>Absolute magnitude in the band: NUV vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MEDIAN_MR</p></td>
+<td><p>Point-estimate: absolute magnitude in the R band: median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MODE_MR</p></td>
+<td><p>Point-estimate: absolute magnitude in the R band: mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_68_MR</p></td>
+<td><p>Absolute magnitude in the band: R vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MEDIAN_MU</p></td>
+<td><p>Point-estimate: absolute magnitude in the U band: median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MODE_MU</p></td>
+<td><p>Point-estimate: absolute magnitude in the U band: mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_68_MU</p></td>
+<td><p>Absolute magnitude in the band: U vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MEDIAN_MV</p></td>
+<td><p>Point-estimate: absolute magnitude in the V band: median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MODE_MV</p></td>
+<td><p>Point-estimate: absolute magnitude in the V band: mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_68_MV</p></td>
+<td><p>Absolute magnitude in the band: V vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MEDIAN_MVIS</p></td>
+<td><p>Point-estimate: absolute magnitude in the VIS median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MODE_MVIS</p></td>
+<td><p>Point-estimate: absolute magnitude in the VIS mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_68_MVIS</p></td>
+<td><p>Absolute magnitude in the VIS  band: vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MEDIAN_MY</p></td>
+<td><p>Point-estimate: absolute magnitude in the Y band: median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MODE_MY</p></td>
+<td><p>Point-estimate: absolute magnitude in the Y band: mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_68_MY</p></td>
+<td><p>Absolute magnitude in the Y band: vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MEDIAN_MZ</p></td>
+<td><p>Point-estimate: absolute magnitude in the Z band: median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MODE_MZ</p></td>
+<td><p>Point-estimate: absolute magnitude in the Z band: mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_68_MZ</p></td>
+<td><p>Absolute magnitude in the Z band: vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MEDIAN_SFHAGE</p></td>
+<td><p>Point-estimate: SFH AGE median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MODE_SFHAGE</p></td>
+<td><p>Point-estimate: SFH AGE mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_68_SFHAGE</p></td>
+<td><p>SFH AGE vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MEDIAN_SFHTIMESCALE</p></td>
+<td><p>Point-estimate: SFH TIMESCALE median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MODE_SFHTIMESCALE</p></td>
+<td><p>Point-estimate: SFH TIMESCALE mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_68_SFHTIMESCALE</p></td>
+<td><p>SFH TIMESCALE vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MEDIAN_SFR</p></td>
+<td><p>Point-estimate: log10(SFR[Msun/yr])) median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MODE_SFR</p></td>
+<td><p>Point-estimate: log10(SFR[Msun/yr])) mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_68_SFR</p></td>
+<td><p>log10(SFR[Msun/yr])) vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MEDIAN_STELLARMASS</p></td>
+<td><p>Point-estimate: log10(STELLAR MASS[Msun]) median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MODE_STELLARMASS</p></td>
+<td><p>Point-estimate: log10(STELLAR MASS[Msun]) mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_68_STELLARMASS</p></td>
+<td><p>log10(STELLAR MASS[Msun])  vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MEDIAN_MASSFORMED</p></td>
+<td><p>Point-estimate: log10(MASS FORMED[Msun]) (MASS FORMED = integral of the SFR)  median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MODE_MASSFORMED</p></td>
+<td><p>Point-estimate: log10(MASS FORMED[Msun]) (MASS FORMED = integral of the SFR)  mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_68_MASSFORMED</p></td>
+<td><p>log10(MASS FORMED[Msun])(MASS FORMED = integral of the SFR) vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_MEDIAN_STELLARMETALLICITY</p></td>
+<td><p>Point-estimate: STELLAR METALLICITY median of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PP_MODE_STELLARMETALLICITY</p></td>
+<td><p>Point-estimate: STELLAR METALLICITY mode of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PP_68_STELLARMETALLICITY</p></td>
+<td><p>STELLAR METALLICITY vector containing the lower and upper bound for the 68% of PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>GALAXYCLASS</p></td>
+<td><p>Galaxy Class</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SFHTYPE</p></td>
+<td><p>SFH Type</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>IMF</p></td>
+<td><p>IMF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="agn-physical-parameters-catalog">
+<span id="phzagnphysicalparameterscatalog"></span><h3>AGN Physical parameters catalog<a class="headerlink" href="#agn-physical-parameters-catalog" title="Permalink to this heading">¶</a></h3>
+<p>This part of the product is a FITS binary table containing the physical parameters and their PDFs, as they are computed by the PHZ PF. The table is expected to follow the format described by the phz.AgnPhysicalParametersCatalog version 0.9 description, which defines the following columns:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>Catalog</strong>: 6 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHYS_PARAM_FLAGS</p></td>
+<td><p>A 64 bit integer containing the flags of the physical parameters processing (TBD)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PDF_NN_ID</p></td>
+<td><p>A vector containing the neighbor id</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>100E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PDF_NN_WEIGHT</p></td>
+<td><p>A vector containing the neighbor weight</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>100E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_PDF_NN_SCALE</p></td>
+<td><p>A vector containing the neighbor scale</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>100E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>QUALITY_FLAG</p></td>
+<td><p>Quality flag</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="qso-physical-parameters-catalog">
+<span id="phzqsophysicalparameterscatalog"></span><h3>QSO Physical parameters catalog<a class="headerlink" href="#qso-physical-parameters-catalog" title="Permalink to this heading">¶</a></h3>
+<p>This part of the product is a FITS binary table containing the physical parameters and their PDFs, as they are computed by the PHZ PF. The table is expected to follow the format described by the phz.QsoPhysicalParametersCatalog version 0.9 description, which defines the following columns:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>Catalog</strong>: 55 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>Z-1D-PDF</p></td>
+<td><p>A vector containing the PHZ PDF values, see header for the binning</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>121D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>region-Index</p></td>
+<td><p>Region of the template Grid whith the best fitted model</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SED</p></td>
+<td><p>Name of the best fitted SED</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>16A</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SED-Index</p></td>
+<td><p>Index of the best fitted SED</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>ReddeningCurve</p></td>
+<td><p>Name of the best fitted ReddeningCurve</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>16A</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>ReddeningCurve-Index</p></td>
+<td><p>Index of the best fitted ReddeningCurve</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>E(B-V)</p></td>
+<td><p>Value of the best fitted E(B-V)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>E(B-V)-Index</p></td>
+<td><p>Index of the best fitted E(B-V)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>Z</p></td>
+<td><p>Value of the best fitted redshift</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>Z-Index</p></td>
+<td><p>Index of the best fitted redshift</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>Scale</p></td>
+<td><p>Scale of the best fitted model</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>Posterior-Log</p></td>
+<td><p>Posterior-Log</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>Likelihood-Log</p></td>
+<td><p>Likelihood-Log</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>1DPDF-Peak-Z</p></td>
+<td><p>1DPDF-Peak-Z</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_U_EXT_LSST_Corrected</p></td>
+<td><p>FLUX U EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_U_EXT_LSST_Corrected</p></td>
+<td><p>FLUXERR U EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_G_EXT_LSST_Corrected</p></td>
+<td><p>FLUX G EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_G_EXT_LSST_Corrected</p></td>
+<td><p>FLUXERR G EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_R_EXT_LSST_Corrected</p></td>
+<td><p>FLUX R EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_R_EXT_LSST_Corrected</p></td>
+<td><p>FLUXERR R EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_I_EXT_LSST_Corrected</p></td>
+<td><p>FLUX I EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_I_EXT_LSST_Corrected</p></td>
+<td><p>FLUXERR I EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_Z_EXT_LSST_Corrected</p></td>
+<td><p>FLUX Z EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_Z_EXT_LSST_Corrected</p></td>
+<td><p>FLUXERR Z EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_U_EXT_DECAM_Corrected</p></td>
+<td><p>FLUX U EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_U_EXT_DECAM_Corrected</p></td>
+<td><p>FLUXERR U EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_G_EXT_DECAM_Corrected</p></td>
+<td><p>FLUX G EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_G_EXT_DECAM_Corrected</p></td>
+<td><p>FLUXERR G EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_R_EXT_DECAM_Corrected</p></td>
+<td><p>FLUX R EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_R_EXT_DECAM_Corrected</p></td>
+<td><p>FLUXERR R EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_I_EXT_DECAM_Corrected</p></td>
+<td><p>FLUX I EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_I_EXT_DECAM_Corrected</p></td>
+<td><p>FLUXERR I EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_Z_EXT_DECAM_Corrected</p></td>
+<td><p>FLUX Z EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_Z_EXT_DECAM_Corrected</p></td>
+<td><p>FLUXERR Z EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_U_EXT_MEGACAM_Corrected</p></td>
+<td><p>FLUX U EXT MEGACAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_U_EXT_MEGACAM_Corrected</p></td>
+<td><p>FLUXERR U EXT MEGACAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_G_EXT_HSC_Corrected</p></td>
+<td><p>FLUX G EXT HSC Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_G_EXT_HSC_Corrected</p></td>
+<td><p>FLUXERR G EXT HSC Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_R_EXT_MEGACAM_Corrected</p></td>
+<td><p>FLUX R EXT MEGACAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_R_EXT_MEGACAM_Corrected</p></td>
+<td><p>FLUXERR R EXT MEGACAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_I_EXT_PANSTARRS_Corrected</p></td>
+<td><p>FLUX I EXT PANSTARRS Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_I_EXT_PANSTARRS_Corrected</p></td>
+<td><p>FLUXERR I EXT PANSTARRS Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_Z_EXT_HSC_Corrected</p></td>
+<td><p>FLUX Z EXT HSC Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_Z_EXT_HSC_Corrected</p></td>
+<td><p>FLUXERR Z EXT HSC Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_Z_EXT_PANSTARRS_Corrected</p></td>
+<td><p>FLUX Z EXT PANSTARRS Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_Z_EXT_PANSTARRS_Corrected</p></td>
+<td><p>FLUXERR Z EXT PANSTARRS Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_VIS_Corrected</p></td>
+<td><p>FLUX VIS Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_VIS_Corrected</p></td>
+<td><p>FLUXERR VIS Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_Y_Corrected</p></td>
+<td><p>FLUX Y Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_Y_Corrected</p></td>
+<td><p>FLUXERR Y Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_J_Corrected</p></td>
+<td><p>FLUX J Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_J_Corrected</p></td>
+<td><p>FLUXERR J Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_H_Corrected</p></td>
+<td><p>FLUX H Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_H_Corrected</p></td>
+<td><p>FLUXERR H Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="nir-physical-parameters-catalog">
+<span id="phznirphysicalparameterscatalog"></span><h3>NIR Physical parameters catalog<a class="headerlink" href="#nir-physical-parameters-catalog" title="Permalink to this heading">¶</a></h3>
+<p>This part of the product is a FITS binary table containing the physical parameters and their PDFs, as they are computed by the PHZ PF. The table is expected to follow the format described by the phz.NirPhysicalParametersCatalog version 0.9 description, which defines the following columns:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>Catalog</strong>: 16 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>Z-1D-PDF</p></td>
+<td><p>A vector containing the PHZ PDF values, see header for the binning</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>681D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>region-Index</p></td>
+<td><p>Region of the template Grid whith the best fitted model</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SED</p></td>
+<td><p>Name of the best fitted SED</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>16A</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SED-Index</p></td>
+<td><p>Index of the best fitted SED</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>ReddeningCurve</p></td>
+<td><p>Name of the best fitted ReddeningCurve</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>16A</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>ReddeningCurve-Index</p></td>
+<td><p>Index of the best fitted ReddeningCurve</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>E(B-V)</p></td>
+<td><p>Value of the best fitted E(B-V)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>E(B-V)-Index</p></td>
+<td><p>Index of the best fitted E(B-V)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>Z</p></td>
+<td><p>Value of the best fitted redshift</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>Z-Index</p></td>
+<td><p>Index of the best fitted redshift</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>Scale</p></td>
+<td><p>Scale of the best fitted model</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>Posterior-Log</p></td>
+<td><p>Posterior-Log</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>Likelihood-Log</p></td>
+<td><p>Likelihood-Log</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>1DPDF-Peak-Z</p></td>
+<td><p>1DPDF-Peak-Z</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>HIGH_Z_PROB</p></td>
+<td><p>Probability to be above z=6</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="globular-cluster-catalog">
+<span id="phzglobularclustercatalog"></span><h3>Globular Cluster Catalog<a class="headerlink" href="#globular-cluster-catalog" title="Permalink to this heading">¶</a></h3>
+<p>This part of the product is a FITS binary table containing the list of Globular Cluster candidates. The table is expected to follow the format described by the phz.GlobularClusterCatalog version 0.9 description, which defines the following columns:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>Catalog</strong>: 3 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>RIGHT_ASCENSION</p></td>
+<td><p>Source barycenter RA coordinate (SExtractor ALPHA_J2000) decimal degrees</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>DECLINATION</p></td>
+<td><p>Source barycenter DEC coordinate (SExtractor DELTA_J2000) decimal degrees</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="star-template">
+<span id="phzstartemplate"></span><h3>Star Template<a class="headerlink" href="#star-template" title="Permalink to this heading">¶</a></h3>
+<p>This part of the product is a FITS binary table containing the the information about the objects identified as stars. The table is expected to follow the format described by the phz.StarTemplate version 0.9 description, which defines the following columns:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>Catalog</strong>: 56 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>region-Index</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SED</p></td>
+<td><p>Name of the best fitted SED</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>16A</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SED-Index</p></td>
+<td><p>Index of the best fitted SED</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>ReddeningCurve</p></td>
+<td><p>Name of the best fitted ReddeningCurve</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>16A</em></p></td>
+</tr>
+<tr class="row-even"><td><p>ReddeningCurve-Index</p></td>
+<td><p>Index of the best fitted ReddeningCurve</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>E(B-V)</p></td>
+<td><p>Value of the best fitted E(B-V)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>E(B-V)-Index</p></td>
+<td><p>Index of the best fitted E(B-V)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>Z</p></td>
+<td><p>Value of the best fitted redshift</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>Z-Index</p></td>
+<td><p>Index of the best fitted redshift</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>Scale</p></td>
+<td><p>Scale of the best fitted model</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FEH</p></td>
+<td><p>Fe/H for the best fitted model</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>LOGG</p></td>
+<td><p>log(G) for the best fitted model</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>TEFF</p></td>
+<td><p>Temp. Effectif for the best fitted model</p></td>
+<td><p>K</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>Posterior-Log</p></td>
+<td><p>Log of the Posterior for the best fitted model</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>Likelihood-Log</p></td>
+<td><p>Log of the Likelihood for the best fitted model</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_U_EXT_LSST_Corrected</p></td>
+<td><p>FLUX U EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_U_EXT_LSST_Corrected</p></td>
+<td><p>FLUXERR U EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_G_EXT_LSST_Corrected</p></td>
+<td><p>FLUX G EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_G_EXT_LSST_Corrected</p></td>
+<td><p>FLUXERR G EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_R_EXT_LSST_Corrected</p></td>
+<td><p>FLUX R EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_R_EXT_LSST_Corrected</p></td>
+<td><p>FLUXERR R EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_I_EXT_LSST_Corrected</p></td>
+<td><p>FLUX I EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_I_EXT_LSST_Corrected</p></td>
+<td><p>FLUXERR I EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_Z_EXT_LSST_Corrected</p></td>
+<td><p>FLUX Z EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_Z_EXT_LSST_Corrected</p></td>
+<td><p>FLUXERR Z EXT LSST Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_U_EXT_DECAM_Corrected</p></td>
+<td><p>FLUX U EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_U_EXT_DECAM_Corrected</p></td>
+<td><p>FLUXERR U EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_G_EXT_DECAM_Corrected</p></td>
+<td><p>FLUX G EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_G_EXT_DECAM_Corrected</p></td>
+<td><p>FLUXERR G EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_R_EXT_DECAM_Corrected</p></td>
+<td><p>FLUX R EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_R_EXT_DECAM_Corrected</p></td>
+<td><p>FLUXERR R EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_I_EXT_DECAM_Corrected</p></td>
+<td><p>FLUX I EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_I_EXT_DECAM_Corrected</p></td>
+<td><p>FLUXERR I EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_Z_EXT_DECAM_Corrected</p></td>
+<td><p>FLUX Z EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_Z_EXT_DECAM_Corrected</p></td>
+<td><p>FLUXERR Z EXT DECAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_U_EXT_MEGACAM_Corrected</p></td>
+<td><p>FLUX U EXT MEGACAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_U_EXT_MEGACAM_Corrected</p></td>
+<td><p>FLUXERR U EXT MEGACAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_G_EXT_HSC_Corrected</p></td>
+<td><p>FLUX G EXT HSC Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_G_EXT_HSC_Corrected</p></td>
+<td><p>FLUXERR G EXT HSC Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_R_EXT_MEGACAM_Corrected</p></td>
+<td><p>FLUX R EXT MEGACAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_R_EXT_MEGACAM_Corrected</p></td>
+<td><p>FLUXERR R EXT MEGACAM Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_I_EXT_PANSTARRS_Corrected</p></td>
+<td><p>FLUX I EXT PANSTARRS Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_I_EXT_PANSTARRS_Corrected</p></td>
+<td><p>FLUXERR I EXT PANSTARRS Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_Z_EXT_HSC_Corrected</p></td>
+<td><p>FLUX Z EXT HSC Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_Z_EXT_HSC_Corrected</p></td>
+<td><p>FLUXERR Z EXT HSC Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_Z_EXT_PANSTARRS_Corrected</p></td>
+<td><p>FLUX Z EXT PANSTARRS Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_Z_EXT_PANSTARRS_Corrected</p></td>
+<td><p>FLUXERR Z EXT PANSTARRS Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_VIS_Corrected</p></td>
+<td><p>FLUX VIS Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_VIS_Corrected</p></td>
+<td><p>FLUXERR VIS Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_Y_Corrected</p></td>
+<td><p>FLUX Y Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_Y_Corrected</p></td>
+<td><p>FLUXERR Y Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_J_Corrected</p></td>
+<td><p>FLUX J Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_J_Corrected</p></td>
+<td><p>FLUXERR J Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_H_Corrected</p></td>
+<td><p>FLUX H Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_H_Corrected</p></td>
+<td><p>FLUXERR H Corrected</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../../index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">PHZ PF output catalog product for LE3</a><ul>
+<li><a class="reference internal" href="#data-product-name">Data Product Name</a></li>
+<li><a class="reference internal" href="#data-product-custodian">Data Product Custodian</a></li>
+<li><a class="reference internal" href="#name-of-the-schema-file">Name of the Schema File</a></li>
+<li><a class="reference internal" href="#data-product-elements">Data Product Elements</a></li>
+<li><a class="reference internal" href="#schema-documentation-tag">Schema documentation tag</a></li>
+<li><a class="reference internal" href="#detailed-description-of-the-data-product">Detailed Description of the Data Product</a><ul>
+<li><a class="reference internal" href="#processing-element-s-creating-using-the-data-product">Processing Element(s) creating/using the data product</a></li>
+<li><a class="reference internal" href="#processing-function-using-the-data-product">Processing function using the data product</a></li>
+<li><a class="reference internal" href="#classification-catalog">Classification Catalog</a></li>
+<li><a class="reference internal" href="#physical-parameters-catalog">Physical parameters catalog</a></li>
+<li><a class="reference internal" href="#agn-physical-parameters-catalog">AGN Physical parameters catalog</a></li>
+<li><a class="reference internal" href="#qso-physical-parameters-catalog">QSO Physical parameters catalog</a></li>
+<li><a class="reference internal" href="#nir-physical-parameters-catalog">NIR Physical parameters catalog</a></li>
+<li><a class="reference internal" href="#globular-cluster-catalog">Globular Cluster Catalog</a></li>
+<li><a class="reference internal" href="#star-template">Star Template</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="phz_phzpfoutputcatalog.html"
+                          title="previous chapter">PHZ PF output catalog product for WL</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="../../spedpd/speindex.html"
+                          title="next chapter">SPE Data Products</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../../_sources/phzdpd/dpcards/phz_phzpfoutputforl3.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="../../spedpd/speindex.html" title="SPE Data Products"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="phz_phzpfoutputcatalog.html" title="PHZ PF output catalog product for WL"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../phzindex.html" >PHZ Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">PHZ PF output catalog product for LE3</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

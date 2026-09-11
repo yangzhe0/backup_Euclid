@@ -1,0 +1,78 @@
+Source URL: https://euclid.esac.esa.int/dr/q1/dpdd/system.html
+Title: System overview — EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+
+System overview — EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+Navigation
+index
+next
+|
+previous
+|
+EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+»
+System overview
+System overview
+¶
+We now briefly introduce the system context and design and discuss the background to the present document.
+The
+DPDD
+aims at covering the data products created and manipulated by the SGS data
+processing pipeline (and cover all data product types present in the
+EAS
+). By nature the document is centered on the products, and therefore this section aims at providing the more general context in which these products are found.
+For the Q1 data release, the data processing pipeline is summarized in the flow chart below from (Euclid Consortium: Aussel et al. submitted) that identifies the different Processing Functions and data products.
+Fig. 1
+: The flow-chart of the SGS pipeline, identifying the processing functions and the distributed data products.
+¶
+on
+Fig. 1
+, the progress of pipeline processing is from left to right. At the
+“entrance” of the pipeline, one finds:
+The Euclid satellite as the provider of VIS and NISP data.
+The ground-based observatories as providers for the photometry in the visible bands.
+The input data products for the SGS pipeline are identified as the level 1 data products, created by the level 1 PF operating at the
+SOC
+.
+The first PF to come into play is VIS, that, on top of producing calibrated VIS exposures.
+Then NIR uses this refined reference to perform the calibration of the photometric NISP
+exposures. It also applies all the processing steps that are independent of the observing mode to
+the spectroscopic exposures to create the pre-processed NISP spectroscopic exposures for SIR.
+In parallel (or significantly before, as the ground-based observatories’ schedules are independent
+from Euclid’s) EXT is calibrating the ground-based photometric exposures. This will happen in two
+steps so that we simply have to homogenize the astrometric and photometric solutions when the Euclid data becomes available.
+With all the photometric exposures calibrated, MER will proceed to build the object catalog, by
+detecting objects on the VIS images (the deepest and best resolved ones), and applying forced photometry on all the other bands.
+The object catalog (mostly positions) is used by SIR to find the objects that should have their spectrum in any given NISP spectroscopic exposures. It is only with the object’s location that SIR
+can extract spectra from its grism exposure while ensuring sufficient wavelenght accuracy.
+The spectra are analyzed by SPE to measure the objects’ redshift, and qualify the certainty of the
+determination. SPE also identifies all the lines in the spectra and measures their fluxes. This
+information is fed back in the catalog.
+The photometric catalog is the source of information that PHZ uses to determine photometric
+redshifts for all the sources, as well as the associated probability distribution function, object classification and stellar masses.
+SHE does not appear in this flowchart, as the PF is not run for Q1.
+Finally LE3 uses the catalog information (it will also use a range of visibility information) to
+produce the information that is relevant for the SWGs. The only LE3 PF to run partially for Q1 is VMPZ-ID, that produces masks for the photometric data.
+Previous topic
+Acronyms, abbreviations and definitions of terms
+Next topic
+Data Product Custodians
+This Page
+Show Source
+Quick search
+Navigation
+index
+next
+|
+previous
+|
+EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+»
+System overview
+© Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+Created using
+Sphinx
+5.3.0.

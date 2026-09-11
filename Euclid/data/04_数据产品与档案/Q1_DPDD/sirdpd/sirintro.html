@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>Introduction &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/classic.css" />
+    
+    <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+    <script src="../_static/jquery.js"></script>
+    <script src="../_static/underscore.js"></script>
+    <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
+    
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Science Frame Product" href="dpcards/sir_scienceframe.html" />
+    <link rel="prev" title="SIR Data Products" href="sirindex.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="dpcards/sir_scienceframe.html" title="Science Frame Product"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="sirindex.html" title="SIR Data Products"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="sirindex.html" accesskey="U">SIR Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Introduction</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="introduction">
+<span id="sirintro"></span><h1>Introduction<a class="headerlink" href="#introduction" title="Permalink to this heading">¶</a></h1>
+<p>The SIR <a class="reference internal" href="../acronyms.html#term-Processing-Function"><span class="xref std std-term">Processing Function</span></a> is in charge of reducing all the NISP spectroscopic data of the Euclid wide and deep surveys.</p>
+<p>It is also in change to manage calibration fields to create a set of Calibration Data Products to be used on Euclid survey data processing.</p>
+<p>The purpose of this section is to describe data produced by the SIR Pipelines to allow other PFs (mainly SPE and LE3) to design their interfaces with SIR.
+A description of the SIR PF can be found on the SIR Software Description Document (SDD, EUCL-IPN-DDD-8-001), which is based on the SIR Requirements Specifications Document (RSD, EUCL-IMI-RS-8-001).</p>
+<section id="list-of-sir-data-products">
+<h2>List of SIR Data Products<a class="headerlink" href="#list-of-sir-data-products" title="Permalink to this heading">¶</a></h2>
+<p>There are two types os SIR Data Products:</p>
+<ul class="simple">
+<li><p>the <strong>SIR Calibration Data Products</strong> as results of the <strong>SIR Calibration Pipelines</strong> execution on the calibration fields;</p></li>
+<li><p>the <strong>SIR Scientific Data Products</strong> as result of the <strong>SIR Science Pipelines</strong> execution on scientific pointing.</p></li>
+</ul>
+<section id="sir-calibration-data-products">
+<h3>SIR Calibration Data Products<a class="headerlink" href="#sir-calibration-data-products" title="Permalink to this heading">¶</a></h3>
+<p>The <strong>SIR Calibration Data Products</strong> are used as input for the <strong>SIR Science pipelines</strong> to remove instrument signature and also to located, extracted, and calibrate the spectra. The produces are not useful for other PF, but the are used by <strong>SIR Scientific Pipelines</strong>.</p>
+<section id="sir-calibration-data-products-summary">
+<h4>SIR Calibration Data Products Summary<a class="headerlink" href="#sir-calibration-data-products-summary" title="Permalink to this heading">¶</a></h4>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Dpd Data Product</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>SIRDetectorScaling   (Not part of Q1)</p></td>
+<td><p>The average QE maps weighted over wavelength</p></td>
+</tr>
+<tr class="row-odd"><td><p>SIROPTModel (Not part of Q1)</p></td>
+<td><p>The astrometry model</p></td>
+</tr>
+<tr class="row-even"><td><p>SIRCRVModel (Not part of Q1)</p></td>
+<td><p>The description of the spectral curvature</p></td>
+</tr>
+<tr class="row-odd"><td><p>SIRIDSModel (Not part of Q1)</p></td>
+<td><p>The relation between wavelengths and pixels</p></td>
+</tr>
+<tr class="row-even"><td><p>SIRSpectralPSFModel (Not part of Q1)</p></td>
+<td><p>The description of the 2D spectrogram width</p></td>
+</tr>
+<tr class="row-odd"><td><p>SIRRelativeFluxScaling (Not part of Q1)</p></td>
+<td><p>The description of the large-scale spatial transmission variations</p></td>
+</tr>
+<tr class="row-even"><td><p>SIRabsFluxCalibratiion (Not part of Q1)</p></td>
+<td><p>The sensitivity functions</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="sir-scientific-data-products">
+<h3>SIR Scientific Data Products<a class="headerlink" href="#sir-scientific-data-products" title="Permalink to this heading">¶</a></h3>
+<p>The <strong>SIR Scientific Data Products</strong> are the outputs of the <strong>SIR Science Pipelines</strong> runs.</p>
+<dl class="simple">
+<dt>SIR has 2 main scientific IAL pipelines that run at different levels of granularity.:</dt><dd><ul class="simple">
+<li><p>the <strong>SpectraExtraction Pipeline</strong>, which runs on an Observation bases. It starts from a LE1 frames and ends producing 1D calibrated spectra (SIRExtractedSpectraCollection - not distributed in Q1).</p></li>
+<li><p>the <strong>SpectraCombination Pipeline</strong>, which runs on a MER tile bases. Starting from the SIRExtractedSpectraCollection, it stacks single dither spectra producing 1D <a class="reference internal" href="dpcards/sir_combinedspectra.html#sircombinedspectra"><span class="std std-ref">Combined Spectra</span></a>.</p></li>
+</ul>
+</dd>
+</dl>
+<p>Both the 2 pipelines run on data coming from wide fields (composed by 4 dithers) and deep fields (composed by 60 dithers).</p>
+<p>For each dither the <strong>SpectraExtraction Pipeline</strong> produces:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>1 <a class="reference internal" href="dpcards/sir_scienceframe.html#sirscienceframe"><span class="std std-ref">background subtracted</span></a> frame;</p></li>
+<li><p>16 : SIRLocationTable (not part of Q1)  (1 for each detector): these products contain information about location and geometry of the spectra within the frame;</p></li>
+<li><p>1 : SIRLE3LocationTable (not part of Q1): short version of the LocationTable designed for the SAS;</p></li>
+<li><p>16 : SIRExtractedSpectraCollection (not part of Q1) (1 for each LocationTable): these products contain spectra wavelength and fluxes calibrated.</p></li>
+</ul>
+</div></blockquote>
+<p>For each MER tile the <strong>SpectraCombination Pipeline</strong> produces 1 <a class="reference internal" href="dpcards/sir_combinedspectra.html#sircombinedspectra"><span class="std std-ref">Combined Spectra Collection</span></a>.</p>
+<p>The Processing Elements directly involved in the production of these produces are the following.</p>
+<section id="spectra-location-processing-element">
+<h4>Spectra Location Processing Element<a class="headerlink" href="#spectra-location-processing-element" title="Permalink to this heading">¶</a></h4>
+<p>The Spectra Location PE uses preprocessed frames and geometrical models to produce both the SIRLocationTable and the LE3 LocationTable SIRLE3LocationTable&gt;</p>
+<figure class="align-default" id="id2">
+<span id="sir-spectralocationpe"></span><img alt="../_images/SIR_SpectraLocationPE.png" src="../_images/SIR_SpectraLocationPE.png" />
+<figcaption>
+<p><span class="caption-number">Fig. 24 </span><span class="caption-text">: The Spectra Location processing element description</span><a class="headerlink" href="#id2" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+</section>
+<section id="background-subtraction-processing-element">
+<h4>Background Subtraction Processing Element<a class="headerlink" href="#background-subtraction-processing-element" title="Permalink to this heading">¶</a></h4>
+<p>The BackgroundSubtraction PE produces <a class="reference internal" href="dpcards/sir_scienceframe.html#sirscienceframe"><span class="std std-ref">background subtracted frames</span></a> using preprocessed frames. Input Location Tables are used to mask out spectra signals.</p>
+<figure class="align-default" id="id3">
+<span id="sir-backgroundsubtractionpe"></span><img alt="../_images/SIR_BackgroundSubtractionPE.png" src="../_images/SIR_BackgroundSubtractionPE.png" />
+<figcaption>
+<p><span class="caption-number">Fig. 25 </span><span class="caption-text">: The Background Subtraction processing element description</span><a class="headerlink" href="#id3" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+</section>
+<section id="d-extraction-relative-and-absolute-flux-calibrations-processing-elements">
+<h4>1D Extraction, Relative and Absolute flux calibrations Processing Elements<a class="headerlink" href="#d-extraction-relative-and-absolute-flux-calibrations-processing-elements" title="Permalink to this heading">¶</a></h4>
+<p>The 1D Extraction, the Relative and the Absolute flux calibrations PEs running in sequence produce the final SIRExtractedSpectraCollection ready to be combined <a class="footnote-reference brackets" href="#f1" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a>.</p>
+<figure class="align-default" id="id4">
+<span id="sir-spectraextractionpe"></span><img alt="../_images/SIR_SpectraExtractionPE.png" src="../_images/SIR_SpectraExtractionPE.png" />
+<figcaption>
+<p><span class="caption-number">Fig. 26 </span><span class="caption-text">: The 1D Extraction processing element description</span><a class="headerlink" href="#id4" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<figure class="align-default" id="id5">
+<span id="sir-relfluxpe"></span><img alt="../_images/SIR_RLXFluxPE.png" src="../_images/SIR_RLXFluxPE.png" />
+<figcaption>
+<p><span class="caption-number">Fig. 27 </span><span class="caption-text">: The Relative Flux Calibration processing element description</span><a class="headerlink" href="#id5" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<figure class="align-default" id="id6">
+<span id="sir-absfluxpe"></span><img alt="../_images/SIR_ABSFluxPE.png" src="../_images/SIR_ABSFluxPE.png" />
+<figcaption>
+<p><span class="caption-number">Fig. 28 </span><span class="caption-text">: The Absolute Flux Calibration processing element description</span><a class="headerlink" href="#id6" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<aside class="footnote-list brackets">
+<aside class="footnote brackets" id="f1" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">1</a><span class="fn-bracket">]</span></span>
+<p>The Spectra Decontamination PE is not explicitly mentioned here because its products are not stored in the archive, but decontaminated spectrograms are the input of the chain described above.</p>
+</aside>
+</aside>
+</section>
+<section id="spectra-combination-processing-element">
+<h4>Spectra Combination Processing Element<a class="headerlink" href="#spectra-combination-processing-element" title="Permalink to this heading">¶</a></h4>
+<p>Once the Extracted Spectra from all dithers covering a MER tile have been produced, the <strong>SpectraCombination Pipeline</strong> runs producing 1 <a class="reference internal" href="dpcards/sir_combinedspectra.html#sircombinedspectra"><span class="std std-ref">Combined Spectra Collection</span></a>.</p>
+<figure class="align-default" id="id7">
+<span id="sir-spectracombinationpe"></span><img alt="../_images/SIR_SpectraCombinationPE.png" src="../_images/SIR_SpectraCombinationPE.png" />
+<figcaption>
+<p><span class="caption-number">Fig. 29 </span><span class="caption-text">: The Spectra Combination processing element description</span><a class="headerlink" href="#id7" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+</section>
+<section id="sir-scientific-data-products-summary">
+<h4>SIR Scientific Data Products summary<a class="headerlink" href="#sir-scientific-data-products-summary" title="Permalink to this heading">¶</a></h4>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Dpd Data Product</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>SIRLocationTable (Not part of Q1)</p></td>
+<td><p>The Location Table used by the SIR-PEs</p></td>
+</tr>
+<tr class="row-odd"><td><p>SIRLE3LocationTable (Not part of Q1)</p></td>
+<td><p>The SAS Location Table</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="dpcards/sir_scienceframe.html#sirscienceframe"><span class="std std-ref">DpdSirScienceFrame</span></a></p></td>
+<td><p>The background subtracted frames</p></td>
+</tr>
+<tr class="row-odd"><td><p>SIRExtractedSpectraCollection (Not part of Q1)</p></td>
+<td><p>The (single dither) extracted spectra</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="dpcards/sir_combinedspectra.html#sircombinedspectra"><span class="std std-ref">DpdSirCombinedSpectra</span></a></p></td>
+<td><p>The (all dithers) combined spectra</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="sir-configuration-set">
+<h3>SIR Configuration Set<a class="headerlink" href="#sir-configuration-set" title="Permalink to this heading">¶</a></h3>
+<p>This special Data Product (SIRConfigurationSet, not part of Q1) is used to collect all the configuration parameters used to run the pipelines.
+It is manually produced and uploaded to the archive.</p>
+</section>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Introduction</a><ul>
+<li><a class="reference internal" href="#list-of-sir-data-products">List of SIR Data Products</a><ul>
+<li><a class="reference internal" href="#sir-calibration-data-products">SIR Calibration Data Products</a><ul>
+<li><a class="reference internal" href="#sir-calibration-data-products-summary">SIR Calibration Data Products Summary</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#sir-scientific-data-products">SIR Scientific Data Products</a><ul>
+<li><a class="reference internal" href="#spectra-location-processing-element">Spectra Location Processing Element</a></li>
+<li><a class="reference internal" href="#background-subtraction-processing-element">Background Subtraction Processing Element</a></li>
+<li><a class="reference internal" href="#d-extraction-relative-and-absolute-flux-calibrations-processing-elements">1D Extraction, Relative and Absolute flux calibrations Processing Elements</a></li>
+<li><a class="reference internal" href="#spectra-combination-processing-element">Spectra Combination Processing Element</a></li>
+<li><a class="reference internal" href="#sir-scientific-data-products-summary">SIR Scientific Data Products summary</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#sir-configuration-set">SIR Configuration Set</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="sirindex.html"
+                          title="previous chapter">SIR Data Products</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="dpcards/sir_scienceframe.html"
+                          title="next chapter">Science Frame Product</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../_sources/sirdpd/sirintro.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="dpcards/sir_scienceframe.html" title="Science Frame Product"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="sirindex.html" title="SIR Data Products"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="sirindex.html" >SIR Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Introduction</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

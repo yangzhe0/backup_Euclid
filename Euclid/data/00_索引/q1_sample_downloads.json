@@ -1,0 +1,317 @@
+[
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/MER/102018211/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE102018211-ACBD03_20241018T142710.276838Z_00.00.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\MER_VIS_science_mosaic\\MER__102018211__VIS__EUC_MER_BGSUB-MOSAIC-VIS_TILE102018211-ACBD03_20241018T142710.276838Z_00.00.fits",
+    "bytes": 1474565760,
+    "sha256": "463dcee21101683eb4d191183bdef7a106bd3e17d88a809255b39bc4864f88d1",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:11:30+0800",
+    "label": "MER_VIS_science_mosaic"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/MER/102018211/VIS/EUC_MER_CATALOG-PSF-VIS_TILE102018211-55C665_20241018T204235.689380Z_00.00.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\MER_VIS_PSF_catalog\\MER__102018211__VIS__EUC_MER_CATALOG-PSF-VIS_TILE102018211-55C665_20241018T204235.689380Z_00.00.fits",
+    "bytes": 5924160,
+    "sha256": "92737be056d0901a805bfa7f79e44e11909396e6c891bc3d06cf5d22aa0aef48",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:11:31+0800",
+    "label": "MER_VIS_PSF_catalog"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/MER/102018211/NISP/EUC_MER_CATALOG-PSF-NIR-J_TILE102018211-495237_20241018T204220.984734Z_00.00.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\MER_NISP_J_PSF_catalog\\MER__102018211__NISP__EUC_MER_CATALOG-PSF-NIR-J_TILE102018211-495237_20241018T204220.984734Z_00.00.fits",
+    "bytes": 5417280,
+    "sha256": "d93dd27df71e4d2c94cc2e055bde1cf11cd67034624ea81e00f88b162ff08cf3",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:11:32+0800",
+    "label": "MER_NISP_J_PSF_catalog"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/NIR/2681/EUC_NIR_W-CAL-IMAGE-BKG_H-2681-0_20240930T175032.222263Z.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\NIR_calibrated_H_image\\NIR__2681__EUC_NIR_W-CAL-IMAGE-BKG_H-2681-0_20240930T175032.222263Z.fits",
+    "bytes": 799266240,
+    "sha256": "6129e06a41e91f3fa68fab3c4870cca18291125097d0bf68f012c179d33e05a7",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:11:33+0800",
+    "label": "NIR_calibrated_H_image"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/SIR/2681/EUC_SIR_W-SCIFRM_BKGSUB_2681_11829_0_RGS000_0_2024-10-31T17:36:31.833383Z.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\SIR_calibrated_2D_spectrum\\SIR__2681__EUC_SIR_W-SCIFRM_BKGSUB_2681_11829_0_RGS000_0_2024-10-31T17_36_31.833383Z.fits",
+    "bytes": 799266240,
+    "sha256": "d501665a148569ae635ea2dc0f9ae6d85bb7250fd44577356d02b2c1ea342526",
+    "status": "downloaded",
+    "retrieved_at": "2026-07-24T23:12:03+0800",
+    "label": "SIR_calibrated_2D_spectrum"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/RAW/2681/EUC_LE1_NISP-02681-1-D_20240717T160629.000000Z_01_01_01.00.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\RAW_NISP_frame\\RAW__2681__EUC_LE1_NISP-02681-1-D_20240717T160629.000000Z_01_01_01.00.fits",
+    "bytes": 201470400,
+    "sha256": "b82fa1b4586ee271eef6e18b3c69d67f12814d30bf1d29c1df703e771b406f55",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:03+0800",
+    "label": "RAW_NISP_frame"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/VIS/2681/EUC_VIS_GRD-PSF-000-000000-0000000__20240322T192915.424564Z.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\VIS_PSF_model\\VIS__2681__EUC_VIS_GRD-PSF-000-000000-0000000__20240322T192915.424564Z.fits",
+    "bytes": 21153600,
+    "sha256": "33c09b346816c9df3906e72a6bda5241ca6825e67f7b55bd4a00ac5c350c534c",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:03+0800",
+    "label": "VIS_PSF_model"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/VMPZ/VMPZ_HEALPIX_DEPTH_MAP/102018211/EUC_LE3_VMPZ-ID_HPDEPTHMAP-102018211_20241120T173733.835452Z_0.11.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\VMPZ_depth_map\\VMPZ__VMPZ_HEALPIX_DEPTH_MAP__102018211__EUC_LE3_VMPZ-ID_HPDEPTHMAP-102018211_20241120T173733.835452Z_0.11.fits",
+    "bytes": 236160,
+    "sha256": "02f096010b047bcadd4cd379f49c3d3e2cd928dece949bf74e229f6a90b449a9",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:03+0800",
+    "label": "VMPZ_depth_map"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/MER_FINAL_CATALOG/102018211/EUC_MER_FINAL-CAT_TILE102018211-CC66F6_20241018T214045.289017Z_00.00.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_MER_FINAL_CATALOG\\catalogs__MER_FINAL_CATALOG__102018211__EUC_MER_FINAL-CAT_TILE102018211-CC66F6_20241018T214045.289017Z_00.00.fits",
+    "bytes": 1002240,
+    "sha256": "56593180cb28d502d21799a35b73ace4cd6cef3630efedf09c87c711cbd19ed0",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:04+0800",
+    "label": "catalog_MER_FINAL_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/MER_FINAL_CATALOG/102018211/EUC_MER_FINAL-CUTOUTS-CAT_TILE102018211-5D3C98_20241018T205138.115943Z_00.00.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_MER_FINAL_CATALOG\\catalogs__MER_FINAL_CATALOG__102018211__EUC_MER_FINAL-CUTOUTS-CAT_TILE102018211-5D3C98_20241018T205138.115943Z_00.00.fits",
+    "bytes": 103680,
+    "sha256": "ae293a8c3a467ae7e0944f9e20b828b5d8315d2c9fb1abba41195b6b9f7cfa6b",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:04+0800",
+    "label": "catalog_MER_FINAL_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/MER_FINAL_CATALOG/102018211/EUC_MER_FINAL-MORPH-CAT_TILE102018211-6BBC77_20241018T214045.022142Z_00.00.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_MER_FINAL_CATALOG\\catalogs__MER_FINAL_CATALOG__102018211__EUC_MER_FINAL-MORPH-CAT_TILE102018211-6BBC77_20241018T214045.022142Z_00.00.fits",
+    "bytes": 230400,
+    "sha256": "171c935fbc5f655216645865c7aa8a190e4bf862795bb3ba30e713338fe78b31",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:04+0800",
+    "label": "catalog_MER_FINAL_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-H-0_20240930T180213.881297Z.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_NIR_CAL_CATALOG\\catalogs__NIR_CAL_CATALOG__2681__EUC_NIR_W-CALIB-CAT_2681-H-0_20240930T180213.881297Z.fits",
+    "bytes": 9316800,
+    "sha256": "dcff894b913c740631206aedc4c4c0c2d9da3d2fd1c1caab65bb7ed0659df7c9",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:05+0800",
+    "label": "catalog_NIR_CAL_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-H-1_20240930T180203.110884Z.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_NIR_CAL_CATALOG\\catalogs__NIR_CAL_CATALOG__2681__EUC_NIR_W-CALIB-CAT_2681-H-1_20240930T180203.110884Z.fits",
+    "bytes": 9282240,
+    "sha256": "ad773102173fcdca13d09b7f5812cddbe1fad70f6c10c22b12915904fb0144d4",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:05+0800",
+    "label": "catalog_NIR_CAL_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-H-2_20240930T180206.972045Z.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_NIR_CAL_CATALOG\\catalogs__NIR_CAL_CATALOG__2681__EUC_NIR_W-CALIB-CAT_2681-H-2_20240930T180206.972045Z.fits",
+    "bytes": 8671680,
+    "sha256": "2f96b1d4b2de15d75f063366c73bac3764567fe7b8898efaecf08d41634a9ef6",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:05+0800",
+    "label": "catalog_NIR_CAL_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-H-3_20240930T180210.665209Z.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_NIR_CAL_CATALOG\\catalogs__NIR_CAL_CATALOG__2681__EUC_NIR_W-CALIB-CAT_2681-H-3_20240930T180210.665209Z.fits",
+    "bytes": 8660160,
+    "sha256": "c78202a0757ee40cc2a534ac95cba3b22cda52786943ee7980e066d5960ef64e",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:05+0800",
+    "label": "catalog_NIR_CAL_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-J-0_20240930T190110.008182Z.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_NIR_CAL_CATALOG\\catalogs__NIR_CAL_CATALOG__2681__EUC_NIR_W-CALIB-CAT_2681-J-0_20240930T190110.008182Z.fits",
+    "bytes": 8447040,
+    "sha256": "506cdfdbc6c9d512bf46741ccaba6a3dedf920d75cf7e001d2b67775969277de",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:05+0800",
+    "label": "catalog_NIR_CAL_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-J-1_20240930T190115.774676Z.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_NIR_CAL_CATALOG\\catalogs__NIR_CAL_CATALOG__2681__EUC_NIR_W-CALIB-CAT_2681-J-1_20240930T190115.774676Z.fits",
+    "bytes": 8435520,
+    "sha256": "eaa882fc1b6d14dd4794691ddec8eaa7531dd74bf4c647e60e9cf3d6c3a06c46",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:06+0800",
+    "label": "catalog_NIR_CAL_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-J-2_20240930T190118.777849Z.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_NIR_CAL_CATALOG\\catalogs__NIR_CAL_CATALOG__2681__EUC_NIR_W-CALIB-CAT_2681-J-2_20240930T190118.777849Z.fits",
+    "bytes": 8447040,
+    "sha256": "dd6bfd6c759256222dd8fd905f578a05cba25d5df57eb1f811bd8bfd918ea8bf",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:06+0800",
+    "label": "catalog_NIR_CAL_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-J-3_20240930T190112.748417Z.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_NIR_CAL_CATALOG\\catalogs__NIR_CAL_CATALOG__2681__EUC_NIR_W-CALIB-CAT_2681-J-3_20240930T190112.748417Z.fits",
+    "bytes": 8441280,
+    "sha256": "4429dff16b4d0a921110de37be29e66015e79c3edff88162f4b685d76ec42038",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:06+0800",
+    "label": "catalog_NIR_CAL_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-Y-0_20240930T184645.788411Z.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_NIR_CAL_CATALOG\\catalogs__NIR_CAL_CATALOG__2681__EUC_NIR_W-CALIB-CAT_2681-Y-0_20240930T184645.788411Z.fits",
+    "bytes": 7070400,
+    "sha256": "b29471e9d79d1039b5dec77678e00b3a153f3764fef06043c0ec9785ab9bef0b",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:06+0800",
+    "label": "catalog_NIR_CAL_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-Y-1_20240930T184643.777645Z.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_NIR_CAL_CATALOG\\catalogs__NIR_CAL_CATALOG__2681__EUC_NIR_W-CALIB-CAT_2681-Y-1_20240930T184643.777645Z.fits",
+    "bytes": 5976000,
+    "sha256": "d8898c81cbaff33e79458532067670253b7f2b1034cea270edb8814ce99307ed",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:06+0800",
+    "label": "catalog_NIR_CAL_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-Y-2_20240930T184647.848291Z.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_NIR_CAL_CATALOG\\catalogs__NIR_CAL_CATALOG__2681__EUC_NIR_W-CALIB-CAT_2681-Y-2_20240930T184647.848291Z.fits",
+    "bytes": 5627520,
+    "sha256": "182ddacec02dff56e8f49ed174c20e5d56f4c5cb31be48f5d40f7784f69b5cec",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:07+0800",
+    "label": "catalog_NIR_CAL_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/NIR_CAL_CATALOG/2681/EUC_NIR_W-CALIB-CAT_2681-Y-3_20240930T184641.209495Z.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_NIR_CAL_CATALOG\\catalogs__NIR_CAL_CATALOG__2681__EUC_NIR_W-CALIB-CAT_2681-Y-3_20240930T184641.209495Z.fits",
+    "bytes": 7099200,
+    "sha256": "151d65899798b5e0e466ad459c205ddee9eed35d509b590c54986c52dc608253",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:07+0800",
+    "label": "catalog_NIR_CAL_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/PHZ_PF_OUTPUT_CATALOG/102018212/EUC_PHZ_GALAXYSED__20241120T170955.183337Z_00.00.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_PHZ_PF_OUTPUT_CATALOG\\catalogs__PHZ_PF_OUTPUT_CATALOG__102018212__EUC_PHZ_GALAXYSED__20241120T170955.183337Z_00.00.fits",
+    "bytes": 22821120,
+    "sha256": "74045e84d78080d82ddfee1d347c7f8a7705dd21cf3a083335873b7bdddf4999",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:07+0800",
+    "label": "catalog_PHZ_PF_OUTPUT_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/PHZ_PF_OUTPUT_CATALOG/102018212/EUC_PHZ_STARSED__20241120T170949.152529Z_00.00.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_PHZ_PF_OUTPUT_CATALOG\\catalogs__PHZ_PF_OUTPUT_CATALOG__102018212__EUC_PHZ_STARSED__20241120T170949.152529Z_00.00.fits",
+    "bytes": 22821120,
+    "sha256": "7e8c5800fa4e589890062f02bec3a03133a995d9b8d338578b31b73031de94f8",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:07+0800",
+    "label": "catalog_PHZ_PF_OUTPUT_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/PHZ_PF_OUTPUT_FOR_L3/102018212/EUC_PHZ_CLASSCAT__20241119T224501.397412Z_00.00.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_PHZ_PF_OUTPUT_FOR_L3\\catalogs__PHZ_PF_OUTPUT_FOR_L3__102018212__EUC_PHZ_CLASSCAT__20241119T224501.397412Z_00.00.fits",
+    "bytes": 5616000,
+    "sha256": "588bc08fe5da81766c821ea9b861ad29c6a2f885cbbcb4e717749dd2c3214f33",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:07+0800",
+    "label": "catalog_PHZ_PF_OUTPUT_FOR_L3"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/PHZ_PF_OUTPUT_FOR_L3/102018212/EUC_PHZ_PHYSPARAMNIR__20241119T224630.523885Z_00.00.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_PHZ_PF_OUTPUT_FOR_L3\\catalogs__PHZ_PF_OUTPUT_FOR_L3__102018212__EUC_PHZ_PHYSPARAMNIR__20241119T224630.523885Z_00.00.fits",
+    "bytes": 61721280,
+    "sha256": "f4372c0dfc79c7324e9673cb2a100a3ef46e7ec14e0a96dc2df95e259dda0eb6",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:08+0800",
+    "label": "catalog_PHZ_PF_OUTPUT_FOR_L3"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/PHZ_PF_OUTPUT_FOR_L3/102018212/EUC_PHZ_PHYSPARAMQSO__20241119T224626.638295Z_00.00.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_PHZ_PF_OUTPUT_FOR_L3\\catalogs__PHZ_PF_OUTPUT_FOR_L3__102018212__EUC_PHZ_PHYSPARAMQSO__20241119T224626.638295Z_00.00.fits",
+    "bytes": 6825600,
+    "sha256": "e4e0e2182525b4106e0b43d3a8404f355d6898d8570efc34bf3ff263ce7015b2",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:08+0800",
+    "label": "catalog_PHZ_PF_OUTPUT_FOR_L3"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/PHZ_PF_OUTPUT_FOR_L3/102018212/EUC_PHZ_PHYSPARAM__20241119T224622.918962Z_00.00.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_PHZ_PF_OUTPUT_FOR_L3\\catalogs__PHZ_PF_OUTPUT_FOR_L3__102018212__EUC_PHZ_PHYSPARAM__20241119T224622.918962Z_00.00.fits",
+    "bytes": 34453440,
+    "sha256": "ad20a1c62e908b4fef92428ef3297360b62d8481205eb218e2b11f983d75651d",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:08+0800",
+    "label": "catalog_PHZ_PF_OUTPUT_FOR_L3"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/PHZ_PF_OUTPUT_FOR_L3/102018212/EUC_PHZ_STARCLASS__20241119T224633.106531Z_00.00.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_PHZ_PF_OUTPUT_FOR_L3\\catalogs__PHZ_PF_OUTPUT_FOR_L3__102018212__EUC_PHZ_STARCLASS__20241119T224633.106531Z_00.00.fits",
+    "bytes": 2145600,
+    "sha256": "9b29dd6cb18ace5257ed3c47bd519abd09ccd98c1e715d559cb946cf4b6d31fd",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:08+0800",
+    "label": "catalog_PHZ_PF_OUTPUT_FOR_L3"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/SPE_PF_OUTPUT_CATALOG/102018212/EUC_SPE_WIDE-CAT-LIN-102018212_N_20241107T124503.510030Z_00.00.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_SPE_PF_OUTPUT_CATALOG\\catalogs__SPE_PF_OUTPUT_CATALOG__102018212__EUC_SPE_WIDE-CAT-LIN-102018212_N_20241107T124503.510030Z_00.00.fits",
+    "bytes": 34433280,
+    "sha256": "e82f94f00b9f1a1c4415eb5ea4a602915f5122b6b6ec17f20d9e1f285faa4a02",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:09+0800",
+    "label": "catalog_SPE_PF_OUTPUT_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/SPE_PF_OUTPUT_CATALOG/102018212/EUC_SPE_WIDE-CAT-MOD-102018212_N_20241107T124508.423582Z_00.00.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_SPE_PF_OUTPUT_CATALOG\\catalogs__SPE_PF_OUTPUT_CATALOG__102018212__EUC_SPE_WIDE-CAT-MOD-102018212_N_20241107T124508.423582Z_00.00.fits",
+    "bytes": 30913920,
+    "sha256": "c3014dbcf8bf36f69de0e41413ba6bdc3a8c18b8a57f7da256b147c676c4d4bb",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:09+0800",
+    "label": "catalog_SPE_PF_OUTPUT_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/SPE_PF_OUTPUT_CATALOG/102018212/EUC_SPE_WIDE-CAT-Z-102018212_N_20241107T124458.855551Z_00.00.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_SPE_PF_OUTPUT_CATALOG\\catalogs__SPE_PF_OUTPUT_CATALOG__102018212__EUC_SPE_WIDE-CAT-Z-102018212_N_20241107T124458.855551Z_00.00.fits",
+    "bytes": 21024000,
+    "sha256": "5f353eaecc67b3d027821a48aff16253fd986225da8a727cfc0a63e61f83bee4",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:09+0800",
+    "label": "catalog_SPE_PF_OUTPUT_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/VIS_CAL_CATALOG/2681/EUC_VIS_SWL-CAT-002681-00-2-0000000__20241017T043450.003945Z.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_VIS_CAL_CATALOG\\catalogs__VIS_CAL_CATALOG__2681__EUC_VIS_SWL-CAT-002681-00-2-0000000__20241017T043450.003945Z.fits",
+    "bytes": 100140480,
+    "sha256": "1c8c2a75bfe79b12013ded902451357921e837202db1785f5aea1d4857b776b6",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:10+0800",
+    "label": "catalog_VIS_CAL_CATALOG"
+  },
+  {
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/euclid/q1/catalogs/VIS_CAL_CATALOG/2681/EUC_VIS_SWL-CAT-002681-01-2-0000000__20241017T043449.851087Z.fits",
+    "local_path": "data\\09_样例数据\\Q1_representative\\catalog_VIS_CAL_CATALOG\\catalogs__VIS_CAL_CATALOG__2681__EUC_VIS_SWL-CAT-002681-01-2-0000000__20241017T043449.851087Z.fits",
+    "bytes": 101252160,
+    "sha256": "c4f96ab739776de7fb46736eb24d3726b2d3bf37ae3dfb057551750e9d4ab694",
+    "status": "already_present",
+    "retrieved_at": "2026-07-24T23:12:10+0800",
+    "label": "catalog_VIS_CAL_CATALOG"
+  }
+]

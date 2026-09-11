@@ -1,0 +1,141 @@
+Source URL: https://euclid.esac.esa.int/dr/q1/dpdd/nirdpd/nirintro.html
+Title: Introduction — EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+
+Introduction — EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+Navigation
+index
+next
+|
+previous
+|
+EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+»
+NIR Data Products
+»
+Introduction
+Introduction
+¶
+The NIR
+Processing Function
+is in charge of reducing all the NISP imaging data of the Euclid wide survey, analysing the NISP data of the Euclid deep survey, and pre-reducing the NISP spectral data in common with the SIR
+Processing Function
+.
+It is also in change to manage some calibration observations to create a set of Calibration Data Products that have to be used on Euclid wide survey data processing.
+The goal of this section is to describe NIR PF Data Products to allow other PFs to designe their interfaces with NIR.
+A description of the NIR PF can be found on the NIR Software Description Document (SDD, EUCL-OTS-DDD-8-004), which is in turn based on the NIR Requirements Specifications Document (RSD, EUCL-OAR-RS-8-001).
+List of NIR Data Products
+¶
+It is possible to identify three NIR Data Products types:
+The
+NIR Output Data Products
+as result of the pipeline execution on standard pointings
+The
+NIR Calibration Data Products
+produced by dedicated pipelines and used by other pipelines to calibrate data
+The
+NIR Internal Data Products
+used for internal/technical purpose
+NIR Output Data Products
+¶
+During the operational phase
+Data Product
+Ddp Name
+Description
+NIR Calibrated Frame
+DpdNirCalibratedFrame
+Single frame astrometically and photometrically calibrated
+NIR Calibrated Frame Catalog
+DpdNirCalibratedFrameCatalog
+Catalog extracted from single pointing
+Not distributed in Q1
+DpdNirStackedFrame
+Stacked image
+Not distributed in Q1
+DpdNirStackedFrameCatalog
+Catalog extracted from stacked image
+NIR Calibration Data Products
+¶
+The NIR Data Model contains a list of
+NIR Calibration Data Products
+(mainly) used as input for other pipelines to calibrate/correct for specific features.
+Those Dpds are produced from dedicated observations with pipelines ad-hoc.
+A special Data Product is defined for pipelines configuration
+NIRConfigurationSet
+. It is manually
+produced and uploaded to te archive.
+Here the full list of NIR Calibration Dpds
+Data Product
+Dpd Name
+Not distributed in Q1
+DpdNirBadPixelFlavorMask
+Not distributed in Q1
+DpdNirBadPixelMask
+Not distributed in Q1
+DpdNirMasterDarkFrame
+Not distributed in Q1
+DpdNirMasterFlatFrame
+Not distributed in Q1
+DpdNirLargeFlatFrame
+Not distributed in Q1
+DpdNirGeometricDistortions
+Not distributed in Q1
+DpdNirRelPhotoDetCalibration
+Not distributed in Q1
+DpdNirRelPhotoExpCalibration
+Not distributed in Q1
+DpdNirRelPhotoFieldCalibration
+Not distributed in Q1
+DpdNirAbsPhotoCalibration
+Not distributed in Q1
+DpdNirNonlinearityMask
+Not distributed in Q1
+DpdNirPersistenceMask
+Not distributed in Q1
+DpdNirPersistenceModel
+Not distributed in Q1
+DpdNirGenericCalibration
+Not distributed in Q1
+DpdNirDetectorBaseline
+NIR Pipeline
+¶
+Fig. 12
+NIR PF Common pre-processing
+¶
+Fig. 13
+NIR PF dither calibration
+¶
+Fig. 14
+NIR PF stacking and catalogue extraction
+¶
+Table of Contents
+Introduction
+List of NIR Data Products
+NIR Output Data Products
+NIR Calibration Data Products
+NIR Pipeline
+Previous topic
+NIR Data Products
+Next topic
+NIR Calibrated Frame
+This Page
+Show Source
+Quick search
+Navigation
+index
+next
+|
+previous
+|
+EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+»
+NIR Data Products
+»
+Introduction
+© Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+Created using
+Sphinx
+5.3.0.

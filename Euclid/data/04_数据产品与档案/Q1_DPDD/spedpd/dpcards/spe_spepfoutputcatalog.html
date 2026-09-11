@@ -1,0 +1,2168 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>SPE PF output catalog product &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/classic.css" />
+    
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/sphinx_highlight.js"></script>
+    
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="SHE Data Products" href="../../shedpd/sheindex.html" />
+    <link rel="prev" title="Introduction" href="../speintro.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="../../shedpd/sheindex.html" title="SHE Data Products"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="../speintro.html" title="Introduction"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../speindex.html" accesskey="U">SPE Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">SPE PF output catalog product</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="spe-pf-output-catalog-product">
+<span id="spepfoutputcatalog"></span><h1>SPE PF output catalog product<a class="headerlink" href="#spe-pf-output-catalog-product" title="Permalink to this heading">¶</a></h1>
+<section id="data-product-name">
+<h2>Data product name<a class="headerlink" href="#data-product-name" title="Permalink to this heading">¶</a></h2>
+<p>DpdSpePfOutputCatalog</p>
+</section>
+<section id="data-product-custodian">
+<h2>Data product custodian<a class="headerlink" href="#data-product-custodian" title="Permalink to this heading">¶</a></h2>
+<p>SPE</p>
+</section>
+<section id="name-of-the-schema-file">
+<h2>Name of the Schema file<a class="headerlink" href="#name-of-the-schema-file" title="Permalink to this heading">¶</a></h2>
+<a href="https://gitlab.euclid-sgs.uk/ST-DM/ST_DataModel/-/blob/10.0.4/ST_DM_Schema/auxdir/ST_DM_Schema/dpd/spe/euc-spe-SpePfOutputCatalog.xsd" target="_blank">euc-spe-SpePfOutputCatalog.xsd</a></section>
+<section id="processing-element-s-creating-using-the-data-product">
+<h2>Processing Element(s) creating/using the data product<a class="headerlink" href="#processing-element-s-creating-using-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>Creators:</p>
+<ul class="simple">
+<li><p>This product is created by the <em>SPE merge</em> processing element of the SPE PF</p></li>
+</ul>
+<p>which merges the outputs of the <em>SPE process spectra</em> and <em>SPE feature
+measurements</em> processing elements.</p>
+</section>
+<section id="processing-function-using-the-data-product">
+<h2>Processing function using the data product<a class="headerlink" href="#processing-function-using-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>LE3 PF is using SPE PF output product.</p>
+</section>
+<section id="data-product-elements">
+<h2>Data product elements<a class="headerlink" href="#data-product-elements" title="Permalink to this heading">¶</a></h2>
+<dl class="field-list simple">
+<dt class="field-odd">Header<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type sys:genericHeader</p>
+</dd>
+<dt class="field-even">Data<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type spe:spePfOutputCatalog</p>
+</dd>
+<dt class="field-odd">QualityFlags<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type dqc:sqfPlaceHolder</p>
+</dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type ppr:genericKeyValueParameters</p>
+</dd>
+</dl>
+</section>
+<section id="detailed-description-of-the-data-product">
+<h2>Detailed description of the data product<a class="headerlink" href="#detailed-description-of-the-data-product" title="Permalink to this heading">¶</a></h2>
+<dl class="simple">
+<dt>The information carried by this product are split in 4 FITS files:</dt><dd><ul class="simple">
+<li><p>The <a class="reference internal" href="#spectrozcatalog"><span class="std std-ref">Redshift catalog</span></a></p></li>
+<li><p>The <span class="xref std std-ref">PDF catalog</span></p></li>
+<li><p>The <a class="reference internal" href="#spectrolinefeaturescatalog"><span class="std std-ref">Lines catalog</span></a></p></li>
+<li><p>The <a class="reference internal" href="#spectromodelscatalog"><span class="std std-ref">Models catalog</span></a></p></li>
+</ul>
+</dd>
+</dl>
+<p>They are described in details bellow:</p>
+<section id="redshift-catalog">
+<span id="spectrozcatalog"></span><h3>Redshift catalog<a class="headerlink" href="#redshift-catalog" title="Permalink to this heading">¶</a></h3>
+<p>This part of the product is a FITS file with 5 binary table extension HDUs.</p>
+<p>For each spectrum the first extension (HDU#1) contains several quality flags.
+For processed spectra, the second extension (HDU#2) contains the classification
+information. Other extensions contain up to 5 redshift candidates for galaxy (HDU#3),
+1 relative velocity candidate for star (HDU#4) and up to 5 redshift
+candidates for QSO (HDU#5).</p>
+<p>Name of file:
+<code class="docutils literal notranslate"><span class="pre">EUC_SPE_WIDE-CAT-Z-[TILE_ID]_[INSTANCE_ID]_[YYYYMMDDThhmmss.s]Z_[VERSION].fits</span></code></p>
+<p>Structure of file:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>QUALITY</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="7"><p>Keywords</p></td>
+<td><p>XTENSION</p></td>
+<td><p>shall contain BINTABLE</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>EXTNAME</p></td>
+<td><p>name of extension</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>BITPIX</p></td>
+<td><p>shall contain 8</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td><p>shall contain 2</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS1</p></td>
+<td><p>number of 8-bit bytes in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS2</p></td>
+<td><p>number of rows</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFIELDS</p></td>
+<td><p>number of fields in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="5"><p><strong>HDU</strong> <em>QUALITY</em>: 25 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="25"><p>Columns</p></td>
+<td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_ERROR_FLAG</p></td>
+<td><p>Processing error flag</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_WARNING_FLAG</p></td>
+<td><p>Processing warning flag</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_CONTEXT_ERROR_FLAG</p></td>
+<td><p>Context error flag</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_CLASS_ERROR_FLAG</p></td>
+<td><p>Classification error flag</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_STAR_ERROR_FLAG</p></td>
+<td><p>Star solver error flag</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_GAL_ERROR_FLAG</p></td>
+<td><p>Galaxy solver error flag</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_QSO_ERROR_FLAG</p></td>
+<td><p>QSO solver error flag</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_CONTEXT_WARNING_FLAG</p></td>
+<td><p>Context warning flag</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_CLASS_WARNING_FLAG</p></td>
+<td><p>Classification warning flag</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_STAR_WARNING_FLAG</p></td>
+<td><p>Star solver warning flag</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_GAL_WARNING_FLAG</p></td>
+<td><p>Galaxy solver warning flag</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_QSO_WARNING_FLAG</p></td>
+<td><p>QSO warning flag</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_GRISM</p></td>
+<td><p>The type of GRISM [BGS/RGS/BGS|RGS]</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>8A</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_W_MIN</p></td>
+<td><p>The minimum wavelength</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_W_MAX</p></td>
+<td><p>The maximum wavelength</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_NPIX</p></td>
+<td><p>The number of pixels</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_N_DITH_MAX</p></td>
+<td><p>Maximum number of dithers</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_N_DITH_MED</p></td>
+<td><p>Median number of dithers</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_N_DITH_RED_L</p></td>
+<td><p>Number of dithers in red computed by SPE at wavelength low</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_N_DITH_RED_M</p></td>
+<td><p>Number of dithers in red computed by SPE at wavelength middle</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_N_DITH_RED_H</p></td>
+<td><p>Number of dithers in red computed by SPE at wavelength high</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_N_DITH_BLUE_L</p></td>
+<td><p>Number of dithers in blue computed by SPE at wavelength low</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_N_DITH_BLUE_M</p></td>
+<td><p>Number of dithers in blue computed by SPE at wavelength middle</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_N_DITH_BLUE_H</p></td>
+<td><p>Number of dithers in blue computed by SPE at wavelength high</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>CLASSIFICATION_CATALOG</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="7"><p>Keywords</p></td>
+<td><p>XTENSION</p></td>
+<td><p>shall contain BINTABLE</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>EXTNAME</p></td>
+<td><p>name of extension</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>BITPIX</p></td>
+<td><p>shall contain 8</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td><p>shall contain 2</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS1</p></td>
+<td><p>number of 8-bit bytes in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS2</p></td>
+<td><p>number of rows</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFIELDS</p></td>
+<td><p>number of fields in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="5"><p><strong>HDU</strong> <em>CLASSIFICATION_CATALOG</em>: 5 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="5"><p>Columns</p></td>
+<td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_STAR_PROB</p></td>
+<td><p>The probability of the object to be a star</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_GAL_PROB</p></td>
+<td><p>The probability of the object to be a galaxy</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_QSO_PROB</p></td>
+<td><p>The probability of the object to be a quasar</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_CLASS</p></td>
+<td><p>The classification of the object related to highest probability [STAR, GALAXY, QSO, UNDEF]</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>8A</em></p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>GALAXY_CANDIDATES_CATALOG</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="7"><p>Keywords</p></td>
+<td><p>XTENSION</p></td>
+<td><p>shall contain BINTABLE</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>EXTNAME</p></td>
+<td><p>name of extension</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>BITPIX</p></td>
+<td><p>shall contain 8</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td><p>shall contain 2</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS1</p></td>
+<td><p>number of 8-bit bytes in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS2</p></td>
+<td><p>number of rows</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFIELDS</p></td>
+<td><p>number of fields in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="5"><p><strong>HDU</strong> <em>GALAXY_CANDIDATES_CATALOG</em>: 12 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="12"><p>Columns</p></td>
+<td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_RANK</p></td>
+<td><p>The rank of estimate (0=best candidate)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_Z</p></td>
+<td><p>The estimated spectroscopic redshift</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_Z_ERR</p></td>
+<td><p>Uncertainty on estimated spectroscopic redshift</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_Z_PROB</p></td>
+<td><p>The estimated spectroscopic redshift probability</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_Z_REL</p></td>
+<td><p>The reliability of estimated Z</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_SUBCLASS</p></td>
+<td><p>The galaxy sub-classification</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>48A</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_CONT_SNR</p></td>
+<td><p>Continuum signal to noise ratio</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_PDF_ZMIN</p></td>
+<td><p>Minimum redshift of the window Z grid of the redshift candidate PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_PDF_ZMAX</p></td>
+<td><p>Maxinum redshift of the window Z grid of the redshift candidate PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_PDF_DELTAZ</p></td>
+<td><p>Redshift step of the window Z grid of the redshift candidate PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_PDF</p></td>
+<td><p>PDF values</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>80E</em></p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>STAR_CANDIDATES_CATALOG</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="7"><p>Keywords</p></td>
+<td><p>XTENSION</p></td>
+<td><p>shall contain BINTABLE</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>EXTNAME</p></td>
+<td><p>name of extension</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>BITPIX</p></td>
+<td><p>shall contain 8</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td><p>shall contain 2</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS1</p></td>
+<td><p>number of 8-bit bytes in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS2</p></td>
+<td><p>number of rows</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFIELDS</p></td>
+<td><p>number of fields in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="5"><p><strong>HDU</strong> <em>STAR_CANDIDATES_CATALOG</em>: 8 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="8"><p>Columns</p></td>
+<td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_RANK</p></td>
+<td><p>The rank of estimate (0=best candidate)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_RVEL</p></td>
+<td><p>The estimated radial velocity</p></td>
+<td><p>km/s</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_RVEL_ERR</p></td>
+<td><p>Uncertainty on estimated radial velocity error</p></td>
+<td><p>km/s</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_MODEL_PROB</p></td>
+<td><p>The estimated star model probability</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_MODEL_REL</p></td>
+<td><p>The reliability of estimated star model</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_SUBCLASS</p></td>
+<td><p>The star sub-classification</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>48A</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_CONT_SNR</p></td>
+<td><p>Continuum signal to noise ratio</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>QSO_CANDIDATES_CATALOG</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="7"><p>Keywords</p></td>
+<td><p>XTENSION</p></td>
+<td><p>shall contain BINTABLE</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>EXTNAME</p></td>
+<td><p>name of extension</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>BITPIX</p></td>
+<td><p>shall contain 8</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td><p>shall contain 2</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS1</p></td>
+<td><p>number of 8-bit bytes in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS2</p></td>
+<td><p>number of rows</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFIELDS</p></td>
+<td><p>number of fields in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="5"><p><strong>HDU</strong> <em>QSO_CANDIDATES_CATALOG</em>: 12 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="12"><p>Columns</p></td>
+<td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_RANK</p></td>
+<td><p>The rank of estimate (0=best candidate)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_Z</p></td>
+<td><p>The estimated spectroscopic redshift</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_Z_ERR</p></td>
+<td><p>Uncertainty on estimated spectroscopic redshift</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_Z_PROB</p></td>
+<td><p>The estimated spectroscopic redshift probability</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_Z_REL</p></td>
+<td><p>The reliability of estimated Z</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_SUBCLASS</p></td>
+<td><p>The QSO sub-classification</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>48A</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_CONT_SNR</p></td>
+<td><p>Continuum signal to noise ratio</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_PDF_ZMIN</p></td>
+<td><p>Minimum redshift of the window Z grid of the redshift candidate PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_PDF_ZMAX</p></td>
+<td><p>Maxinum redshift of the window Z grid of the redshift candidate PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_PDF_DELTAZ</p></td>
+<td><p>Redshift step of the window Z grid of the redshift candidate PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_PDF</p></td>
+<td><p>PDF values</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>80E</em></p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Quality flag for redshift catalog</strong></p>
+<p>The quality of the redshift estimate must be interpreted differently depending on whether the user
+is interested in a specific type of object. Indeed, for a user interested in Halpha emitters, the
+failure of the star classification algorithm may not be a significant quality criterion. Users are
+therefore advised to :</p>
+<ul class="simple">
+<li><p>Check the <code class="docutils literal notranslate"><span class="pre">SPE_ERROR_FLAG</span></code> flag value. The value of the <code class="docutils literal notranslate"><span class="pre">SPE_ERROR_FLAG</span></code> flag should be equal to <code class="docutils literal notranslate"><span class="pre">0</span></code> (see the table dedicated to <code class="docutils literal notranslate"><span class="pre">SPE_ERROR_FLAG</span></code> for more details on the meaning of flag values).</p></li>
+<li><p>For users interested in galaxy solutions, check the <code class="docutils literal notranslate"><span class="pre">SPE_GAL_ERROR_FLAG</span></code> flag value. The value of the <code class="docutils literal notranslate"><span class="pre">SPE_GAL_ERROR_FLAG</span></code> flag should be equal to <code class="docutils literal notranslate"><span class="pre">0</span></code> (see the table dedicated to <code class="docutils literal notranslate"><span class="pre">AMAZED_ERROR</span></code> for more details on the meaning of flag values).</p></li>
+<li><p>For users interested in star solutions, check the value of the <code class="docutils literal notranslate"><span class="pre">SPE_STAR_ERROR_FLAG</span></code> flag. The value of the <code class="docutils literal notranslate"><span class="pre">SPE_STAR_ERROR_FLAG</span></code> flag should be equal to <code class="docutils literal notranslate"><span class="pre">0</span></code> (see the table dedicated to <code class="docutils literal notranslate"><span class="pre">AMAZED_ERROR</span></code> for more details on the meaning of flag values).</p></li>
+<li><p>For users interested in QSO solutions, check the <code class="docutils literal notranslate"><span class="pre">SPE_QSO_ERROR_FLAG</span></code> flag value. The value of the <code class="docutils literal notranslate"><span class="pre">SPE_QSO_ERROR_FLAG</span></code> flag should be equal to <code class="docutils literal notranslate"><span class="pre">0</span></code> (see the table dedicated to <code class="docutils literal notranslate"><span class="pre">AMAZED_ERROR</span></code> for more details on the meaning of flag values).</p></li>
+</ul>
+<p><code class="docutils literal notranslate"><span class="pre">SPE_ERROR_FLAG</span></code> <em>table</em></p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Bit number</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>0</p></td>
+<td><p>Error in context stage (see <code class="docutils literal notranslate"><span class="pre">AMAZED_ERROR</span></code> table)</p></td>
+</tr>
+<tr class="row-odd"><td><p>1</p></td>
+<td><p>Error in classification stage (see <code class="docutils literal notranslate"><span class="pre">AMAZED_ERROR</span></code> table)</p></td>
+</tr>
+<tr class="row-even"><td><p>2</p></td>
+<td><p>Unable to read the SIR combined spectrum product</p></td>
+</tr>
+<tr class="row-odd"><td><p>3</p></td>
+<td><p>Empty spectrum in the SIR combined spectrum product</p></td>
+</tr>
+<tr class="row-even"><td><p>4</p></td>
+<td><p>NaN values detected in the SIR combined spectrum product</p></td>
+</tr>
+<tr class="row-odd"><td><p>5</p></td>
+<td><p>Different data array (lambda, flux, err, …) size after filtering</p></td>
+</tr>
+<tr class="row-even"><td><p>6</p></td>
+<td><p>Short size spectrum</p></td>
+</tr>
+</tbody>
+</table>
+<p><code class="docutils literal notranslate"><span class="pre">AMAZED_ERROR</span></code> <em>table</em></p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Err number</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1</p></td>
+<td><p>INTERNAL_ERROR,</p></td>
+</tr>
+<tr class="row-odd"><td><p>2</p></td>
+<td><p>EXTERNAL_LIB_ERROR,</p></td>
+</tr>
+<tr class="row-even"><td><p>3</p></td>
+<td><p>INVALID_SPECTRA_FLUX,</p></td>
+</tr>
+<tr class="row-odd"><td><p>4</p></td>
+<td><p>INVALID_NOISE,</p></td>
+</tr>
+<tr class="row-even"><td><p>5</p></td>
+<td><p>SMALL_WAVELENGTH_RANGE,</p></td>
+</tr>
+<tr class="row-odd"><td><p>6</p></td>
+<td><p>NEGATIVE_CONTINUUMFIT,</p></td>
+</tr>
+<tr class="row-even"><td><p>7</p></td>
+<td><p>BAD_CONTINUUMFIT,</p></td>
+</tr>
+<tr class="row-odd"><td><p>8</p></td>
+<td><p>NULL_AMPLITUDES,</p></td>
+</tr>
+<tr class="row-even"><td><p>9</p></td>
+<td><p>PEAK_NOT_FOUND_PDF,</p></td>
+</tr>
+<tr class="row-odd"><td><p>10</p></td>
+<td><p>MAX_AT_BORDER_PDF,</p></td>
+</tr>
+<tr class="row-even"><td><p>11</p></td>
+<td><p>MISSING_PARAMETER,</p></td>
+</tr>
+<tr class="row-odd"><td><p>12</p></td>
+<td><p>BAD_PARAMETER_VALUE,</p></td>
+</tr>
+<tr class="row-even"><td><p>13</p></td>
+<td><p>UNKNOWN_ATTRIBUTE,</p></td>
+</tr>
+<tr class="row-odd"><td><p>14</p></td>
+<td><p>BAD_LINECATALOG,</p></td>
+</tr>
+<tr class="row-even"><td><p>15</p></td>
+<td><p>BAD_LOGSAMPLEDSPECTRUM,</p></td>
+</tr>
+<tr class="row-odd"><td><p>16</p></td>
+<td><p>BAD_COUNTMATCH,</p></td>
+</tr>
+<tr class="row-even"><td><p>17</p></td>
+<td><p>BAD_TEMPLATECATALOG,</p></td>
+</tr>
+<tr class="row-odd"><td><p>18</p></td>
+<td><p>INVALID_SPECTRUM,</p></td>
+</tr>
+<tr class="row-even"><td><p>19</p></td>
+<td><p>OVERLAPFRACTION_NOTACCEPTABLE,</p></td>
+</tr>
+<tr class="row-odd"><td><p>20</p></td>
+<td><p>DZ_NOT_COMPUTABLE,</p></td>
+</tr>
+<tr class="row-even"><td><p>21</p></td>
+<td><p>INCOHERENT_INPUTPARAMETERS,</p></td>
+</tr>
+<tr class="row-odd"><td><p>22</p></td>
+<td><p>BAD_CALZETTICORR,</p></td>
+</tr>
+<tr class="row-even"><td><p>23</p></td>
+<td><p>SPECTRUM_NOT_LOADED,</p></td>
+</tr>
+<tr class="row-odd"><td><p>24</p></td>
+<td><p>MULTILSF_NOT_HANDLED,</p></td>
+</tr>
+<tr class="row-even"><td><p>25</p></td>
+<td><p>UNALLOWED_DUPLICATES,</p></td>
+</tr>
+<tr class="row-odd"><td><p>26</p></td>
+<td><p>UNSORTED_ARRAY,</p></td>
+</tr>
+<tr class="row-even"><td><p>27</p></td>
+<td><p>INVALID_DIRECTORY,</p></td>
+</tr>
+<tr class="row-odd"><td><p>28</p></td>
+<td><p>INVALID_FILEPATH,</p></td>
+</tr>
+<tr class="row-even"><td><p>29</p></td>
+<td><p>INVALID_PARAMETER,</p></td>
+</tr>
+<tr class="row-odd"><td><p>30</p></td>
+<td><p>MISSING_CONFIG_OPTION,</p></td>
+</tr>
+<tr class="row-even"><td><p>31</p></td>
+<td><p>BAD_FILEFORMAT,</p></td>
+</tr>
+<tr class="row-odd"><td><p>32</p></td>
+<td><p>INCOHERENT_CONFIG_OPTIONS,</p></td>
+</tr>
+<tr class="row-even"><td><p>33</p></td>
+<td><p>ATTRIBUTE_NOT_SUPPORTED,</p></td>
+</tr>
+<tr class="row-odd"><td><p>34</p></td>
+<td><p>INCOMPATIBLE_PDF_MODELSHAPES,</p></td>
+</tr>
+<tr class="row-even"><td><p>35</p></td>
+<td><p>UNKNOWN_RESULT_TYPE,</p></td>
+</tr>
+<tr class="row-odd"><td><p>36</p></td>
+<td><p>RELIABILITY_NEEDS_TENSORFLOW,</p></td>
+</tr>
+<tr class="row-even"><td><p>37</p></td>
+<td><p>OUTPUT_READER_ERROR,</p></td>
+</tr>
+<tr class="row-odd"><td><p>38</p></td>
+<td><p>PYTHON_API_ERROR,</p></td>
+</tr>
+<tr class="row-even"><td><p>39</p></td>
+<td><p>INVALID_NAME,</p></td>
+</tr>
+<tr class="row-odd"><td><p>40</p></td>
+<td><p>INVALID_FILTER_INSTRUCTION,</p></td>
+</tr>
+<tr class="row-even"><td><p>41</p></td>
+<td><p>INVALID_FILTER_KEY,</p></td>
+</tr>
+<tr class="row-odd"><td><p>42</p></td>
+<td><p>NO_CLASSIFICATION,</p></td>
+</tr>
+<tr class="row-even"><td><p>43</p></td>
+<td><p>INVALID_PARAMETER_FILE,</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="lines-catalog">
+<span id="spectrolinefeaturescatalog"></span><h3>Lines catalog<a class="headerlink" href="#lines-catalog" title="Permalink to this heading">¶</a></h3>
+<p>This part of the product is a FITS file with 4 binary table extension HDU
+containing for each spectrum the spectral line measurements (#HDU1), the
+measurement of absorption Atomic indices (HDU#2), absorption molecular
+indices (HDU#3) and Continuum features (HDU#4).</p>
+<p>Name of file:
+<code class="docutils literal notranslate"><span class="pre">EUC_SPE_WIDE-CAT-LIN-[TILE_ID]_[INSTANCE_ID]_[YYYYMMDDThhmmss.s]Z_[VERSION].fits</span></code></p>
+<p>Structure of file:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>SPECTRAL_LINES_CATALOG</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="8"><p>Keywords</p></td>
+<td><p>XTENSION</p></td>
+<td><p>shall contain BINTABLE</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>EXTNAME</p></td>
+<td><p>name of extension</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-odd"><td><p>BITPIX</p></td>
+<td><p>shall contain 8</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td><p>shall contain 2</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS1</p></td>
+<td><p>number of 8-bit bytes in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS2</p></td>
+<td><p>number of rows</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>TFIELDS</p></td>
+<td><p>number of fields in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>FSCALE</p></td>
+<td><p>Scaling factor for flux unit</p></td>
+<td><p>double</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="5"><p><strong>HDU</strong> <em>SPECTRAL_LINES_CATALOG</em>: 34 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="34"><p>Columns</p></td>
+<td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_RANK</p></td>
+<td><p>The rank of estimate (0=best candidate)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINE_ID</p></td>
+<td><p>The associated line ID in the reference line catalog</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINE_FLAG</p></td>
+<td><p>Flag on line measurement</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINE_NAME</p></td>
+<td><p>The name of detected line</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>12A</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINE_N_DITH</p></td>
+<td><p>Number of dithers on the line</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINE_CENTRAL_WL_GF</p></td>
+<td><p>The estimated central wavelength of the detected line from Gaussian fit</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINE_CENTRAL_WL_ERR_GF</p></td>
+<td><p>The error on estimated central wavelength from Gaussian fit</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINE_FLUX_GF</p></td>
+<td><p>The estimated flux of the detected line from Gaussian fit</p></td>
+<td><p>erg/s/cm2</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINE_FLUX_ERR_GF</p></td>
+<td><p>The error on estimated flux of the detected line from Gaussian fit</p></td>
+<td><p>erg/s/cm2</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINE_EW_GF</p></td>
+<td><p>The estimated equivalent width of the detected line from Gaussian fit</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINE_EW_ERR_GF</p></td>
+<td><p>The error on estimated equivalent width of the detected line from Gaussian fit</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINE_FWHM_GF</p></td>
+<td><p>The estimated FWHM of the detected line from Gaussian fit</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINE_FWHM_ERR_GF</p></td>
+<td><p>The error on estimated FWHM of the detected line from Gaussian fit</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINE_INTVAR_GF</p></td>
+<td><p>The integrated variance within 3-sigma of the line from Gaussian fit</p></td>
+<td><p>erg2/s2/cm4</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINE_SNR_GF</p></td>
+<td><p>The signal-to-noise ratio of the line from Gaussian fit</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINE_CONT_GF</p></td>
+<td><p>The continuum estimated under the line from Gaussian fit</p></td>
+<td><p>erg/s/cm2</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINE_CONT_ERR_GF</p></td>
+<td><p>The error on the continuum estimated under the line from Gaussian fit</p></td>
+<td><p>erg/s/cm2</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINE_LUM_GF</p></td>
+<td><p>The estimated luminosity of the line from Gaussian fit</p></td>
+<td><p>erg/s</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINE_LUM_ERR_GF</p></td>
+<td><p>The error on the estimated luminosity of the line from Gaussian fit</p></td>
+<td><p>erg/s</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINE_QUAL_GF</p></td>
+<td><p>The quality of the measurements from Gaussian fit</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINE_CENTRAL_WL_DI</p></td>
+<td><p>The estimated central wavelength of the detected line from direct integration</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINE_CENTRAL_WL_ERR_DI</p></td>
+<td><p>The error on estimated central wavelength from direct integration</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINE_FLUX_DI</p></td>
+<td><p>The estimated flux of the detected line from direct integration-</p></td>
+<td><p>erg/s/cm2</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINE_FLUX_ERR_DI</p></td>
+<td><p>The error on estimated flux of the detected line from direct integration</p></td>
+<td><p>erg/s/cm2</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINE_EW_DI</p></td>
+<td><p>The estimated equivalent width of the detected line from direct integration</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINE_EW_ERR_DI</p></td>
+<td><p>The error on estimated equivalent width of the detected line from direct integration</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINE_SNR_DI</p></td>
+<td><p>The signal-to-noise ratio of the line from direct integration</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINE_CONT_DI</p></td>
+<td><p>The continuum estimated under the line from direct integration</p></td>
+<td><p>erg/s/cm2</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINE_CONT_ERR_DI</p></td>
+<td><p>The error on the continuum estimated under the line from direct integration</p></td>
+<td><p>erg/s/cm2</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINE_LUM_DI</p></td>
+<td><p>The estimated luminosity of the line from direct integration</p></td>
+<td><p>erg/s</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINE_LUM_ERR_DI</p></td>
+<td><p>The error on the estimated luminosity of the line from direct integration</p></td>
+<td><p>erg/s</p></td>
+<td><p>FITS <em>D</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINE_QUAL_DI</p></td>
+<td><p>The quality of the measurements from direct integration</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINE_AON</p></td>
+<td><p>The amplitude over Noise of the line, estimated as the ratio of the peak of the line divided by the average rms close to the line</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>ATOMIC_INDICES_CATALOG</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="9"><p>Keywords</p></td>
+<td><p>XTENSION</p></td>
+<td><p>shall contain BINTABLE</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>BITPIX</p></td>
+<td><p>shall contain 8</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS</p></td>
+<td><p>shall contain 2</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS1</p></td>
+<td><p>number of 8-bit bytes in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS2</p></td>
+<td><p>number of rows</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>PCOUNT</p></td>
+<td><p>shall contain 0</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>GCOUNT</p></td>
+<td><p>shall contain 1</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TFIELDS</p></td>
+<td><p>number of fields in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXTNAME</p></td>
+<td><p>name of extension</p></td>
+<td><p>string</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="5"><p><strong>HDU</strong> <em>ATOMIC_INDICES_CATALOG</em>: 6 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="6"><p>Columns</p></td>
+<td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_RANK</p></td>
+<td><p>The rank of estimate (0=best candidate)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_AT_IDX_NAME</p></td>
+<td><p>The name of the atomic Lick index</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>12A</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_AT_IDX_VAL</p></td>
+<td><p>The estimated value of the atomic Lick index</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_AT_IDX_ERR</p></td>
+<td><p>The error on the estimated value of the atomic Lick index</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_SPEC_SNR</p></td>
+<td><p>The estimated value of the spectrum SNR in a TBD window</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>MOLECULAR_INDICES_CATALOG</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="9"><p>Keywords</p></td>
+<td><p>XTENSION</p></td>
+<td><p>shall contain BINTABLE</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>BITPIX</p></td>
+<td><p>shall contain 8</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS</p></td>
+<td><p>shall contain 2</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS1</p></td>
+<td><p>number of 8-bit bytes in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS2</p></td>
+<td><p>number of rows</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>PCOUNT</p></td>
+<td><p>shall contain 0</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>GCOUNT</p></td>
+<td><p>shall contain 1</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TFIELDS</p></td>
+<td><p>number of fields in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXTNAME</p></td>
+<td><p>name of extension</p></td>
+<td><p>string</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="5"><p><strong>HDU</strong> <em>MOLECULAR_INDICES_CATALOG</em>: 6 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="6"><p>Columns</p></td>
+<td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_RANK</p></td>
+<td><p>The rank of estimate (0=best candidate)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_MOL_IDX_NAME</p></td>
+<td><p>The name of the molecular Lick index</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>12A</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_MOL_IDX_VAL</p></td>
+<td><p>The estimated value of the molecular Lick index</p></td>
+<td><p>mag</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_MOL_IDX_ERR</p></td>
+<td><p>The error on the estimated value of the molecular Lick index</p></td>
+<td><p>mag</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_SPEC_SNR</p></td>
+<td><p>The estimated value of the spectrum SNR in a TBD window</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>CONTINUUM_FEATURES_CATALOG</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="9"><p>Keywords</p></td>
+<td><p>XTENSION</p></td>
+<td><p>shall contain BINTABLE</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>BITPIX</p></td>
+<td><p>shall contain 8</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS</p></td>
+<td><p>shall contain 2</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS1</p></td>
+<td><p>number of 8-bit bytes in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS2</p></td>
+<td><p>number of rows</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>PCOUNT</p></td>
+<td><p>shall contain 0</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>GCOUNT</p></td>
+<td><p>shall contain 1</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TFIELDS</p></td>
+<td><p>number of fields in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXTNAME</p></td>
+<td><p>name of extension</p></td>
+<td><p>string</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="5"><p><strong>HDU</strong> <em>CONTINUUM_FEATURES_CATALOG</em>: 6 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="6"><p>Columns</p></td>
+<td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_RANK</p></td>
+<td><p>The rank of estimate (0=best candidate)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_CNT_FEAT_NAME</p></td>
+<td><p>The name of the molecular Lick index</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>12A</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_CNT_FEAT_VAL</p></td>
+<td><p>The estimated value of the molecular Lick index</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_CNT_FEAT_ERR</p></td>
+<td><p>The error on the estimated value of the molecular Lick index</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_SPEC_SNR</p></td>
+<td><p>The estimated value of the spectrum SNR in a TBD window</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Quality flag for lines catalog</strong></p>
+<p>The quality flag is always an integer number composed by 3 digits, respectively indicating (from left
+to right) measure type, measure quality and grism used. It is applicable to Direct Integration and Gaussian Fits methods.</p>
+<p>The 1st digit can be:</p>
+<ul class="simple">
+<li><p>1 : Direct Integration</p></li>
+<li><p>2 : Gaussian Fit</p></li>
+<li><p>3 : Hα_GF for QSOs</p></li>
+<li><p>“-” : the line is outside the redshift range</p></li>
+</ul>
+<p>The 2nd digit can assume one of the following values :</p>
+<ul class="simple">
+<li><p>0, 1, 2, 3, 5, 8, 9 (see table bellow)</p></li>
+</ul>
+<p>The 3rd digit can be :</p>
+<ul class="simple">
+<li><p>1 : Blue grism</p></li>
+<li><p>2 : Red grism</p></li>
+<li><p>3 : Blue and red grism</p></li>
+<li><p>6 : Blue grism and is the best one</p></li>
+<li><p>7 : Red grism and is the best one</p></li>
+<li><p>8 : Blue and red grism and is the best one</p></li>
+</ul>
+<p><em>Second digit table</em></p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>2nd digit</p></th>
+<th class="head"><p>Definition</p></th>
+<th class="head"><p>Description</p></th>
+<th class="head"><p>Applicable to</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>0</p></td>
+<td><p>Not measured</p></td>
+<td><p>The standard pipeline does not provide a
+measurement (for DI) or a fit (for GF or Hα_QSO).</p>
+<dl class="simple">
+<dt>Possible values for the QualFlag:</dt><dd><p>101, 102, 201, 202, 301, 302</p>
+</dd>
+</dl>
+</td>
+<td><p>All</p></td>
+</tr>
+<tr class="row-odd"><td><p>1</p></td>
+<td><p>Good measure</p></td>
+<td><p>The measure is considered reliable</p>
+<dl class="simple">
+<dt>Possible values for the QualFlag:</dt><dd><p>111, 112, 211, 212, 311, 312</p>
+</dd>
+</dl>
+</td>
+<td><p>All</p></td>
+</tr>
+<tr class="row-even"><td><p>2</p></td>
+<td><p>Low SNR</p></td>
+<td><p>The measure might be good but the line has a low SNR.
+(SNR &lt; 2.0).</p>
+<dl class="simple">
+<dt>Possible values for the QualFlag:</dt><dd><p>121, 122, 221, 222, 321, 322</p>
+</dd>
+</dl>
+</td>
+<td><p>All</p></td>
+</tr>
+<tr class="row-odd"><td><p>3</p></td>
+<td><p>EW &gt; 0</p></td>
+<td><p>The EW has a positive value (probably due to a
+negative continuum). The value is set to zero but the
+other measures (e.g. fluxes) are however reported.</p>
+<dl class="simple">
+<dt>Possible values for the QualFlag:</dt><dd><p>231, 232, 331, 332</p>
+</dd>
+</dl>
+</td>
+<td><p>GF or
+Hα_QSO</p></td>
+</tr>
+<tr class="row-even"><td><p>5</p></td>
+<td><p>Acceptable</p></td>
+<td><p>The measure is acceptable but up to 15% of the pixels
+within the line are missing.</p>
+<dl class="simple">
+<dt>Possible values for the QualFlag:</dt><dd><p>251, 252, 351, 352</p>
+</dd>
+</dl>
+</td>
+<td><p>GF or Hα_QSO</p></td>
+</tr>
+<tr class="row-odd"><td><p>8</p></td>
+<td><p>Unreliable or
+wrong fluxes</p></td>
+<td><p>The measure is unreliable because more than 15% of
+the pixels are missing (GF or QSO) or it’s wrong
+because more than 1 pixel is missing (DI).</p>
+<dl class="simple">
+<dt>Possible values for the QualFlag:</dt><dd><p>181, 182, 281, 282, 381, 382</p>
+</dd>
+</dl>
+</td>
+<td><p>All</p></td>
+</tr>
+<tr class="row-even"><td><p>9</p></td>
+<td><p>Outside range</p></td>
+<td><p>The line is not measurable in the redshift range.</p>
+<dl class="simple">
+<dt>Possible values for the QualFlag:</dt><dd><p>-91, -92</p>
+</dd>
+</dl>
+</td>
+<td><p>All</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="models-catalog">
+<span id="spectromodelscatalog"></span><h3>Models catalog<a class="headerlink" href="#models-catalog" title="Permalink to this heading">¶</a></h3>
+<p>This part of the product is a FITS file with 4 binary table extension HDUs
+containing for each spectrum the parameters required for building spectrum model of
+each galaxy candidates (HDU#2), star candidate (HDU#3) and QSO candidates (HDU#4). Line
+catalog is also given (HDU#1)</p>
+<p>Name of file:
+<code class="docutils literal notranslate"><span class="pre">EUC_SPE_WIDE-CAT-MOD-[TILE_ID]_[INSTANCE_ID]_[YYYYMMDDThhmmss.s]Z_[VERSION].fits</span></code></p>
+<p>Structure of file:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>LINES_CATALOG</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="9"><p>Keywords</p></td>
+<td><p>XTENSION</p></td>
+<td><p>shall contain BINTABLE</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>BITPIX</p></td>
+<td><p>shall contain 8</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS</p></td>
+<td><p>shall contain 2</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS1</p></td>
+<td><p>number of 8-bit bytes in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS2</p></td>
+<td><p>number of rows</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>PCOUNT</p></td>
+<td><p>shall contain 0</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>GCOUNT</p></td>
+<td><p>shall contain 1</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TFIELDS</p></td>
+<td><p>number of fields in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXTNAME</p></td>
+<td><p>name of extension</p></td>
+<td><p>string</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="5"><p><strong>HDU</strong> <em>LINES_CATALOG</em>: 4 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="4"><p>Columns</p></td>
+<td><p>SPE_LINE_ID</p></td>
+<td><p>ID of the line</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINE_WL</p></td>
+<td><p>Central wavelength of the line</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINE_NAME</p></td>
+<td><p>Name of the line</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>12A</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINE_TYPE</p></td>
+<td><p>Type of line (‘A’: absorption, ‘E’:emission)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>A</em></p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>GALAXY_MODELS_CATALOG</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="9"><p>Keywords</p></td>
+<td><p>XTENSION</p></td>
+<td><p>shall contain BINTABLE</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>BITPIX</p></td>
+<td><p>shall contain 8</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS</p></td>
+<td><p>shall contain 2</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS1</p></td>
+<td><p>number of 8-bit bytes in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS2</p></td>
+<td><p>number of rows</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>PCOUNT</p></td>
+<td><p>shall contain 0</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>GCOUNT</p></td>
+<td><p>shall contain 1</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TFIELDS</p></td>
+<td><p>number of fields in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXTNAME</p></td>
+<td><p>name of extension</p></td>
+<td><p>string</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="5"><p><strong>HDU</strong> <em>GALAXY_MODELS_CATALOG</em>: 22 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="22"><p>Columns</p></td>
+<td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_RANK</p></td>
+<td><p>The rank of estimate (0=best candidate)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_Z</p></td>
+<td><p>The estimated spectroscopic redshift</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_CNT_TPL_ID</p></td>
+<td><p>The continuum template ID</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>48A</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_CNT_TPL_AMP</p></td>
+<td><p>The amplitude of continuum template</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_CNT_IGM_TPL_ID</p></td>
+<td><p>The IGM template ID</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_CNT_ISM_COEF</p></td>
+<td><p>The Ebmv coefficient inside [0.,1.]</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_TPL_RAT_ID</p></td>
+<td><p>The template ratio ID</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>48A</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_TPL_RAT_E_AMP</p></td>
+<td><p>The amplitude of emission template ratio</p></td>
+<td><p>erg/s/cm2/Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_TPL_RAT_A_AMP</p></td>
+<td><p>The amplitude of absorption template ratio</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_TPL_RAT_ISM_COEFF</p></td>
+<td><p>The Ebmv coefficient for emission lines inside [0.,1.]</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINES_ID</p></td>
+<td><p>ID of each line</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>60I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINES_AMP</p></td>
+<td><p>The amplitude of each line</p></td>
+<td><p>erg/s/cm2/Angstrom</p></td>
+<td><p>FITS <em>60E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_VEL_DISP_E</p></td>
+<td><p>The velocity dispersion of emission lines</p></td>
+<td><p>km/s</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_VEL_DISP_A</p></td>
+<td><p>The velocity dispersion of absorption lines</p></td>
+<td><p>km/s</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LYA_OFFSET</p></td>
+<td><p>The Lya central wavelength offset</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LYA_WIDTH</p></td>
+<td><p>The Lya line width</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LYA_ASSYM_COEF</p></td>
+<td><p>The alpha coefficient for skewed gaussian Lya model</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LYA_IGM</p></td>
+<td><p>The IGM Lya model</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_ICAL_FACTOR_B</p></td>
+<td><p>The inter-calibration factor between Red and Blue spectra</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_FLUX_OFFSET_R</p></td>
+<td><p>The flux offset of the Red spectra</p></td>
+<td><p>erg/s/cm2/Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_FLUX_OFFSET_B</p></td>
+<td><p>The flux offset of the Blue spectra</p></td>
+<td><p>erg/s/cm2/Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>STAR_MODELS_CATALOG</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="9"><p>Keywords</p></td>
+<td><p>XTENSION</p></td>
+<td><p>shall contain BINTABLE</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>BITPIX</p></td>
+<td><p>shall contain 8</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS</p></td>
+<td><p>shall contain 2</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS1</p></td>
+<td><p>number of 8-bit bytes in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS2</p></td>
+<td><p>number of rows</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>PCOUNT</p></td>
+<td><p>shall contain 0</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>GCOUNT</p></td>
+<td><p>shall contain 1</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TFIELDS</p></td>
+<td><p>number of fields in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXTNAME</p></td>
+<td><p>name of extension</p></td>
+<td><p>string</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="5"><p><strong>HDU</strong> <em>STAR_MODELS_CATALOG</em>: 8 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="8"><p>Columns</p></td>
+<td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_RANK</p></td>
+<td><p>The rank of estimate (0=best candidate)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_Z</p></td>
+<td><p>The estimated spectroscopic redshift</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_CNT_TPL_ID</p></td>
+<td><p>The continuum template ID</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>48A</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_CNT_TPL_AMP</p></td>
+<td><p>The amplitude of continuum template</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_ICAL_FACTOR_B</p></td>
+<td><p>The inter-calibration factor between Red and Blue spectra</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_FLUX_OFFSET_R</p></td>
+<td><p>The flux offset of the Red spectra</p></td>
+<td><p>erg/s/cm2/Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_FLUX_OFFSET_B</p></td>
+<td><p>The flux offset of the Blue spectra</p></td>
+<td><p>erg/s/cm2/Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>HDU</strong> <em>QSO_MODELS_CATALOG</em>: header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Value</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="9"><p>Keywords</p></td>
+<td><p>XTENSION</p></td>
+<td><p>shall contain BINTABLE</p></td>
+<td><p>string</p></td>
+</tr>
+<tr class="row-even"><td><p>BITPIX</p></td>
+<td><p>shall contain 8</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS</p></td>
+<td><p>shall contain 2</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS1</p></td>
+<td><p>number of 8-bit bytes in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS2</p></td>
+<td><p>number of rows</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>PCOUNT</p></td>
+<td><p>shall contain 0</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>GCOUNT</p></td>
+<td><p>shall contain 1</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-even"><td><p>TFIELDS</p></td>
+<td><p>number of fields in each row</p></td>
+<td><p>integer</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXTNAME</p></td>
+<td><p>name of extension</p></td>
+<td><p>string</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="5"><p><strong>HDU</strong> <em>QSO_MODELS_CATALOG</em>: 22 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td></td>
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td rowspan="22"><p>Columns</p></td>
+<td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_RANK</p></td>
+<td><p>The rank of estimate (0=best candidate)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_Z</p></td>
+<td><p>The estimated spectroscopic redshift</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_CNT_TPL_ID</p></td>
+<td><p>The continuum template ID</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>48A</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_CNT_TPL_AMP</p></td>
+<td><p>The amplitude of continuum template</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_CNT_IGM_TPL_ID</p></td>
+<td><p>The IGM template ID</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_CNT_ISM_COEF</p></td>
+<td><p>The Ebmv coefficient inside [0.,1.]</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_TPL_RAT_ID</p></td>
+<td><p>The template ratio ID</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_TPL_RAT_E_AMP</p></td>
+<td><p>The amplitude of emission template ratio</p></td>
+<td><p>erg/s/cm2/Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_TPL_RAT_A_AMP</p></td>
+<td><p>The amplitude of absorption template ratio</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_TPL_RAT_ISM_COEFF</p></td>
+<td><p>The Ebmv coefficient for emission lines inside [0.,1.]</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LINES_ID</p></td>
+<td><p>ID of each line</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>60I</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LINES_AMP</p></td>
+<td><p>The amplitude of each line</p></td>
+<td><p>erg/s/cm2/Angstrom</p></td>
+<td><p>FITS <em>60E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_VEL_DISP_E</p></td>
+<td><p>The velocity dispersion of emission lines</p></td>
+<td><p>km/s</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_VEL_DISP_A</p></td>
+<td><p>The velocity dispersion of absorption lines</p></td>
+<td><p>km/s</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LYA_OFFSET</p></td>
+<td><p>The Lya central wavelength offset</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LYA_WIDTH</p></td>
+<td><p>The Lya line width</p></td>
+<td><p>Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_LYA_ASSYM_COEF</p></td>
+<td><p>The alpha coefficient for skewed gaussian Lya model</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_LYA_IGM</p></td>
+<td><p>The IGM Lya model</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_ICAL_FACTOR_B</p></td>
+<td><p>The inter-calibration factor between Red and Blue spectra</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>SPE_FLUX_OFFSET_R</p></td>
+<td><p>The flux offset of the Red spectra</p></td>
+<td><p>erg/s/cm2/Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>SPE_FLUX_OFFSET_B</p></td>
+<td><p>The flux offset of the Blue spectra</p></td>
+<td><p>erg/s/cm2/Angstrom</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../../index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">SPE PF output catalog product</a><ul>
+<li><a class="reference internal" href="#data-product-name">Data product name</a></li>
+<li><a class="reference internal" href="#data-product-custodian">Data product custodian</a></li>
+<li><a class="reference internal" href="#name-of-the-schema-file">Name of the Schema file</a></li>
+<li><a class="reference internal" href="#processing-element-s-creating-using-the-data-product">Processing Element(s) creating/using the data product</a></li>
+<li><a class="reference internal" href="#processing-function-using-the-data-product">Processing function using the data product</a></li>
+<li><a class="reference internal" href="#data-product-elements">Data product elements</a></li>
+<li><a class="reference internal" href="#detailed-description-of-the-data-product">Detailed description of the data product</a><ul>
+<li><a class="reference internal" href="#redshift-catalog">Redshift catalog</a></li>
+<li><a class="reference internal" href="#lines-catalog">Lines catalog</a></li>
+<li><a class="reference internal" href="#models-catalog">Models catalog</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="../speintro.html"
+                          title="previous chapter">Introduction</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="../../shedpd/sheindex.html"
+                          title="next chapter">SHE Data Products</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../../_sources/spedpd/dpcards/spe_spepfoutputcatalog.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="../../shedpd/sheindex.html" title="SHE Data Products"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="../speintro.html" title="Introduction"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../speindex.html" >SPE Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">SPE PF output catalog product</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

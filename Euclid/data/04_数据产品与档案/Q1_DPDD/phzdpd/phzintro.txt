@@ -1,0 +1,80 @@
+Source URL: https://euclid.esac.esa.int/dr/q1/dpdd/phzdpd/phzintro.html
+Title: Introduction — EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+
+Introduction — EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+Navigation
+index
+next
+|
+previous
+|
+EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+»
+PHZ Data Products
+»
+Introduction
+Introduction
+¶
+The PHZ PF is the Euclid SGS processing module responsible for receiving the
+photometry and morphology information from MER and producing the photometric
+redshift PDF to be used by LE3, the star spectral energy distributions to be
+used for PSF modeling by SHE and the physical parameters to be stored in the
+Euclid catalog. The following context diagram demonstrates the interfaces of the
+PHZ PF with the other Euclid processing functions.
+The main input of the PHZ PF is the
+MER Final Catalog
+which contains the photometry and morphology information, as produced by MER PF.
+The other input coming from another PF is the
+SHE Raw Measurements Catalogs which
+are produced by SHE based on
+PHZ PF output catalog product for WL
+computed for each Tile.
+As SHE was not run for Q1, this step is omitted.
+In a second time, these input allow to compute the mean redshift and density
+distribution n(z) for the tomographic bins to be used by LE3 PFs. This step is not run in Q1
+The rest of the input products come from EAS and are static models which
+constitute the configuration input of the PHZ PF processing elements. They are
+ingest in the EAS manually and their specific instances are directly referred in the IAL workflow description.
+For each input catalog the PHZ PF produces a
+PHZ PF output catalog product for WL
+a
+PHZ PF output catalog product for LE3
+catalogs and a DpdPhzAnalysisResult (not distributed for Q1)  validation report.
+The columns of these catalogs are split between different files in order to
+simplify the retrieval and the use by the L3 PFs (see the corresponding
+descriptions for details).
+Furthermore the PHZ PF is also in charge of producing the
+PHZBinMeanRedshift. This product contains
+the redshift distribution and mean values for each tomographic bin.
+The main difference in the way the Bin Mean Redshift are produced with
+respect to the PHZ PF Output catalogs, is that they have to
+be computed on the full sky, accumulating PHZCoAddedPDZBiasMap partial
+results produced along each of the PHZ PF Output catalogs.
+Details of the pipelines involved into the PHZ PF are depicted in the following picture:
+The following subsections describe the above data products in detail.
+Previous topic
+PHZ Data Products
+Next topic
+PHZ PF output catalog product for WL
+This Page
+Show Source
+Quick search
+Navigation
+index
+next
+|
+previous
+|
+EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+»
+PHZ Data Products
+»
+Introduction
+© Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+Created using
+Sphinx
+5.3.0.

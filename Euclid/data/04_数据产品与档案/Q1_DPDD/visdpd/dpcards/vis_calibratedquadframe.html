@@ -1,0 +1,1628 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>Vis Calibrated Quad Frame Product &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/classic.css" />
+    
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/sphinx_highlight.js"></script>
+    <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="NIR Data Products" href="../../nirdpd/nirindex.html" />
+    <link rel="prev" title="Vis Calibrated Catalogue Product" href="vis_calibratedframecatalog.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="../../nirdpd/nirindex.html" title="NIR Data Products"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="vis_calibratedframecatalog.html" title="Vis Calibrated Catalogue Product"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../visindex.html" accesskey="U">VIS Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Vis Calibrated Quad Frame Product</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="vis-calibrated-quad-frame-product">
+<span id="viscalibratedquadframe"></span><h1>Vis Calibrated Quad Frame Product<a class="headerlink" href="#vis-calibrated-quad-frame-product" title="Permalink to this heading">¶</a></h1>
+<section id="data-product-name">
+<h2>Data product name<a class="headerlink" href="#data-product-name" title="Permalink to this heading">¶</a></h2>
+<p>DpdVisCalibratedQuadFrame</p>
+</section>
+<section id="data-product-custodian">
+<h2>Data product custodian<a class="headerlink" href="#data-product-custodian" title="Permalink to this heading">¶</a></h2>
+<p>VIS</p>
+</section>
+<section id="name-of-the-schema-file">
+<h2>Name of the Schema file<a class="headerlink" href="#name-of-the-schema-file" title="Permalink to this heading">¶</a></h2>
+<a href="https://gitlab.euclid-sgs.uk/ST-DM/ST_DataModel/-/blob/10.0.4/ST_DM_Schema/auxdir/ST_DM_Schema/dpd/vis/euc-vis-CalibratedQuadFrame.xsd" target="_blank">euc-vis-CalibratedQuadFrame.xsd</a></section>
+<section id="last-edited-for-dpdd-version">
+<h2>Last Edited for DPDD Version<a class="headerlink" href="#last-edited-for-dpdd-version" title="Permalink to this heading">¶</a></h2>
+<p>2.0</p>
+</section>
+<section id="processing-element-s-creating-using-the-data-product">
+<h2>Processing Element(s) creating/using the data product<a class="headerlink" href="#processing-element-s-creating-using-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>VIS_science_xml_out</p>
+</section>
+<section id="processing-function-using-the-data-product">
+<h2>Processing function using the data product<a class="headerlink" href="#processing-function-using-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>SHE and MER processing functions.</p>
+</section>
+<section id="proposed-for-inclusion-in-eas-sas">
+<h2>Proposed for inclusion in EAS/SAS<a class="headerlink" href="#proposed-for-inclusion-in-eas-sas" title="Permalink to this heading">¶</a></h2>
+<p>Yes</p>
+</section>
+<section id="data-product-elements">
+<h2>Data product elements<a class="headerlink" href="#data-product-elements" title="Permalink to this heading">¶</a></h2>
+<dl class="field-list simple">
+<dt class="field-odd">Header<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type sys:genericHeader</p>
+</dd>
+<dt class="field-even">Data<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type vis:visCalibratedQuadFrame</p>
+</dd>
+<dt class="field-odd">QualityFlags<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type dqc:sqfDpdCalibratedFrame</p>
+</dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type ppr:genericKeyValueParameters</p>
+</dd>
+</dl>
+</section>
+<section id="detailed-description-of-the-data-product">
+<h2>Detailed description of the data product<a class="headerlink" href="#detailed-description-of-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>The VIS processing function provides a CalibratedQuadFrame product consisting of 3 FITS files per exposure:
+a <strong>calibrated VIS individual exposure</strong>, and the corresponding <strong>Background map</strong> and <strong>Weight MAP</strong>.</p>
+<p>A PSF file is also provided. This corresponds to the PSF part of the <span class="xref std std-ref">VisPSFModel</span>.</p>
+<p>In all products, pixels are delivered at the native pixel scale and all extensions have the same pixel scale and size.
+Pixel data is in 32-bit floating point format.</p>
+<p>The unit of the pixel is ADU for all product.
+To convert the image to electrons you need to multiply it by the GAIN, which is expressed in e-/ADU.</p>
+<p>To convert the image into mJy, you need to use</p>
+<div class="math notranslate nohighlight">
+\begin{aligned}
+m_{AB} &amp;= -2.5 \log_{10}(ADU) + Z_p + 2.5 \log_{10}(t_{\text{exp}}) \\
+S_{mJy} &amp;= 10^{\frac{23.9 - m_{AB}}{2.5}}
+\end{aligned}</div><p>Some exposures cannot be used for scientific purposes, or can only be used with certain precautions. These include exposures affected by, stray light, X-rays or guidance errors.
+For selected useful data, some metrics are included in the <strong>.xml</strong> file that follows each FITS file. See the <span class="xref std std-ref">VisAnalysisResults</span> for how to interpret these metrics.</p>
+<section id="changes-introduced-by-the-pf-version">
+<h3>Changes introduced by the PF version<a class="headerlink" href="#changes-introduced-by-the-pf-version" title="Permalink to this heading">¶</a></h3>
+<section id="pf-14-0">
+<h4>PF 14.0<a class="headerlink" href="#pf-14-0" title="Permalink to this heading">¶</a></h4>
+<ul class="simple">
+<li><p>This data product is added in replacement of DpdVisCalibratedFrame.</p></li>
+<li><p>Flags definition changes.</p></li>
+<li><p>Contents of VIS Noise map updated.</p></li>
+<li><p>Invalidate quadrants which contain too many cosmic rays.</p></li>
+<li><p>Add PSF statistics and quality plots.</p></li>
+</ul>
+</section>
+<section id="pf-15-0">
+<h4>PF 15.0<a class="headerlink" href="#pf-15-0" title="Permalink to this heading">¶</a></h4>
+<ul class="simple">
+<li><p>Flags definition changes.</p></li>
+<li><p>Quadrants containing too many cosmic rays are not invalidated.</p></li>
+<li><p>New FITS keyword COSMICPC containing the percentage of COSMIC flagged pixels in extension.</p></li>
+<li><p>Astrometry: if pointing reconstruction fails, use commanded pointing instead of crashing, set PTG_RECD to false and DpdVisCalibratedQuadFrame.Header.AutomatedValidationStatus set to INVALID.</p></li>
+</ul>
+</section>
+<section id="pf-17-0">
+<h4>PF 17.0<a class="headerlink" href="#pf-17-0" title="Permalink to this heading">¶</a></h4>
+<ul class="simple">
+<li><p>No major change in this product.</p></li>
+</ul>
+</section>
+</section>
+<section id="calibrated-vis-individual-exposure">
+<h3>Calibrated VIS individual exposure<a class="headerlink" href="#calibrated-vis-individual-exposure" title="Permalink to this heading">¶</a></h3>
+<p>The calibrated VIS individual exposure is a multi-extension FITS file containing 3 extensions per quadrant, one for pixel data,
+one for the associated RMS map and one for the associated Flagmap, making 432 extensions for the full 144 quadrants which constitutes an exposure.</p>
+<p>Each extension contains the keyword <strong>EXTNAME</strong>, which is <strong>&lt;detector id&gt;.SCI</strong>, <strong>&lt;detector id&gt;.RMS</strong> or <strong>&lt;detector id&gt;.FLG</strong> for Science, RMS map and Flagmap respectively.
+The “detector id” describes the extension following the scheme given in the VIS FPA ICD (EUCL-SAP-ICD-6-001).</p>
+<section id="sci-extension">
+<h4>SCI extension<a class="headerlink" href="#sci-extension" title="Permalink to this heading">¶</a></h4>
+<p>The SCI extension contains calibrated pixel data for each of the VIS instrument quadrants.
+The individual images contain both an astrometric and photometric solution written in the FITS header.</p>
+<p>No flux scaling is applied, but the results of the photometric solution computed by VIS are written in the FITS header keywords.</p>
+<p>The images are not background subtracted but a background map is provided as a FITS file with the same pixel size as the individual images.</p>
+<p>The astrometric solution is described as a PV projection.
+Images are not resampled and are delivered at the native VIS pixel scale (which of course means that the optical distortion of the instrument is still present).
+WCSFITS is used to compute the astrometric solution. It uses a <span class="xref std std-ref">DpdVisDistortionModel</span> of the FPA to compute the astrometric solution (pointing and position angle).
+The pointing position is the centre of rotation of the FOV and is defined as the centre of the VIS FPA.</p>
+<figure class="align-center" id="id3">
+<a class="reference internal image-reference" href="../../_images/CCD_numbering1.png"><img alt="../../_images/CCD_numbering1.png" src="../../_images/CCD_numbering1.png" style="width: 277.0px; height: 291.0px;" /></a>
+<figcaption>
+<p><span class="caption-number">Fig. 11 </span><span class="caption-text">: CCD numbering and location at detector plane level (Front view) from VIS FPA ICD (EUCL-SAP-ICD-6-001) issue 2.5 2014/20/10</span><a class="headerlink" href="#id3" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+</section>
+<section id="rms-extension">
+<h4>RMS extension<a class="headerlink" href="#rms-extension" title="Permalink to this heading">¶</a></h4>
+<p>The RMS map contains the noise at each pixel in the corresponding Science image, expressed as the absolute standard deviation and are the ones to use for photometry.
+It is calculated from the quadratic sum of the signal plus the readout noise.</p>
+<p>Please note that the RMS map is not flagged/masked, it contains the invalid pixels values.</p>
+<p>This RMS map has undergone several improvements along the different versions of the PF, which are summarised below.</p>
+<p><strong>PF-13.0</strong></p>
+<p>RMS maps are generated directly from the output image using the BACKGROUND_RMS SExtractor checkimage (Bertin &amp; Arnouts 1996).
+These maps are generated by calculating the standard deviation of pixels in a sliding window on the input images, after object removal.</p>
+<p>Note that these RMS maps only include the noise contribution from the background, and do not contain a contribution from the Poisson noise of each individual source.</p>
+<p><strong>PF-14.0 and after</strong></p>
+<p>The RMS map now contains the quadratic sum of the signal (background+objects in the science image) and the readout noise.</p>
+</section>
+<section id="flg-extension">
+<h4>FLG extension<a class="headerlink" href="#flg-extension" title="Permalink to this heading">¶</a></h4>
+<p>The Flagmap data format is defined in the <a class="reference external" href="http://euclid.esac.esa.int/svn/EC/SGS/ST/4-2-05-DM/schema/trunk/dictionary/bas/msk/">data model</a>
+and presented in <span class="xref std std-ref">VisFlagMap</span> in a human readable format.</p>
+</section>
+<section id="data-header">
+<h4>Data Header<a class="headerlink" href="#data-header" title="Permalink to this heading">¶</a></h4>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head" colspan="2"><p>Primary Header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>SIMPLE</p></td>
+<td><p>File does conform to FITS standard</p></td>
+</tr>
+<tr class="row-odd"><td><p>BITPIX</p></td>
+<td><p>Number of bits per data pixel</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td><p>Number of data axes</p></td>
+</tr>
+<tr class="row-odd"><td><p>FITS_DEF</p></td>
+<td><p>FITS definition name</p></td>
+</tr>
+<tr class="row-even"><td><p>EXTEND</p></td>
+<td><p>FITS dataset may contain extensions</p></td>
+</tr>
+<tr class="row-odd"><td><p>FITS_DEF</p></td>
+<td><p>FITS definition name</p></td>
+</tr>
+<tr class="row-even"><td><p>FITS_VER</p></td>
+<td><p>FITS definition version</p></td>
+</tr>
+<tr class="row-odd"><td><p>TIMESYS</p></td>
+<td><p>Time scale of the time-related keywords</p></td>
+</tr>
+<tr class="row-even"><td><p>PLAN_ID</p></td>
+<td><p>32-bit SOC Operation ID</p></td>
+</tr>
+<tr class="row-odd"><td><p>BUNIT</p></td>
+<td><p>Pixel data unit, e.g. ‘electrons’ or ‘adu’</p></td>
+</tr>
+<tr class="row-even"><td><p>OBASW</p></td>
+<td><p>On board application software version: version.</p></td>
+</tr>
+<tr class="row-odd"><td><p>DATE</p></td>
+<td><p>UT date when this file was created</p></td>
+</tr>
+<tr class="row-even"><td><p>SOFTVERS</p></td>
+<td><p>Version of the simulator or version of the LE1</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXPTIME</p></td>
+<td><p>Commanded integration time in seconds, e.g. 565.0</p></td>
+</tr>
+<tr class="row-even"><td><p>IMG_CAT</p></td>
+<td><p>Data product category: SCIENCE, CALIB, TECHNICA</p></td>
+</tr>
+<tr class="row-odd"><td><p>IMG_T1</p></td>
+<td><p>values in {BIAS, DARK, FLAT, LINEARITY, CHARGE_INJ</p></td>
+</tr>
+<tr class="row-even"><td><p>IMG_T2</p></td>
+<td><p>values in {LAMP, SKY, DOME, OTHER…} from SEQU</p></td>
+</tr>
+<tr class="row-odd"><td><p>OBSMODE</p></td>
+<td><p>Observation Mode (WIDE, DEEP, CALIBRATION)</p></td>
+</tr>
+<tr class="row-even"><td><p>OBSTYPE</p></td>
+<td><p>DP technique (IMAGE, SPECTROIMAGE)</p></td>
+</tr>
+<tr class="row-odd"><td><p>INSTRUME</p></td>
+<td><p>VIS instrument</p></td>
+</tr>
+<tr class="row-even"><td><p>TELESCOP</p></td>
+<td><p>Telescope name: EUCLID</p></td>
+</tr>
+<tr class="row-odd"><td><p>OBT_STA1</p></td>
+<td><p>Integer, number of seconds of OBT (START_TIME)</p></td>
+</tr>
+<tr class="row-even"><td><p>OBT_STA2</p></td>
+<td><p>Integer, number of milliseconds of OBT (START_TIME)</p></td>
+</tr>
+<tr class="row-odd"><td><p>DATE-OBS</p></td>
+<td><p>UTC Date of observation (start), e.g. ‘2014-03-15T09:30:09.313’</p></td>
+</tr>
+<tr class="row-even"><td><p>MJD-OBS</p></td>
+<td><p>Inst. seq. start time in MJD</p></td>
+</tr>
+<tr class="row-odd"><td><p>FIELDID</p></td>
+<td><p>Field Id</p></td>
+</tr>
+<tr class="row-even"><td><p>OBS_ID</p></td>
+<td><p>OSS_obsid</p></td>
+</tr>
+<tr class="row-odd"><td><p>DITHOBS</p></td>
+<td><p>OSS_inObsId</p></td>
+</tr>
+<tr class="row-even"><td><p>PTGID</p></td>
+<td><p>OSS_pointingID</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXPNUM</p></td>
+<td><p>Exposure Id in dither</p></td>
+</tr>
+<tr class="row-even"><td><p>TOTEXP</p></td>
+<td><p>Total number of Exposures in the specific Point</p></td>
+</tr>
+<tr class="row-odd"><td><p>INSTRMOD</p></td>
+<td><p>VIS intrument mode: Science or Manual</p></td>
+</tr>
+<tr class="row-even"><td><p>COMPALGO</p></td>
+<td><p>Science TM compression mode: NoCompression, Co</p></td>
+</tr>
+<tr class="row-odd"><td><p>COMPPARA</p></td>
+<td><p>Science TM compression parameters: pixels/block</p></td>
+</tr>
+<tr class="row-even"><td><p>RA</p></td>
+<td><p>OSS_attEqLon</p></td>
+</tr>
+<tr class="row-odd"><td><p>DEC</p></td>
+<td><p>OSS_attEqLat</p></td>
+</tr>
+<tr class="row-even"><td><p>PA</p></td>
+<td><p>OSS_attEqPosAngle</p></td>
+</tr>
+<tr class="row-odd"><td><p>EQUINOX</p></td>
+<td><p>Standard FK5 (years), e.g. 2000.</p></td>
+</tr>
+<tr class="row-even"><td><p>SEQID</p></td>
+<td><p>VIS sequences as defined in EUCL-IFS-ICD-6-002</p></td>
+</tr>
+<tr class="row-odd"><td><p>DATE-END</p></td>
+<td><p>Inst. seq. end time in UTC</p></td>
+</tr>
+<tr class="row-even"><td><p>OBT_END1</p></td>
+<td><p>Integer, number of seconds of OBT (VIS sequence)</p></td>
+</tr>
+<tr class="row-odd"><td><p>OBT_END2</p></td>
+<td><p>Integer, number of milliseconds of OBT (VIS seq)</p></td>
+</tr>
+<tr class="row-even"><td><p>NOMCHAIN</p></td>
+<td><p>VDGT2771</p></td>
+</tr>
+<tr class="row-odd"><td><p>VSTART</p></td>
+<td><p>Index of first readout line (starting at 0)</p></td>
+</tr>
+<tr class="row-even"><td><p>VEND</p></td>
+<td><p>Index of last readout line + 1</p></td>
+</tr>
+<tr class="row-odd"><td><p>ROECFGID</p></td>
+<td><p>ROE configuration table ID</p></td>
+</tr>
+<tr class="row-even"><td><p>RSUSINID</p></td>
+<td><p>Table version of RSU SINE table used in the RSU</p></td>
+</tr>
+<tr class="row-odd"><td><p>RSUFRID</p></td>
+<td><p>Table version of RSU FREQ table used in the RSU</p></td>
+</tr>
+<tr class="row-even"><td><p>RSUSFRID</p></td>
+<td><p>Table version of RSU short FREQ table used in t</p></td>
+</tr>
+<tr class="row-odd"><td><p>RSUCFSTA</p></td>
+<td><p>Shutter unit configuration status: CLOSED_LOOP,</p></td>
+</tr>
+<tr class="row-even"><td><p>TP_STAT</p></td>
+<td><p>Trap pumping status: off, parallel, serial, mul</p></td>
+</tr>
+<tr class="row-odd"><td><p>CUSTATUS</p></td>
+<td><p>Calibration unit status: On or Off</p></td>
+</tr>
+<tr class="row-even"><td><p>CI_STAT</p></td>
+<td><p>Charge injection status: On or Off</p></td>
+</tr>
+<tr class="row-odd"><td><p>IDLTIME</p></td>
+<td><p>Time (s) between end of shutter opening or end</p></td>
+</tr>
+<tr class="row-even"><td><p>OBT_STA</p></td>
+<td><p>OBT at start time</p></td>
+</tr>
+<tr class="row-odd"><td><p>DATE-ENH</p></td>
+<td><p>UTC of LE1 Enhancement</p></td>
+</tr>
+<tr class="row-even"><td><p>AUX_VERS</p></td>
+<td><p>LE1 Enh. (AUX) Processor name &amp; version</p></td>
+</tr>
+<tr class="row-odd"><td><p>ELAT</p></td>
+<td><p>OSS_attEclipLat</p></td>
+</tr>
+<tr class="row-even"><td><p>ELONG</p></td>
+<td><p>OSS_attEclipLon</p></td>
+</tr>
+<tr class="row-odd"><td><p>POS</p></td>
+<td><p>OSS_attEclipPosAngle</p></td>
+</tr>
+<tr class="row-even"><td><p>ALPHA</p></td>
+<td><p>OSS_alpha</p></td>
+</tr>
+<tr class="row-odd"><td><p>BETA</p></td>
+<td><p>OSS_beta</p></td>
+</tr>
+<tr class="row-even"><td><p>SAA</p></td>
+<td><p>OSS_saa</p></td>
+</tr>
+<tr class="row-odd"><td><p>PATCH_ID</p></td>
+<td><p>OSS_obsPatchId</p></td>
+</tr>
+<tr class="row-even"><td><p>FOV_LAT1</p></td>
+<td><p>OSS_fovLat1</p></td>
+</tr>
+<tr class="row-odd"><td><p>FOV_LAT2</p></td>
+<td><p>OSS_fovLat2</p></td>
+</tr>
+<tr class="row-even"><td><p>FOV_LAT3</p></td>
+<td><p>OSS_fovLat3</p></td>
+</tr>
+<tr class="row-odd"><td><p>FOV_LAT4</p></td>
+<td><p>OSS_fovLat4</p></td>
+</tr>
+<tr class="row-even"><td><p>FOV_LON1</p></td>
+<td><p>OSS_fovLon1</p></td>
+</tr>
+<tr class="row-odd"><td><p>FOV_LON2</p></td>
+<td><p>OSS_fovLon2</p></td>
+</tr>
+<tr class="row-even"><td><p>FOV_LON3</p></td>
+<td><p>OSS_fovLon3</p></td>
+</tr>
+<tr class="row-odd"><td><p>FOV_LON4</p></td>
+<td><p>OSS_fovLon4</p></td>
+</tr>
+<tr class="row-even"><td><p>VS1T2043</p></td>
+<td><p>VS1T2043</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS1T2050</p></td>
+<td><p>VS1T2050</p></td>
+</tr>
+<tr class="row-even"><td><p>VS1T2020</p></td>
+<td><p>VS1T2020</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS1T2021</p></td>
+<td><p>VS1T2021</p></td>
+</tr>
+<tr class="row-even"><td><p>VS1T2028</p></td>
+<td><p>VS1T2028</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS1T2029</p></td>
+<td><p>VS1T2029</p></td>
+</tr>
+<tr class="row-even"><td><p>VS1T2036</p></td>
+<td><p>VS1T2036</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS1T2037</p></td>
+<td><p>VS1T2037</p></td>
+</tr>
+<tr class="row-even"><td><p>VS2T2043</p></td>
+<td><p>VS2T2043</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS2T2050</p></td>
+<td><p>VS2T2050</p></td>
+</tr>
+<tr class="row-even"><td><p>VS2T2020</p></td>
+<td><p>VS2T2020</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS2T2021</p></td>
+<td><p>VS2T2021</p></td>
+</tr>
+<tr class="row-even"><td><p>VS2T2028</p></td>
+<td><p>VS2T2028</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS2T2029</p></td>
+<td><p>VS2T2029</p></td>
+</tr>
+<tr class="row-even"><td><p>VS2T2036</p></td>
+<td><p>VS2T2036</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS2T2037</p></td>
+<td><p>VS2T2037</p></td>
+</tr>
+<tr class="row-even"><td><p>VS3T2043</p></td>
+<td><p>VS3T2043</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS3T2050</p></td>
+<td><p>VS3T2050</p></td>
+</tr>
+<tr class="row-even"><td><p>VS3T2020</p></td>
+<td><p>VS3T2020</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS3T2021</p></td>
+<td><p>VS3T2021</p></td>
+</tr>
+<tr class="row-even"><td><p>VS3T2028</p></td>
+<td><p>VS3T2028</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS3T2029</p></td>
+<td><p>VS3T2029</p></td>
+</tr>
+<tr class="row-even"><td><p>VS3T2036</p></td>
+<td><p>VS3T2036</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS3T2037</p></td>
+<td><p>VS3T2037</p></td>
+</tr>
+<tr class="row-even"><td><p>VS4T2043</p></td>
+<td><p>VS4T2043</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS4T2050</p></td>
+<td><p>VS4T2050</p></td>
+</tr>
+<tr class="row-even"><td><p>VS4T2020</p></td>
+<td><p>VS4T2020</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS4T2021</p></td>
+<td><p>VS4T2021</p></td>
+</tr>
+<tr class="row-even"><td><p>VS4T2028</p></td>
+<td><p>VS4T2028</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS4T2029</p></td>
+<td><p>VS4T2029</p></td>
+</tr>
+<tr class="row-even"><td><p>VS4T2036</p></td>
+<td><p>VS4T2036</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS4T2037</p></td>
+<td><p>VS4T2037</p></td>
+</tr>
+<tr class="row-even"><td><p>VS5T2043</p></td>
+<td><p>VS5T2043</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS5T2050</p></td>
+<td><p>VS5T2050</p></td>
+</tr>
+<tr class="row-even"><td><p>VS5T2020</p></td>
+<td><p>VS5T2020</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS5T2021</p></td>
+<td><p>VS5T2021</p></td>
+</tr>
+<tr class="row-even"><td><p>VS5T2028</p></td>
+<td><p>VS5T2028</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS5T2029</p></td>
+<td><p>VS5T2029</p></td>
+</tr>
+<tr class="row-even"><td><p>VS5T2036</p></td>
+<td><p>VS5T2036</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS5T2037</p></td>
+<td><p>VS5T2037</p></td>
+</tr>
+<tr class="row-even"><td><p>VS6T2043</p></td>
+<td><p>VS6T2043</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS6T2050</p></td>
+<td><p>VS6T2050</p></td>
+</tr>
+<tr class="row-even"><td><p>VS6T2020</p></td>
+<td><p>VS6T2020</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS6T2021</p></td>
+<td><p>VS6T2021</p></td>
+</tr>
+<tr class="row-even"><td><p>VS6T2028</p></td>
+<td><p>VS6T2028</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS6T2029</p></td>
+<td><p>VS6T2029</p></td>
+</tr>
+<tr class="row-even"><td><p>VS6T2036</p></td>
+<td><p>VS6T2036</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS6T2037</p></td>
+<td><p>VS6T2037</p></td>
+</tr>
+<tr class="row-even"><td><p>VS7T2043</p></td>
+<td><p>VS7T2043</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS7T2050</p></td>
+<td><p>VS7T2050</p></td>
+</tr>
+<tr class="row-even"><td><p>VS7T2020</p></td>
+<td><p>VS7T2020</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS7T2021</p></td>
+<td><p>VS7T2021</p></td>
+</tr>
+<tr class="row-even"><td><p>VS7T2028</p></td>
+<td><p>VS7T2028</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS7T2029</p></td>
+<td><p>VS7T2029</p></td>
+</tr>
+<tr class="row-even"><td><p>VS7T2036</p></td>
+<td><p>VS7T2036</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS7T2037</p></td>
+<td><p>VS7T2037</p></td>
+</tr>
+<tr class="row-even"><td><p>VS8T2043</p></td>
+<td><p>VS8T2043</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS8T2050</p></td>
+<td><p>VS8T2050</p></td>
+</tr>
+<tr class="row-even"><td><p>VS8T2020</p></td>
+<td><p>VS8T2020</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS8T2021</p></td>
+<td><p>VS8T2021</p></td>
+</tr>
+<tr class="row-even"><td><p>VS8T2028</p></td>
+<td><p>VS8T2028</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS8T2029</p></td>
+<td><p>VS8T2029</p></td>
+</tr>
+<tr class="row-even"><td><p>VS8T2036</p></td>
+<td><p>VS8T2036</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS8T2037</p></td>
+<td><p>VS8T2037</p></td>
+</tr>
+<tr class="row-even"><td><p>VS9T2043</p></td>
+<td><p>VS9T2043</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS9T2050</p></td>
+<td><p>VS9T2050</p></td>
+</tr>
+<tr class="row-even"><td><p>VS9T2020</p></td>
+<td><p>VS9T2020</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS9T2021</p></td>
+<td><p>VS9T2021</p></td>
+</tr>
+<tr class="row-even"><td><p>VS9T2028</p></td>
+<td><p>VS9T2028</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS9T2029</p></td>
+<td><p>VS9T2029</p></td>
+</tr>
+<tr class="row-even"><td><p>VS9T2036</p></td>
+<td><p>VS9T2036</p></td>
+</tr>
+<tr class="row-odd"><td><p>VS9T2037</p></td>
+<td><p>VS9T2037</p></td>
+</tr>
+<tr class="row-even"><td><p>VSAT2043</p></td>
+<td><p>VSAT2043</p></td>
+</tr>
+<tr class="row-odd"><td><p>VSAT2050</p></td>
+<td><p>VSAT2050</p></td>
+</tr>
+<tr class="row-even"><td><p>VSAT2020</p></td>
+<td><p>VSAT2020</p></td>
+</tr>
+<tr class="row-odd"><td><p>VSAT2021</p></td>
+<td><p>VSAT2021</p></td>
+</tr>
+<tr class="row-even"><td><p>VSAT2028</p></td>
+<td><p>VSAT2028</p></td>
+</tr>
+<tr class="row-odd"><td><p>VSAT2029</p></td>
+<td><p>VSAT2029</p></td>
+</tr>
+<tr class="row-even"><td><p>VSAT2036</p></td>
+<td><p>VSAT2036</p></td>
+</tr>
+<tr class="row-odd"><td><p>VSAT2037</p></td>
+<td><p>VSAT2037</p></td>
+</tr>
+<tr class="row-even"><td><p>VSBT2043</p></td>
+<td><p>VSBT2043</p></td>
+</tr>
+<tr class="row-odd"><td><p>VSBT2050</p></td>
+<td><p>VSBT2050</p></td>
+</tr>
+<tr class="row-even"><td><p>VSBT2020</p></td>
+<td><p>VSBT2020</p></td>
+</tr>
+<tr class="row-odd"><td><p>VSBT2021</p></td>
+<td><p>VSBT2021</p></td>
+</tr>
+<tr class="row-even"><td><p>VSBT2028</p></td>
+<td><p>VSBT2028</p></td>
+</tr>
+<tr class="row-odd"><td><p>VSBT2029</p></td>
+<td><p>VSBT2029</p></td>
+</tr>
+<tr class="row-even"><td><p>VSBT2036</p></td>
+<td><p>VSBT2036</p></td>
+</tr>
+<tr class="row-odd"><td><p>VSBT2037</p></td>
+<td><p>VSBT2037</p></td>
+</tr>
+<tr class="row-even"><td><p>VSCT2043</p></td>
+<td><p>VSCT2043</p></td>
+</tr>
+<tr class="row-odd"><td><p>VSCT2050</p></td>
+<td><p>VSCT2050</p></td>
+</tr>
+<tr class="row-even"><td><p>VSCT2020</p></td>
+<td><p>VSCT2020</p></td>
+</tr>
+<tr class="row-odd"><td><p>VSCT2021</p></td>
+<td><p>VSCT2021</p></td>
+</tr>
+<tr class="row-even"><td><p>VSCT2028</p></td>
+<td><p>VSCT2028</p></td>
+</tr>
+<tr class="row-odd"><td><p>VSCT2029</p></td>
+<td><p>VSCT2029</p></td>
+</tr>
+<tr class="row-even"><td><p>VSCT2036</p></td>
+<td><p>VSCT2036</p></td>
+</tr>
+<tr class="row-odd"><td><p>VSCT2037</p></td>
+<td><p>VSCT2037</p></td>
+</tr>
+<tr class="row-even"><td><p>POS_X</p></td>
+<td><p>OEM_x</p></td>
+</tr>
+<tr class="row-odd"><td><p>POS_Y</p></td>
+<td><p>OEM_y</p></td>
+</tr>
+<tr class="row-even"><td><p>POS_Z</p></td>
+<td><p>OEM_z</p></td>
+</tr>
+<tr class="row-odd"><td><p>VEL_X</p></td>
+<td><p>OEM_vx</p></td>
+</tr>
+<tr class="row-even"><td><p>VEL_Y</p></td>
+<td><p>OEM_vy</p></td>
+</tr>
+<tr class="row-odd"><td><p>VEL_Z</p></td>
+<td><p>OEM_vz</p></td>
+</tr>
+<tr class="row-even"><td><p>CALBLKID</p></td>
+<td><p>OSS_obsType</p></td>
+</tr>
+<tr class="row-odd"><td><p>CALBLKVR</p></td>
+<td><p>OSS_variant</p></td>
+</tr>
+<tr class="row-even"><td><p>DATASETR</p></td>
+<td><p>PPO DataSetRelease</p></td>
+</tr>
+<tr class="row-odd"><td><p>N_CCD</p></td>
+<td><p>Number of CCD</p></td>
+</tr>
+<tr class="row-even"><td><p>BIASSEC</p></td>
+<td><p>Offset area relative to readout, 1-based</p></td>
+</tr>
+<tr class="row-odd"><td><p>MAGZEROP</p></td>
+<td><p>zero-point</p></td>
+</tr>
+<tr class="row-even"><td><p>PHOT_ERR</p></td>
+<td><p>self calibration photometric error</p></td>
+</tr>
+<tr class="row-odd"><td><p>PHOTIRMS</p></td>
+<td><p>self calibration mag dispersion RMS</p></td>
+</tr>
+<tr class="row-even"><td><p>APERCORR</p></td>
+<td><p>self calibration aperture correction MAG_50pix - MAG_13pix</p></td>
+</tr>
+<tr class="row-odd"><td><p>APCORRMS</p></td>
+<td><p>self calibration aperture correction rms error</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head" colspan="2"><p>Extension Header For CalibratedFrame</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>XTENSION</p></td>
+<td><p>IMAGE extension</p></td>
+</tr>
+<tr class="row-odd"><td><p>BITPIX</p></td>
+<td><p>Number of bits per data pixel</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td><p>Number of data axes</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS1</p></td>
+<td><p>Length of data axis 1</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS2</p></td>
+<td><p>Length of data axis 2</p></td>
+</tr>
+<tr class="row-odd"><td><p>PCOUNT</p></td>
+<td><p>Required keyword; must = 0</p></td>
+</tr>
+<tr class="row-even"><td><p>GCOUNT</p></td>
+<td><p>Required keyword; must = 1</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXTNAME</p></td>
+<td><p>Format: CCD row-CCD column.quadrant id, e.g. 2.3-H</p></td>
+</tr>
+<tr class="row-even"><td><p>DETID</p></td>
+<td><p>CCD-ID field from science TM (0-35)</p></td>
+</tr>
+<tr class="row-odd"><td><p>CCDID</p></td>
+<td><p>e.g. Detector ID, e.g. ‘0-0’, ‘1-1’ … ‘6-6’</p></td>
+</tr>
+<tr class="row-even"><td><p>ROEID</p></td>
+<td><p>ROE ID: 1-12</p></td>
+</tr>
+<tr class="row-odd"><td><p>ROECTV</p></td>
+<td><p>ROE configuration table version</p></td>
+</tr>
+<tr class="row-even"><td><p>BUNIT</p></td>
+<td><p>Pixel data unit, e.g. ‘electrons’ or ‘adu’</p></td>
+</tr>
+<tr class="row-odd"><td><p>PRESCANX</p></td>
+<td><p>number of serial prescan pixels, e.g 51</p></td>
+</tr>
+<tr class="row-even"><td><p>OVRSCANX</p></td>
+<td><p>number of serial overscan pixels, e.g 29</p></td>
+</tr>
+<tr class="row-odd"><td><p>OVRSCANY</p></td>
+<td><p>number of parallel overscan pixels, e.g 20</p></td>
+</tr>
+<tr class="row-even"><td><p>EXPDUR1</p></td>
+<td><p>Nominal/Short, nominal with CI, Flat: duration</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXPDUR2</p></td>
+<td><p>Nominal/Short, nominal with CI, Flat: duration</p></td>
+</tr>
+<tr class="row-even"><td><p>CRVAL1</p></td>
+<td><p>Right ascension at ref pixel</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRVAL2</p></td>
+<td><p>Declination at ref pixel</p></td>
+</tr>
+<tr class="row-even"><td><p>CRPIX1</p></td>
+<td><p>Reference pixel x coordinate</p></td>
+</tr>
+<tr class="row-odd"><td><p>CRPIX2</p></td>
+<td><p>Reference pixel y coordinate</p></td>
+</tr>
+<tr class="row-even"><td><p>CD1_1</p></td>
+<td><p>Translation matrix element</p></td>
+</tr>
+<tr class="row-odd"><td><p>CD1_2</p></td>
+<td><p>Translation matrix element</p></td>
+</tr>
+<tr class="row-even"><td><p>CD2_1</p></td>
+<td><p>Translation matrix element</p></td>
+</tr>
+<tr class="row-odd"><td><p>CD2_2</p></td>
+<td><p>Translation matrix element</p></td>
+</tr>
+<tr class="row-even"><td><p>CTYPE1</p></td>
+<td><p>Coordinamte 1 type</p></td>
+</tr>
+<tr class="row-odd"><td><p>CTYPE2</p></td>
+<td><p>Coordinamte 2 type</p></td>
+</tr>
+<tr class="row-even"><td><p>CUNIT1</p></td>
+<td><p>Physical units of CRVAL1</p></td>
+</tr>
+<tr class="row-odd"><td><p>CUNIT2</p></td>
+<td><p>Physical units of CRVAL2</p></td>
+</tr>
+<tr class="row-even"><td><p>WCSAXES</p></td>
+<td><p>Number of coordinate axes</p></td>
+</tr>
+<tr class="row-odd"><td><p>CMPRTSCI</p></td>
+<td><p>Quadrant image compression ratio obtained on-board</p></td>
+</tr>
+<tr class="row-even"><td><p>GAIN</p></td>
+<td><p>Maximum equivalent gain (e-/ADU)</p></td>
+</tr>
+<tr class="row-odd"><td><p>RDNOISE</p></td>
+<td><p>Read out Noise</p></td>
+</tr>
+<tr class="row-even"><td><p>RA</p></td>
+<td><p>Commanded FPA pointing right ascension (deg)</p></td>
+</tr>
+<tr class="row-odd"><td><p>DEC</p></td>
+<td><p>Commanded FPA pointing declination (deg)</p></td>
+</tr>
+<tr class="row-even"><td><p>PA</p></td>
+<td><p>Commanded FPA pointing position angle (deg)</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXPTIME</p></td>
+<td><p>Commanded integration time in seconds, e.g. 565.0</p></td>
+</tr>
+<tr class="row-even"><td><p>SATLEVEL</p></td>
+<td><p>Pixel saturation level in e-</p></td>
+</tr>
+<tr class="row-odd"><td><p>SATURATE</p></td>
+<td><p>Pixel saturation level in ADU</p></td>
+</tr>
+<tr class="row-even"><td><p>BIAS_TOP</p></td>
+<td><p>bias_cfg[“main_bias_line_end”]</p></td>
+</tr>
+<tr class="row-odd"><td><p>BIAS_BTM</p></td>
+<td><p>bias_cfg[“main_bias_line_start”]</p></td>
+</tr>
+<tr class="row-even"><td><p>BIAS_LFT</p></td>
+<td><p>bias_cfg[“main_bias_col_start”]</p></td>
+</tr>
+<tr class="row-odd"><td><p>BIAS_RGT</p></td>
+<td><p>bias_cfg[“main_bias_col_end”]</p></td>
+</tr>
+<tr class="row-even"><td><p>GAINCORR</p></td>
+<td><p>ref_gain/cal_gain</p></td>
+</tr>
+<tr class="row-odd"><td><p>LSFCORR</p></td>
+<td><p>True if the LargeScaleFlat corection was applied</p></td>
+</tr>
+<tr class="row-even"><td><p>COSMICPC</p></td>
+<td><p>percent of COSMIC flagged pixels in extension</p></td>
+</tr>
+<tr class="row-odd"><td><p>STDCRMS</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>NUMBRMS</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>AVGRESID</p></td>
+<td><p>VIS mean residual</p></td>
+</tr>
+<tr class="row-even"><td><p>PV1_1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_1</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV1_2</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV1_4</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_4</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV1_5</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_5</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV1_6</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_6</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV1_7</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_7</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV1_8</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_8</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV1_9</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_9</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV1_10</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_10</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>RA_COMM</p></td>
+<td><p>commanding pointing RA</p></td>
+</tr>
+<tr class="row-odd"><td><p>DEC_COMM</p></td>
+<td><p>commanding pointing DEC</p></td>
+</tr>
+<tr class="row-even"><td><p>PA_COMM</p></td>
+<td><p>commanding position angle</p></td>
+</tr>
+<tr class="row-odd"><td><p>REFCAT</p></td>
+<td><p>reference star catalogue file</p></td>
+</tr>
+<tr class="row-even"><td><p>FPAMODEL</p></td>
+<td><p>fpa model file</p></td>
+</tr>
+<tr class="row-odd"><td><p>MAGZEROP</p></td>
+<td><p>zero-point</p></td>
+</tr>
+<tr class="row-even"><td><p>PHOT_ERR</p></td>
+<td><p>self calibration photometric error</p></td>
+</tr>
+<tr class="row-odd"><td><p>PHOTIRMS</p></td>
+<td><p>self calibration mag dispersion RMS</p></td>
+</tr>
+<tr class="row-even"><td><p>APERCORR</p></td>
+<td><p>self calibration aperture correction MAG_50pix - MAG_13pix</p></td>
+</tr>
+<tr class="row-odd"><td><p>APCORRMS</p></td>
+<td><p>self calibration aperture correction rms error</p></td>
+</tr>
+<tr class="row-even"><td><p>FLXSCALE</p></td>
+<td><p>Flux scaling for stacked exposure</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="weight-map">
+<h3>Weight Map<a class="headerlink" href="#weight-map" title="Permalink to this heading">¶</a></h3>
+<p>When combining multiple dithered exposures from separate detectors with gaps it becomes important to assign a “confidence” to each detector pixel so that overlapping exposures can be
+combined and the noise level at each pixel can be correctly estimated.
+When combining individual exposures into stacks, this is the product to use as a weight map.</p>
+<p>Internally, the VIS processing function uses relative “weight maps”, which are defined as <span class="math notranslate nohighlight">\(w_j \propto \frac{1}{{\sigma_{j}}^{2}}\)</span>,
+where <span class="math notranslate nohighlight">\(\sigma_j\)</span> is the standard deviation (or “RMS”) of the <span class="math notranslate nohighlight">\(j_{th}\)</span> pixel.</p>
+<p>At the end it corresponds to the small scale flat (PRNU) with all pixels having the invalid flag set to 0. This corresponds only to the background, not the object.</p>
+<section id="id1">
+<h4>Data Header<a class="headerlink" href="#id1" title="Permalink to this heading">¶</a></h4>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head" colspan="2"><p>Primary Header for Weight Map</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>SIMPLE</p></td>
+<td><p>conforms to FITS standard</p></td>
+</tr>
+<tr class="row-odd"><td><p>BITPIX</p></td>
+<td><p>array data type</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td><p>number of array dimensions</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXTEND</p></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head" colspan="2"><p>Extension Header for Weight Map</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>XTENSION</p></td>
+<td><p>Image extension</p></td>
+</tr>
+<tr class="row-odd"><td><p>BITPIX</p></td>
+<td><p>array data type</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td><p>number of array dimensions</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS1</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS2</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PCOUNT</p></td>
+<td><p>Number of parameters</p></td>
+</tr>
+<tr class="row-even"><td><p>GCOUNT</p></td>
+<td><p>Number of groups</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXTNAME</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>CCDID</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>WCSAXES</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>CTYPE1</p></td>
+<td><p>Coordinamte 1 type</p></td>
+</tr>
+<tr class="row-odd"><td><p>CTYPE2</p></td>
+<td><p>Coordinamte 2 type</p></td>
+</tr>
+<tr class="row-even"><td><p>CUNIT1</p></td>
+<td><p>Physical units of CRVAL1</p></td>
+</tr>
+<tr class="row-odd"><td><p>CUNIT2</p></td>
+<td><p>Physical units of CRVAL2</p></td>
+</tr>
+<tr class="row-even"><td><p>CRPIX1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>CRPIX2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>CD1_1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>CD1_2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>CD2_1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>CD2_2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>CRVAL1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>CRVAL2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>STDCRMS</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>NUMBRMS</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>AVGRESID</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV1_1</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV2_1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV1_2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV2_2</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV1_4</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV2_4</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV1_5</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV2_5</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV1_6</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV2_6</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV1_7</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV2_7</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV1_8</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV2_8</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV1_9</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV2_9</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV1_10</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV2_10</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>RA_COMM</p></td>
+<td><p>commanding pointing RA</p></td>
+</tr>
+<tr class="row-even"><td><p>DEC_COMM</p></td>
+<td><p>commanding pointing DEC</p></td>
+</tr>
+<tr class="row-odd"><td><p>PA_COMM</p></td>
+<td><p>commanding position angle</p></td>
+</tr>
+<tr class="row-even"><td><p>RA</p></td>
+<td><p>reconstructed pointing RA</p></td>
+</tr>
+<tr class="row-odd"><td><p>DEC</p></td>
+<td><p>reconstructed pointing DEC</p></td>
+</tr>
+<tr class="row-even"><td><p>PA</p></td>
+<td><p>reconstructed position angle</p></td>
+</tr>
+<tr class="row-odd"><td><p>REFCAT</p></td>
+<td><p>reference star catalogue file</p></td>
+</tr>
+<tr class="row-even"><td><p>FPAMODEL</p></td>
+<td><p>fpa model file</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="background-map">
+<h3>Background Map<a class="headerlink" href="#background-map" title="Permalink to this heading">¶</a></h3>
+<p>The background map delivered is calculated using NoiseChisel.</p>
+<p>In PF V15.0.4 the background calculation changes, using NoiseChisel instead of SExtractor background check image.</p>
+<p>NoiseChisel seems to capture the straylight very well.</p>
+<p>As NoiseChisel is more sensitive to cosmic we have implemented some fall-back in case of crash.
+The type of background calculation can be found in the <span class="xref std std-ref">VisAnalysisResults</span> associated with these different values:</p>
+<ul class="simple">
+<li><p>NC1 : NoiseChisel methode 1</p></li>
+<li><p>NC2 : NoiseChisel methode 2</p></li>
+<li><p>HISTMODE : Mod of the image</p></li>
+<li><p>SExtractor : SourceExtractor background</p></li>
+</ul>
+<section id="id2">
+<h4>Data Header<a class="headerlink" href="#id2" title="Permalink to this heading">¶</a></h4>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head" colspan="2"><p>Primary Header for Background Map</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>SIMPLE</p></td>
+<td><p>This is a FITS file</p></td>
+</tr>
+<tr class="row-odd"><td><p>BITPIX</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>EXTEND</p></td>
+<td><p>This file may contain FITS extensions</p></td>
+</tr>
+<tr class="row-even"><td><p>NEXTEND</p></td>
+<td><p>Number of extensions</p></td>
+</tr>
+<tr class="row-odd"><td><p>MAGZEROP</p></td>
+<td><p>zero-point</p></td>
+</tr>
+<tr class="row-even"><td><p>PHOT_ERR</p></td>
+<td><p>self calibration photometric error</p></td>
+</tr>
+<tr class="row-odd"><td><p>PHOTIRMS</p></td>
+<td><p>self calibration mag dispersion RMS</p></td>
+</tr>
+<tr class="row-even"><td><p>APERCORR</p></td>
+<td><p>self calibration aperture correction MAG_50pix - MAG_13pix</p></td>
+</tr>
+<tr class="row-odd"><td><p>APCORRMS</p></td>
+<td><p>self calibration aperture correction rms error</p></td>
+</tr>
+<tr class="row-even"><td><p>EXPTIME</p></td>
+<td><p>Commanded integration time in seconds, e.g. 565.0</p></td>
+</tr>
+</tbody>
+</table>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head" colspan="2"><p>Extension Header for Background Map</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>XTENSION</p></td>
+<td><p>Image extension</p></td>
+</tr>
+<tr class="row-odd"><td><p>BITPIX</p></td>
+<td><p>array data type</p></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS</p></td>
+<td><p>number of array dimensions</p></td>
+</tr>
+<tr class="row-odd"><td><p>NAXIS1</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>NAXIS2</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PCOUNT</p></td>
+<td><p>Number of parameters</p></td>
+</tr>
+<tr class="row-even"><td><p>GCOUNT</p></td>
+<td><p>Number of groups</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXTNAME</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>DETID</p></td>
+<td><p>CCD-ID field from science TM (0-35)</p></td>
+</tr>
+<tr class="row-odd"><td><p>CCDID</p></td>
+<td><p>Detector ID, e.g. ‘0-0’, ‘1-1’ … ‘6-6’</p></td>
+</tr>
+<tr class="row-even"><td><p>ROEID</p></td>
+<td><p>ROE ID: 1-12</p></td>
+</tr>
+<tr class="row-odd"><td><p>ROECTV</p></td>
+<td><p>ROE configuration table version</p></td>
+</tr>
+<tr class="row-even"><td><p>BUNIT</p></td>
+<td><p>Pixel data unit, e.g. ‘electrons’ or ‘adu’</p></td>
+</tr>
+<tr class="row-odd"><td><p>PRESCANX</p></td>
+<td><p>Number of serial prescan pixels, e.g 51</p></td>
+</tr>
+<tr class="row-even"><td><p>OVRSCANX</p></td>
+<td><p>Number of serial overscan pixels, e.g 29</p></td>
+</tr>
+<tr class="row-odd"><td><p>OVRSCANY</p></td>
+<td><p>Number of parallel overscan pixels, e.g 20</p></td>
+</tr>
+<tr class="row-even"><td><p>EXPDUR1</p></td>
+<td><p>Nominal/Short, nominal with CI, Flat: duration</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXPDUR2</p></td>
+<td><p>Nominal/Short, nominal with CI, Flat: duration</p></td>
+</tr>
+<tr class="row-even"><td><p>CRVAL1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>CRVAL2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>CRPIX1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>CRPIX2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>CD1_1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>CD1_2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>CD2_1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>CD2_2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>CTYPE1</p></td>
+<td><p>Coordinamte 1 type</p></td>
+</tr>
+<tr class="row-odd"><td><p>CTYPE2</p></td>
+<td><p>Coordinamte 2 type</p></td>
+</tr>
+<tr class="row-even"><td><p>CUNIT1</p></td>
+<td><p>Physical units of CRVAL1</p></td>
+</tr>
+<tr class="row-odd"><td><p>CUNIT2</p></td>
+<td><p>Physical units of CRVAL2</p></td>
+</tr>
+<tr class="row-even"><td><p>WCSAXES</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>CMPRTSCI</p></td>
+<td><p>Quadrant image compression ratio obtained on-board</p></td>
+</tr>
+<tr class="row-even"><td><p>GAIN</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>RDNOISE</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>RA</p></td>
+<td><p>reconstructed pointing RA</p></td>
+</tr>
+<tr class="row-odd"><td><p>DEC</p></td>
+<td><p>reconstructed pointing DEC</p></td>
+</tr>
+<tr class="row-even"><td><p>PA</p></td>
+<td><p>reconstructed position angle</p></td>
+</tr>
+<tr class="row-odd"><td><p>EXPTIME</p></td>
+<td><p>Commanded integration time in seconds, e.g. 565.0</p></td>
+</tr>
+<tr class="row-even"><td><p>SATLEVEL</p></td>
+<td><p>pixel saturation level in e-</p></td>
+</tr>
+<tr class="row-odd"><td><p>SATURATE</p></td>
+<td><p>pixel saturation level in ADU</p></td>
+</tr>
+<tr class="row-even"><td><p>BIAS_TOP</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>BIAS_BTM</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>BIAS_LFT</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>BIAS_RGT</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>GAINCORR</p></td>
+<td><p>ref_gain/cal_gain</p></td>
+</tr>
+<tr class="row-odd"><td><p>BIASLVLE</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>BIASRONE</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>BIASLVLF</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>BIASRONF</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>BIASLVLG</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>BIASRONG</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>BIASLVLH</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>BIASRONH</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>LSFCORR</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>COSMICPC</p></td>
+<td><p>percent of COSMIC flagged pixels in extension</p></td>
+</tr>
+<tr class="row-odd"><td><p>STDCRMS</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>NUMBRMS</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>AVGRESID</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV1_1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_1</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV1_2</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV1_4</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_4</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV1_5</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_5</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV1_6</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_6</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV1_7</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_7</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV1_8</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_8</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV1_9</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_9</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>PV1_10</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>PV2_10</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>RA_COMM</p></td>
+<td><p>Commanding pointing RA</p></td>
+</tr>
+<tr class="row-odd"><td><p>DEC_COMM</p></td>
+<td><p>Commanding pointing DEC</p></td>
+</tr>
+<tr class="row-even"><td><p>PA_COMM</p></td>
+<td><p>Commanding position angle</p></td>
+</tr>
+<tr class="row-odd"><td><p>REFCAT</p></td>
+<td><p>reference star catalogue file</p></td>
+</tr>
+<tr class="row-even"><td><p>FPAMODEL</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>MAGZEROP</p></td>
+<td><p>zero-point</p></td>
+</tr>
+<tr class="row-even"><td><p>PHOT_ERR</p></td>
+<td><p>self calibration photometric error</p></td>
+</tr>
+<tr class="row-odd"><td><p>PHOTIRMS</p></td>
+<td><p>self calibration mag dispersion RMS</p></td>
+</tr>
+<tr class="row-even"><td><p>APERCORR</p></td>
+<td><p>self calibration aperture correction MAG_50pix - MAG_13pix</p></td>
+</tr>
+<tr class="row-odd"><td><p>APCORRMS</p></td>
+<td><p>self calibration aperture correction rms error</p></td>
+</tr>
+<tr class="row-even"><td><p>FLXSCALE</p></td>
+<td><p>Flux scaling for stacked exposure</p></td>
+</tr>
+<tr class="row-odd"><td><p>CCD_RA</p></td>
+<td><p>CCD center right ascension</p></td>
+</tr>
+<tr class="row-even"><td><p>CCD_DEC</p></td>
+<td><p>CCD center declination</p></td>
+</tr>
+<tr class="row-odd"><td><p>BKG_MED</p></td>
+<td><p>CCD bkg median value in MJY/sr</p></td>
+</tr>
+<tr class="row-even"><td><p>BKG_MAD</p></td>
+<td><p>CCD bkg median absolute deviation in MJy/sr</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../../index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Vis Calibrated Quad Frame Product</a><ul>
+<li><a class="reference internal" href="#data-product-name">Data product name</a></li>
+<li><a class="reference internal" href="#data-product-custodian">Data product custodian</a></li>
+<li><a class="reference internal" href="#name-of-the-schema-file">Name of the Schema file</a></li>
+<li><a class="reference internal" href="#last-edited-for-dpdd-version">Last Edited for DPDD Version</a></li>
+<li><a class="reference internal" href="#processing-element-s-creating-using-the-data-product">Processing Element(s) creating/using the data product</a></li>
+<li><a class="reference internal" href="#processing-function-using-the-data-product">Processing function using the data product</a></li>
+<li><a class="reference internal" href="#proposed-for-inclusion-in-eas-sas">Proposed for inclusion in EAS/SAS</a></li>
+<li><a class="reference internal" href="#data-product-elements">Data product elements</a></li>
+<li><a class="reference internal" href="#detailed-description-of-the-data-product">Detailed description of the data product</a><ul>
+<li><a class="reference internal" href="#changes-introduced-by-the-pf-version">Changes introduced by the PF version</a><ul>
+<li><a class="reference internal" href="#pf-14-0">PF 14.0</a></li>
+<li><a class="reference internal" href="#pf-15-0">PF 15.0</a></li>
+<li><a class="reference internal" href="#pf-17-0">PF 17.0</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#calibrated-vis-individual-exposure">Calibrated VIS individual exposure</a><ul>
+<li><a class="reference internal" href="#sci-extension">SCI extension</a></li>
+<li><a class="reference internal" href="#rms-extension">RMS extension</a></li>
+<li><a class="reference internal" href="#flg-extension">FLG extension</a></li>
+<li><a class="reference internal" href="#data-header">Data Header</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#weight-map">Weight Map</a><ul>
+<li><a class="reference internal" href="#id1">Data Header</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#background-map">Background Map</a><ul>
+<li><a class="reference internal" href="#id2">Data Header</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="vis_calibratedframecatalog.html"
+                          title="previous chapter">Vis Calibrated Catalogue Product</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="../../nirdpd/nirindex.html"
+                          title="next chapter">NIR Data Products</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../../_sources/visdpd/dpcards/vis_calibratedquadframe.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="../../nirdpd/nirindex.html" title="NIR Data Products"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="vis_calibratedframecatalog.html" title="Vis Calibrated Catalogue Product"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../visindex.html" >VIS Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Vis Calibrated Quad Frame Product</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>Introduction &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/classic.css" />
+    
+    <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+    <script src="../_static/jquery.js"></script>
+    <script src="../_static/underscore.js"></script>
+    <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
+    
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="PHZ PF output catalog product for WL" href="dpcards/phz_phzpfoutputcatalog.html" />
+    <link rel="prev" title="PHZ Data Products" href="phzindex.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="dpcards/phz_phzpfoutputcatalog.html" title="PHZ PF output catalog product for WL"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="phzindex.html" title="PHZ Data Products"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="phzindex.html" accesskey="U">PHZ Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Introduction</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="introduction">
+<span id="phzintro"></span><h1>Introduction<a class="headerlink" href="#introduction" title="Permalink to this heading">¶</a></h1>
+<p>The PHZ PF is the Euclid SGS processing module responsible for receiving the
+photometry and morphology information from MER and producing the photometric
+redshift PDF to be used by LE3, the star spectral energy distributions to be
+used for PSF modeling by SHE and the physical parameters to be stored in the
+Euclid catalog. The following context diagram demonstrates the interfaces of the
+PHZ PF with the other Euclid processing functions.</p>
+<img alt="../_images/PHZContextDiagram.png" src="../_images/PHZContextDiagram.png" />
+<p>The main input of the PHZ PF is the <a class="reference internal" href="../merdpd/dpcards/mer_finalcatalog.html#merfinalcatalog"><span class="std std-ref">MER Final Catalog</span></a>
+which contains the photometry and morphology information, as produced by MER PF.</p>
+<p>The other input coming from another PF is the
+SHE Raw Measurements Catalogs which
+are produced by SHE based on <a class="reference internal" href="dpcards/phz_phzpfoutputcatalog.html#phzpfoutputcatalog"><span class="std std-ref">PHZ PF output catalog product for WL</span></a> computed for each Tile.</p>
+<blockquote>
+<div><p>As SHE was not run for Q1, this step is omitted.</p>
+</div></blockquote>
+<p>In a second time, these input allow to compute the mean redshift and density
+distribution n(z) for the tomographic bins to be used by LE3 PFs. This step is not run in Q1</p>
+<p>The rest of the input products come from EAS and are static models which
+constitute the configuration input of the PHZ PF processing elements. They are
+ingest in the EAS manually and their specific instances are directly referred in the IAL workflow description.</p>
+<dl class="simple">
+<dt>For each input catalog the PHZ PF produces a <a class="reference internal" href="dpcards/phz_phzpfoutputcatalog.html#phzpfoutputcatalog"><span class="std std-ref">PHZ PF output catalog product for WL</span></a> a</dt><dd><p><a class="reference internal" href="dpcards/phz_phzpfoutputforl3.html#phzpfoutputforl3"><span class="std std-ref">PHZ PF output catalog product for LE3</span></a> catalogs and a DpdPhzAnalysisResult (not distributed for Q1)  validation report.</p>
+</dd>
+</dl>
+<p>The columns of these catalogs are split between different files in order to
+simplify the retrieval and the use by the L3 PFs (see the corresponding
+descriptions for details).</p>
+<p>Furthermore the PHZ PF is also in charge of producing the
+PHZBinMeanRedshift. This product contains
+the redshift distribution and mean values for each tomographic bin.
+The main difference in the way the Bin Mean Redshift are produced with
+respect to the PHZ PF Output catalogs, is that they have to
+be computed on the full sky, accumulating PHZCoAddedPDZBiasMap partial
+results produced along each of the PHZ PF Output catalogs.</p>
+<p>Details of the pipelines involved into the PHZ PF are depicted in the following picture:</p>
+<img alt="../_images/PHZDetailsDiagram.png" src="../_images/PHZDetailsDiagram.png" />
+<p>The following subsections describe the above data products in detail.</p>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="phzindex.html"
+                          title="previous chapter">PHZ Data Products</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="dpcards/phz_phzpfoutputcatalog.html"
+                          title="next chapter">PHZ PF output catalog product for WL</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../_sources/phzdpd/phzintro.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="dpcards/phz_phzpfoutputcatalog.html" title="PHZ PF output catalog product for WL"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="phzindex.html" title="PHZ Data Products"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="phzindex.html" >PHZ Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Introduction</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

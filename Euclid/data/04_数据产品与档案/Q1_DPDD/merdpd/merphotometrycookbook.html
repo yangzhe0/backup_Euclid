@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>MER Photometry Cookbook &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/classic.css" />
+    
+    <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+    <script src="../_static/jquery.js"></script>
+    <script src="../_static/underscore.js"></script>
+    <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
+    <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="MER Morphology Cookbook" href="mermorphologycookbook.html" />
+    <link rel="prev" title="Introduction" href="merintro.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="mermorphologycookbook.html" title="MER Morphology Cookbook"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="merintro.html" title="Introduction"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="merindex.html" accesskey="U">MER Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">MER Photometry Cookbook</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="mer-photometry-cookbook">
+<span id="merphotometrycookbook"></span><h1>MER Photometry Cookbook<a class="headerlink" href="#mer-photometry-cookbook" title="Permalink to this heading">¶</a></h1>
+<section id="introduction">
+<h2>Introduction<a class="headerlink" href="#introduction" title="Permalink to this heading">¶</a></h2>
+<p>The MER <a class="reference internal" href="../acronyms.html#term-Pipeline"><span class="xref std std-term">Pipeline</span></a> performs four kinds of photometric measurements:</p>
+<ul class="simple">
+<li><p>Aperture photometry, using A-PHOT
+(<a class="reference external" href="https://ui.adsabs.harvard.edu/abs/2019A&amp;A...622A.169M">Merlin et al. 2019</a>);</p></li>
+<li><p>Template-fitting photometry, using T-PHOT
+(<a class="reference external" href="https://ui.adsabs.harvard.edu/abs/2015A&amp;A...582A..15M">Merlin et al. 2015</a>,
+<a class="reference external" href="https://ui.adsabs.harvard.edu/abs/2016A&amp;A...595A..97M">2016</a>);</p></li>
+<li><p>Model-fitting photometry, using SourceXtractor++ and a Sersic model applied
+to all photometric bands
+(<a class="reference external" href="https://ui.adsabs.harvard.edu/abs/2022arXiv221202428K">Kuemmel et al. 2022</a>);</p></li>
+<li><p>PSF fitting photometry in the VIS band.</p></li>
+</ul>
+<p>Sources are detected in the VIS <span class="xref std std-ref">detection mosaic</span>
+and in a NIR-stack <span class="xref std std-ref">detection mosaic</span> (the VIS
+detection has the priority). The <code class="docutils literal notranslate"><span class="pre">VIS_DET</span></code> column in the
+<a class="reference internal" href="dpcards/mer_finalcatalog.html#merfinalcatalog"><span class="std std-ref">MER final catalog</span></a> provides the information about the
+provenance of each source.</p>
+<p>The scope of this cookbook is to give the user a quick overview on how to use
+the photometric information stored in the
+<a class="reference internal" href="dpcards/mer_finalcatalog.html#merfinalcatalog"><span class="std std-ref">MER final catalog</span></a>.</p>
+</section>
+<section id="main-information-from-the-mer-final-catalog">
+<h2>Main information from the MER final catalog<a class="headerlink" href="#main-information-from-the-mer-final-catalog" title="Permalink to this heading">¶</a></h2>
+<p>The <a class="reference internal" href="dpcards/mer_finalcatalog.html#merfinalcatalog"><span class="std std-ref">MER final catalog</span></a> provides the following
+information:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">FLUX_DETECTION_TOTAL</span></code>: flux measured within a Kron aperture in the
+<span class="xref std std-ref">detection mosaic</span> (VIS mosaic or NIR-stack mosaic,
+as indicated by the <code class="docutils literal notranslate"><span class="pre">VIS_DET</span></code> flag). It corresponds to the good old
+<code class="docutils literal notranslate"><span class="pre">FLUX_AUTO</span></code> in SExtractor.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">FLUX</span> <span class="pre">SEGMENTATION</span></code>: flux within the segmented pixels of a source
+(<code class="docutils literal notranslate"><span class="pre">FLUX_ISO</span></code> in SExtractor).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">FLUX_&lt;band&gt;_nFWHM_APER</span></code>: these are fluxes measured in fixed circular
+apertures on images PSF-matched to the one with the worst resolution
+(typically EXT u). The apertures have a diameter of n FWHM of the worst
+band PSF, with n=1,2,3,4, and they are computed individually
+source by source (because the PSF varies across the FoV). The <code class="docutils literal notranslate"><span class="pre">FWHM</span></code> column
+lists the value in arcseconds used for each source.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">FLUX_&lt;band&gt;_TEMPLFIT</span></code>: fluxes from template-fitting run on the given band.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">FLUX_VIS_TO_&lt;band&gt;_TEMPLFIT</span></code>: fluxes from template-fitting run on the VIS
+image smoothed to the resolution of the given band. This is only useful to
+compute colors from template-fitting.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">FLUX_&lt;band&gt;_SERSIC</span></code>: fluxes from model-fitting (single Sersic models)
+obtained using SourceXtractor++.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">FLUX_VIS_PSF</span></code>: fluxes from PSF-fitting on VIS only.</p></li>
+</ul>
+<p>For all these flux estimates, the corresponding uncertainties are given in the
+columns named <code class="docutils literal notranslate"><span class="pre">FLUXERR_*</span></code>. All fluxes in the
+<a class="reference internal" href="dpcards/mer_finalcatalog.html#merfinalcatalog"><span class="std std-ref">MER final catalog</span></a> are in <span class="math notranslate nohighlight">\({\mu}Jy\)</span>.</p>
+</section>
+<section id="photometry-flags">
+<h2>Photometry flags<a class="headerlink" href="#photometry-flags" title="Permalink to this heading">¶</a></h2>
+<p>The reference photometic measurement is given by the <code class="docutils literal notranslate"><span class="pre">FLUX_DETECTION_TOTAL</span></code>
+column. It contains the flux measured within a Kron aperture in the
+<span class="xref std std-ref">detection mosaic</span>. To assess the reliability of
+<code class="docutils literal notranslate"><span class="pre">FLUX_DETECTION_TOTAL</span></code>, we provide a binary flag, <code class="docutils literal notranslate"><span class="pre">DET_QUALITY_FLAG</span></code>, that
+encodes the following information:</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Bit set</p></th>
+<th class="head"><p>Integer</p></th>
+<th class="head"><p>Descriptiom</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1</p></td>
+<td><p>1</p></td>
+<td><p>Source contaminated by close neighbors or has bad pixels</p></td>
+</tr>
+<tr class="row-odd"><td><p>2</p></td>
+<td><p>2</p></td>
+<td><p>Source blended with another one (must comply with <code class="docutils literal notranslate"><span class="pre">PARENT_ID</span></code> ≠ -1)</p></td>
+</tr>
+<tr class="row-even"><td><p>3</p></td>
+<td><p>4</p></td>
+<td><p>Source saturated</p></td>
+</tr>
+<tr class="row-odd"><td><p>4</p></td>
+<td><p>8</p></td>
+<td><p>Source close to a border</p></td>
+</tr>
+<tr class="row-even"><td><p>8</p></td>
+<td><p>128</p></td>
+<td><p>Source within the VIS bright star mask</p></td>
+</tr>
+<tr class="row-odd"><td><p>9</p></td>
+<td><p>256</p></td>
+<td><p>Source within the NIR bright star mask</p></td>
+</tr>
+<tr class="row-even"><td><p>10</p></td>
+<td><p>512</p></td>
+<td><p>Source within an extended object area</p></td>
+</tr>
+<tr class="row-odd"><td><p>11</p></td>
+<td><p>1024</p></td>
+<td><p>Source skipped by the deblending algorithm due to large pixel size</p></td>
+</tr>
+</tbody>
+</table>
+<p>Note that <code class="docutils literal notranslate"><span class="pre">DET_QUALITY_FLAG</span></code> contains more information than the single-band
+flags, <code class="docutils literal notranslate"><span class="pre">FLAG_&lt;band&gt;</span></code> (e.g <code class="docutils literal notranslate"><span class="pre">FLAG_VIS</span></code>, <code class="docutils literal notranslate"><span class="pre">FLAG_Y</span></code>, <code class="docutils literal notranslate"><span class="pre">FLAG_G_EXT_DECAM</span></code>),
+that only use bits from 1 to 4:</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Bit set</p></th>
+<th class="head"><p>Integer</p></th>
+<th class="head"><p>Descriptiom</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1</p></td>
+<td><p>1</p></td>
+<td><p>Source contaminated by closer neighbors or has bad pixels</p></td>
+</tr>
+<tr class="row-odd"><td><p>2</p></td>
+<td><p>2</p></td>
+<td><p>Source blended with another one (must comply with <code class="docutils literal notranslate"><span class="pre">PARENT_ID</span></code> ≠ -1)</p></td>
+</tr>
+<tr class="row-even"><td><p>3</p></td>
+<td><p>4</p></td>
+<td><p>Source saturated</p></td>
+</tr>
+<tr class="row-odd"><td><p>4</p></td>
+<td><p>8</p></td>
+<td><p>Source close to a border</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="how-to-get-the-photometry-you-need">
+<h2>How to get the photometry you need?<a class="headerlink" href="#how-to-get-the-photometry-you-need" title="Permalink to this heading">¶</a></h2>
+<section id="colors">
+<h3>Colors<a class="headerlink" href="#colors" title="Permalink to this heading">¶</a></h3>
+<p>Colors can be obtained in three ways:</p>
+<ul>
+<li><p>Using aperture photometry: e.g.</p>
+<div class="math notranslate nohighlight" id="equation-phot-cookbook-equ-1">
+<span class="eqno">(1)<a class="headerlink" href="#equation-phot-cookbook-equ-1" title="Permalink to this equation">¶</a></span>\[\textrm{H} - \textrm{g} = -2.5 \times \log_{10}\left(\frac{\textrm{FLUX_H_nFWHM_APER}}{\textrm{FLUX_g_nFWHM_APER}}\right)\]</div>
+<p>This is a color obtained with fixed apertures on PSF-matched images.</p>
+</li>
+<li><p>Using template fitting, with VIS only: e.g.</p>
+<div class="math notranslate nohighlight" id="equation-phot-cookbook-equ-2">
+<span class="eqno">(2)<a class="headerlink" href="#equation-phot-cookbook-equ-2" title="Permalink to this equation">¶</a></span>\[\textrm{H} - \textrm{VIS} = -2.5 \times \log_{10}\left(\frac{\textrm{FLUX_H_TEMPLFIT}}{\textrm{FLUX_VIS_TO_H_TEMPLFIT}}\right)\]</div>
+<p>This is a color obtained with VIS smoothed to the relevant band.</p>
+</li>
+<li><p>Using model fitting: e.g.</p>
+<div class="math notranslate nohighlight" id="equation-phot-cookbook-equ-3">
+<span class="eqno">(3)<a class="headerlink" href="#equation-phot-cookbook-equ-3" title="Permalink to this equation">¶</a></span>\[\textrm{g} - \textrm{J} = -2.5 \times \log_{10}\left(\frac{\textrm{FLUX_g_SERSIC}}{\textrm{FLUX_J_SERSIC}}\right)\]</div>
+<p>This is a color between two total fluxes estimated via model fitting.</p>
+</li>
+</ul>
+</section>
+<section id="total-fluxes">
+<h3>Total fluxes<a class="headerlink" href="#total-fluxes" title="Permalink to this heading">¶</a></h3>
+<p>In the detection band, <code class="docutils literal notranslate"><span class="pre">FLUX_DETECTION_TOTAL</span></code> is the best estimate of the
+total flux of the source. This is the VIS Kron flux for the VIS detected
+sources, i.e. <code class="docutils literal notranslate"><span class="pre">VIS_DET</span></code> = 1 and a (non-physical) NIR-stack flux
+for NIR detected sources.</p>
+<p>In all other bands, there is the possibility is to scale the detection flux
+with a color term:</p>
+<ul>
+<li><p>Using aperture photometry: total fluxes are obtained by scaling
+<code class="docutils literal notranslate"><span class="pre">FLUX_DETECTION_TOTAL</span></code> with the aperture color between the relevant band
+and the detection band (both PSF-matched to the worst resolution); e.g.</p>
+<div class="math notranslate nohighlight" id="equation-phot-cookbook-equ-4">
+<span class="eqno">(4)<a class="headerlink" href="#equation-phot-cookbook-equ-4" title="Permalink to this equation">¶</a></span>\[F_{\textrm{H, tot}} = \textrm{FLUX_DETECTION_TOTAL} \times \frac{\textrm{FLUX_H_nFWHM_APER}}{\textrm{FLUX_VIS_nFWHM_APER}}\]</div>
+<p>if the source is detected in VIS (i.e. has <code class="docutils literal notranslate"><span class="pre">VIS_DET</span></code> = 1), and</p>
+<div class="math notranslate nohighlight" id="equation-phot-cookbook-equ-5">
+<span class="eqno">(5)<a class="headerlink" href="#equation-phot-cookbook-equ-5" title="Permalink to this equation">¶</a></span>\[F_{\textrm{H, tot}} = \textrm{FLUX_DETECTION_TOTAL} \times \frac{\textrm{FLUX_H_nFWHM_APER}}{\textrm{FLUX_NIR_STACK_nFWHM_APER}}\]</div>
+<p>if the source is detected in the NIR-stack (i.e. has <code class="docutils literal notranslate"><span class="pre">VIS_DET</span></code> = 0).</p>
+</li>
+<li><p>Using template fitting: by color-correcting the detection flux. In this case
+the relevant column is <code class="docutils literal notranslate"><span class="pre">VIS_TO_&lt;band&gt;</span></code>  (because here VIS is smoothed to the
+relevant band); e.g.</p>
+<div class="math notranslate nohighlight" id="equation-phot-cookbook-equ-6">
+<span class="eqno">(6)<a class="headerlink" href="#equation-phot-cookbook-equ-6" title="Permalink to this equation">¶</a></span>\[F_{\textrm{H, tot}} = \textrm{FLUX_DETECTION_TOTAL} \times \frac{\textrm{FLUX_H_TEMPLFIT}}{\textrm{FLUX_VIS_TO_H_TEMPLFIT}}\]</div>
+</li>
+</ul>
+<p>Alternatively, <code class="docutils literal notranslate"><span class="pre">FLUX_&lt;band&gt;_TEMPLFIT</span></code> can be taken directly as a total flux,
+especially for EXT bands.</p>
+<p>Finally, also <code class="docutils literal notranslate"><span class="pre">FLUX_&lt;band&gt;_SERSIC</span></code> columns provide total flux estimates from
+the model fitting.</p>
+</section>
+<section id="magnitudes">
+<h3>Magnitudes<a class="headerlink" href="#magnitudes" title="Permalink to this heading">¶</a></h3>
+<p>As fluxes are in <span class="math notranslate nohighlight">\({\mu}Jy\)</span>, the Zero Point to get AB magnitudes out of
+(above) fluxes  is ZP = 23.9 in all bands:</p>
+<div class="math notranslate nohighlight" id="equation-phot-cookbook-equ-7">
+<span class="eqno">(7)<a class="headerlink" href="#equation-phot-cookbook-equ-7" title="Permalink to this equation">¶</a></span>\[m_{\textrm{AB}} = -2.5 \times \log_{10}\left(\textrm{flux}_{{\mu}Jy}\right) + 23.9\]</div>
+</section>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">MER Photometry Cookbook</a><ul>
+<li><a class="reference internal" href="#introduction">Introduction</a></li>
+<li><a class="reference internal" href="#main-information-from-the-mer-final-catalog">Main information from the MER final catalog</a></li>
+<li><a class="reference internal" href="#photometry-flags">Photometry flags</a></li>
+<li><a class="reference internal" href="#how-to-get-the-photometry-you-need">How to get the photometry you need?</a><ul>
+<li><a class="reference internal" href="#colors">Colors</a></li>
+<li><a class="reference internal" href="#total-fluxes">Total fluxes</a></li>
+<li><a class="reference internal" href="#magnitudes">Magnitudes</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="merintro.html"
+                          title="previous chapter">Introduction</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="mermorphologycookbook.html"
+                          title="next chapter">MER Morphology Cookbook</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../_sources/merdpd/merphotometrycookbook.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="mermorphologycookbook.html" title="MER Morphology Cookbook"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="merintro.html" title="Introduction"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="merindex.html" >MER Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">MER Photometry Cookbook</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

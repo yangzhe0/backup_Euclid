@@ -1,0 +1,34 @@
+Source URL: https://euclid.esac.esa.int/dr/q1/expsup/Ch15.S2.SS1.html
+Title: 15.2.1 Slitless Spectroscopy ‣ 15.2 Known issues and limitation ‣ Chapter 15 Release Notes ‣ Part IV User Guide ‣ Euclid Explanatory Supplement Data Release Q1 Documentation release 1
+
+15.2.1 Slitless Spectroscopy ‣ 15.2 Known issues and limitation ‣ Chapter 15 Release Notes ‣ Part IV User Guide ‣ Euclid Explanatory Supplement Data Release Q1 Documentation release 1
+15.2
+Known issues and limitation
+15.2
+Known issues and limitation
+15.2.2
+Low Surface Brightness features
+15.2.1
+Slitless Spectroscopy
+One important caveat discussed in
+Euclid Collaboration: Le Brun et al.(2025) is to be careful when using redshifts from the catalogues. On the one hand, by design, the SGS pipelines produce one spectrum for each source of the MER catalogue with
+H
+E
+<
+22.5
+. This corresponds to about 4.3 million spectra. On the other hand, the expected number of sources with H
+α
+flux above the nominal flux limit of the EWS (predicted from luminosity functions for an area of 63.1 deg
+2
+) is of the order of 100 000. This corresponds to about 2.5% of the spectra. These data also include further spectra for stars and galaxies/AGN outside of the target redshift range, measured from other lines. These will still be a small part of the total, so that the fraction of spectra allowing for the measurement of a redshift is below 10%. Yet, the SGS pipeline provides a redshift estimate for everyone of them. The challenge the SGS is confronted with is to correctly assess the reliability of the automated redshift measurements. The issue will be even more complex for DR1 when attempting to increase the limiting magnitude of the extracted sample. Meanwhile, we recommend to work with the highest quality of spectra, and to check if possible the redshift by examining the 1D spectra of the sources of interest. This can only be done for small samples of sources.
+15.2
+Known issues and limitation
+References
+15.2.2
+Low Surface Brightness features
+Generated  on Wed Mar 19 02:06:10 2025 by
+L
+a
+T
+e
+XML

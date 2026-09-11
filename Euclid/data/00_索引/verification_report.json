@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-07-25T15:08:24+08:00",
+  "file_count": 1666,
+  "total_bytes": 7323101494,
+  "validation_counts": {
+    "unchecked": 306,
+    "ok": 1360
+  },
+  "invalid_or_partial": [],
+  "duplicate_groups": 6,
+  "categories": {
+    "00_索引": {
+      "files": 14,
+      "bytes": 1962684
+    },
+    "01_任务总览": {
+      "files": 13,
+      "bytes": 103516914
+    },
+    "02_仪器_VIS_NISP": {
+      "files": 14,
+      "bytes": 1255584
+    },
+    "03_巡天设计": {
+      "files": 10,
+      "bytes": 1095720
+    },
+    "04_数据产品与档案": {
+      "files": 265,
+      "bytes": 26198919
+    },
+    "05_ERO_Q1_Q2": {
+      "files": 41,
+      "bytes": 21226293
+    },
+    "06_核心论文": {
+      "files": 19,
+      "bytes": 486160220
+    },
+    "07_巡天概念与方法": {
+      "files": 8,
+      "bytes": 441382
+    },
+    "08_展项与传播素材": {
+      "files": 28,
+      "bytes": 1944747948
+    },
+    "09_样例数据": {
+      "files": 1160,
+      "bytes": 4735465479
+    },
+    "10_工具与教程": {
+      "files": 92,
+      "bytes": 1024866
+    },
+    "11_手动下载与扩展": {
+      "files": 1,
+      "bytes": 2062
+    },
+    "README.md": {
+      "files": 1,
+      "bytes": 3423
+    }
+  }
+}

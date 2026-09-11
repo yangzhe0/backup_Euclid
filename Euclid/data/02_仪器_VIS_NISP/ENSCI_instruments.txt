@@ -1,0 +1,122 @@
+Source URL: https://euclid.caltech.edu/page/instruments
+Title: Euclid Instruments | Euclid
+
+Euclid Instruments | Euclid
+Skip to content
+Main Navigation
+About
+Mission Overview
+Euclid in a Nutshell
+About the Euclid Mission
+What Will Euclid Study?
+Introduction to Euclid Science
+Euclid-US Collaboration
+US Participation in Euclid
+Euclid Consortium
+(opens in new tab)
+Euclid@ESA
+(opens in new tab)
+Euclid@NASA
+(opens in new tab)
+ENSCI
+ENSCI: Euclid NASA Science Center
+ENSCI newsletters
+Sign Up for ENSCI Newsletter
+(opens in new tab)
+Opportunities
+NASA Euclid Funding
+Mission
+Mission Details
+Overview of the Euclid Mission
+Euclid Instruments
+Euclid Surveys
+Euclid Filters
+Euclid Mission Status
+(opens in new tab)
+Frequently Asked Questions
+Science
+Euclid Science
+Euclid Science Overview
+Galaxy Clustering
+Weak Lensing
+Other Science Enabled by Euclid
+Observations
+Euclid Wide Survey
+Euclid Deep Fields
+Spitzer Observations of the Euclid Deep Fields
+Data
+Euclid Data Release Timeline
+Euclid Data Products
+Euclid DR1
+Euclid Q2 data release
+Euclid Q1 data release
+Euclid Q1 Webinar
+Euclid Early Release Observations
+References
+Euclid Key References
+Euclid Publications
+Astrophysical Backgrounds at L2
+Euclid in Astro2020
+Euclid Archival Science
+Acronym List
+Support
+IRSA Resources
+(opens in new tab)
+ENSCI Notebooks, Tutorials, & Webinars
+ENSCI Help Desk
+ENSCI User Panel
+ENSCI User Survey
+NASA Proposal Support for Euclid Funding
+Opportunities
+NASA Euclid Funding
+Gallery
+Recent Images
+View All Images
+Infographic explaining Euclid’s galactic bulge survey
+Location of Euclid’s galactic bulge survey
+Euclid’s galactic bulge survey
+Euclid Peers through a Dark Cloud’s Dusty Veil
+Euclid Deep Field Fornax – Preview
+Location of Euclid Deep Fields on Gaia and Planck Sky Map
+Recent Videos
+View All Videos
+Euclid captures the Milky Way’s crowded heart
+Cosmic jingles: listen to Euclid’s image of M78
+Euclid’s 208-Gigapixel glimpse into the Universe
+News
+News
+ENSCI Newsletters
+Help
+Search
+Search
+Mission
+Mission Details
+Euclid Instruments
+Euclid has two instruments: a wide-field visible light imager, and a near-infrared imaging photometer and slitless spectrometer:
+VIS instrument:
+(click
+here
+for ESA's Euclid VIS page)
+Focal plane array: 6×6 CCDs (4k×4k pixels each) with 0.101 arcsec pixel platescale
+Field of view: 0.56 (deg)2
+Wavelength coverage: one wide visible band (550-900 nm)
+System point-spread function: 0.16 arcsec (FWHM) excluding pixelisation
+NISP instrument:
+(click
+here
+for ESA's Euclid NISP page)
+Focal plane array: 4×4 HgCdTe NIR detectors (2k×2k pixels each) with 0.3 arcsec per pixel and 2.3 µm cut-off wavelength.
+Imaging bands: Y (0.95  to 1.192 µm), J (1.192  to 1.544 µm), H (1.544  to 2 µm)
+Grisms: 1 blue grism (0.92  to 1.3 µm); 3 identical red grisms (1.25  to 1.85 µm) at position angles 0 deg, 90 deg, 180 deg.
+Spectral resolution: constant Δλ at  λ/Δλ ˃ 380 for an object of 0.5 arcsec diameter
+FoV: 0.55 (deg)2
+FoV common to VIS & NISP:  0.53 (deg)
+2
+Euclid’s payload module, consisting of a silicon baseplate supporting the telescope and two instruments, VIS and NISP. VIS is visible towards the top, which, with more than 600 mega pixels, will be one of the biggest cameras in space. NISP is to the right. The telescope’s primary and secondary mirrors are hidden from view and inside the white baffle with gold multi-layer insulation, underneath the baseplate in this orientation. (Credit: ESA)
+Footer
+The Euclid NASA Science Center is part of IPAC, on the campus of the California Institute of Technology.
+Contact Us
+Privacy Policy
+Image Use Policy
+Website made by
+SELab

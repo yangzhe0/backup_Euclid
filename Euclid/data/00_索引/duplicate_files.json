@@ -1,0 +1,50 @@
+[
+  {
+    "sha256": "14c61e9c2da4ff8301bf872170e09041ca20e87f531d657e37776e7b9880b2b5",
+    "bytes": 12382,
+    "paths": [
+      "04_数据产品与档案/Q1_Data_Product_Description_master.html",
+      "04_数据产品与档案/Q1_DPDD/frontpage.html"
+    ]
+  },
+  {
+    "sha256": "8916e71d39902159a2c7ecbd33435df8a6d62af4d519c2267e1b0b80928eac68",
+    "bytes": 3060,
+    "paths": [
+      "04_数据产品与档案/Q1_Data_Product_Description_master.txt",
+      "04_数据产品与档案/Q1_DPDD/frontpage.txt"
+    ]
+  },
+  {
+    "sha256": "b5c4801abcfb843133ec9859c6fed07bd78ff55b63691ebe09c13a12957ede89",
+    "bytes": 27299,
+    "paths": [
+      "04_数据产品与档案/Q1_Explanatory_Supplement/master.html",
+      "04_数据产品与档案/Q1_Explanatory_Supplement_master.html"
+    ]
+  },
+  {
+    "sha256": "4a13de600c5ef81a0fd983bde99befcd250813bb7f92a0e0f4522f0966ed0918",
+    "bytes": 2879,
+    "paths": [
+      "04_数据产品与档案/Q1_Explanatory_Supplement/master.txt",
+      "04_数据产品与档案/Q1_Explanatory_Supplement_master.txt"
+    ]
+  },
+  {
+    "sha256": "19e15fbd8dabddc4b4013d6a9689b4109f495c85951c90043347d2d777222f57",
+    "bytes": 21153600,
+    "paths": [
+      "09_样例数据/Q2_EGBS_extractor_and_cutouts/EuclidExtractor/PSFEx_model/EUC_VIS_GRD-PSF_250323-250324_20251010T191512.440105Z.fits",
+      "09_样例数据/Q2_EGBS_extractor_and_cutouts/PSFEx_model/EUC_VIS_GRD-PSF_250323-250324_20251010T191512.440105Z.fits"
+    ]
+  },
+  {
+    "sha256": "0bb3955bf64ca0a699a5e9b2b9c8545db8485fb060c3ffd536ad47a340f5fc49",
+    "bytes": 2491200,
+    "paths": [
+      "09_样例数据/Q2_EGBS_extractor_and_cutouts/EuclidExtractor/PSFEx_model/EUC_VIS_MDL-PSF_250323-250324_20251010T191512.440105Z.psf",
+      "09_样例数据/Q2_EGBS_extractor_and_cutouts/PSFEx_model/EUC_VIS_MDL-PSF_250323-250324_20251010T191512.440105Z.psf"
+    ]
+  }
+]

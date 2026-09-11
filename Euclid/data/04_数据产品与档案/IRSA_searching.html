@@ -1,0 +1,311 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<!--NewPage-->
+<HTML>
+<!-- FOOTER LEFT "Euclid Data Explorer at IRSA: Searching" -->
+<HEAD>
+<TITLE>Euclid Data Explorer at IRSA: Searching
+</TITLE>
+
+</HEAD>
+
+<BODY BGCOLOR="white" >
+<h2>Euclid Data Explorer at IRSA: Searching </h2>
+
+
+This section is an overview of how to search in the Euclid Data Explorer at
+IRSA. There are basically four different ways to search. In all cases,
+after entering your search parameters, click on the blue "Submit" or
+"Search" button to actually launch the search. <P>
+
+
+<em>Contents of page/chapter:</em><br>
++<a href="#commonoptions">Frequent Searching Options</A><br>
++<A href="#images">Images</A> <br>
++<A href="#inspectobjects">Inspect Objects</A> <br>
++<A href="#byID">Search by ID</A> <br>
++<A href="#euclidcatalogs">Euclid Catalogs</A> <br>
++<A href="#results">Results</A> <br>
+<P>&nbsp;<P>
+
+
+<hr width="50%">
+<H3><A NAME="commonoptions">Frequent Searching Options</A></H3>
+
+Several kinds of input or options are common to more than one search
+option, so we summarize these items here.<P>
+
+<DL>
+<DT><a name="coord"><strong>Coordinates or Object Name</strong></A>. 
+<dd>You may enter a target name, and have either NED-then-Simbad or
+Simbad-then-NED resolve the target name into coordinates. After it
+resolves the name, it will tell you which resolver service it used,
+and also what that service has for the object type:<br>
+<img src="img/objecttype.png" style="border:3px solid gray">
+ <P>
+ 
+Alternatively, you may enter coordinates directly. These coordinates
+can be in decimal degrees or in hh:mm:ss dd:mm:ss format, or
+Jhhmmss+ddmmss format. By default, it assumes you are working in J2000
+coordinates; you can also specify galactic, ecliptic, or B1950
+coordinates as follows:
+<UL>
+<LI>'46.53, -0.251 gal' means 46.53, -0.251 degrees in galactic
+coordinates 
+<LI>'12.7, +4.3 ecl' means 12.7, +4.3 degrees in ecliptic coordinates
+<LI>'19h17m 11d58m b1950' means 19h17m 11d58m in B1950 coordinates 
+<LI>a source name like 'J140320.67+542028.6' is parsed as 14h03m20.67s
++54d20m28.6s.
+<LI>a source name like 'G102.0360+59.7715' is parsed as 102.0360
++59.7715 in galactic coordinates
+</UL>
+Examples are given below the text entry box before you start typing in
+the box.<P>
+
+As you are completing a valid coordinate entry, the tool echoes
+back to you what it thinks you are entering. Look right below the box
+in which you are typing the coordinates to see it dynamically change. 
+<P>
+
+<dt><a name="radius"><strong>Search Radius</strong></A>
+<dd> <em>This choice does not always appear</em>. 
+Enter the search radius for a cone search centered on the target
+you have entered. You can specify arcseconds, arcminutes, or degrees.
+There are both upper and lower limits to your search radius; the tool
+will tell you if you request something too big or too small.  <P>
+
+<strong><font color="orange">&#x26A0;</font> Tips and
+Troubleshooting</strong> Pick your units from the drop-down first, and
+then enter a number; if you enter a number and then select from the
+drop-down, it will convert your number from the old units to the new
+units. <P>
+
+
+<DT><a name="polygon"><strong>Polygon</strong></A>. 
+<dd> You may enter the coordinates of a series of vertices that
+delineate a polygon, up to 15 vertices. Each point should be in J2000
+RA and Dec. Each vertex need not be separated by commas, but for
+clarity in specifying the vertices, you may wish to do so. Example:
+both "20.7 21.5, 20.5 20.5, 21.5 20.5, 21.5 21.5" and "20.7 21.5  20.5
+20.5  21.5 20.5  21.5 21.5" work just as well, but one is more
+human-readable. <P> 
+
+<DT><a name="searchtype"><strong>Search Type (Region
+Intersection)</strong></A>.  
+<DD> <em>This choice does not always appear</em>. 
+You can specify exactly which kind of search type (region
+intersection) you would like, and the subsequent options change
+accordingly. (NB: By default, all the searches that do not have this
+option as a choice include the specified target in the retrieved
+images.)
+<UL>
+<LI><em>Image contatins target</em> (default)
+<UL>
+<LI> You are requesting that the images meeting your search criteria
+include the target you are requesting. Note that it's possible that
+your target may be on the extreme edge of some returned tiles.
+</UL>
+<LI><em>Image covers entire search region</em> 
+<UL>
+<LI> You are requesting that the images meeting your search criteria
+cover the entire region you are requesting. Note that if you make the
+search region very large, you may be left with no images matching your
+criteria.
+</UL>
+<LI><em>Image is entirely enclosed by the search region</em>
+<UL>
+<LI> You are requesting that the images meeting your search criteria
+are entirely encompassed by your search region. Note that, because
+Euclid images are very large, if you specify a small search region, it
+is very easy to have no image results matching your criteria.
+</UL>
+<LI><em>Any pixel overlaps the search region</em> 
+<UL>
+<LI> You are requesting any images that have any pixels that overlap
+your requested search region at all.
+</UL>
+</UL>
+<P>
+
+<a name="byTable">
+<DT><a name="multiobj"><strong>Multi-Object</strong></A></A>.  
+<DD> <em>This choice does not always appear</em>. You can submit a
+list of targets to search. When you select this choice, you may be
+able to select a table that is already loaded in the tool,  you may
+automatically get a pop-up window asking you to upload a list of
+targets, or you may have to click on a button to upload a file. The <a
+href="upload.html">chapter on uploading</A> covers file formats and
+syntax. In some cases, you may need to help the tool understand the
+positions by specifying what the position columns are -- if there are
+ra/dec columns, it will likely guess those properly.<P>
+
+When you do a multi-object search, it asks for a search radius, and it
+is doing a cone search on each of your submitted targets, effectively 
+an "any pixel overlaps search region" search. If you require the
+search center to lie on the image, specify radius=0.<P>
+
+
+<DT><a name="hips"><strong>Searching on a HiPS image</strong></A>.  
+<DD> <em>This method appears in two of the most common searches</em>. 
+When you start some searches, you have a <a
+href="visualization.html#hips">HiPS image</A> loaded that takes up
+most of the browser area.  Overlaid on top of the HiPS image, there
+are colorful regions.   These colored regions represent the regions
+where there are data (red) or are planned (yellow) to be data (as of
+March 19, 2025, with multiple updates expected as the survey
+progresses). As you zoom in, the opacity of these regions change such
+that it becomes easier to see through them; once your entire field of
+view is entirely in a region where there are data, the overlay
+disappears to make it easier to place your target on top of the
+background. These representations are also called a <a
+href="visualization.html#moc">multi-order coverage map (MOC)</A>.
+Because of the way these are calculated, on HEALPixels, the polygon
+shapes as shown may be complicated, especially near the edges of the
+sky coverage.<P>  <img src="img/examplemocs.png" width="100%"
+style="border:3px solid gray"><P> 
+
+You can click, pan, and zoom in the image, and even define a region
+for certain searches, to select a search location; many of the same
+visualization tools are available for this image as for any other
+image in this tool.  (<a href="visualization.html">Interacting with
+images</A> is covered in another chapter.) In order to get a more
+complete view of the sky, you can collapse or expand the target
+specification window in the lower left by clicking on the collapse
+arrow in the upper right of the box.<P>
+
+<DT><a name="title"><strong>Title</strong></A> 
+<DD> All of these searches will be managed in the <a
+href="downloads.html#jobmon">Job Monitor</A>. If you are submitting a
+lot of jobs, keeping track of which job is which in list in the Job
+Monitor can be difficult. Using this "Title" field, you can change the
+title by which the search will be listed in the Job Monitor. You don't
+have to change it from the default to be able to search, however. 
+(Once you change it, though, all subsequent searches you make
+will still have that same title.)<P>
+
+<DT><a name="doit"><strong>Doing it!</strong></A> 
+<DD> To launch any search, click on the blue "Search" button. All of
+your results will be collected in the "<a
+href="results.html">Results</A>" tab. <P>
+</dl>
+
+<P>
+
+
+
+
+<hr width="50%">
+<A NAME="searching"></A>
+<A NAME="byPosition"></A>
+<H3><A NAME="images">Images</A></A></A></H3>
+
+This is what an "Image" search can look like. This search retrieves
+images from the available data. As mentioned above, this is <a
+href="#hips">searching on a HiPS image</A>, the yellow is the planned
+coverage, and the red is the currently available coverage. As you zoom
+in, the opacity of these regions change such that it becomes easier to
+see through them; once your entire field of view is entirely in a
+region where there are data, the overlay disappears to make it easier
+to place your target on top of the background.  In this case you need
+to specify whether you want a cone, <a href="#polygon">polygon</A>, or
+<a href="#multijobj">multiple-target</A> search, and  the <a
+href="#searchtype">relationship you want the specified target to have
+to the the returned images</A> (see more specifics above). <P>
+
+<img src="img/imagesearch.png" width="80%" style="border:3px
+solid gray"><P>
+
+
+
+<hr width="50%">
+<H3><A NAME="inspectobjects">Inspect Objects</A></H3>
+
+This is what an "Inspect Objects" search can look like. This search
+retrieves a list of objects from the MER final catalog. As mentioned
+above, this is <a href="#hips">searching on a HiPS image</A>, the
+yellow is the planned coverage, and the red is the currently available
+coverage. As you zoom in, the opacity of these regions change such
+that it becomes easier to see through them; once your entire field of
+view is entirely in a region where there are data, the overlay
+disappears to make it easier to place your target on top of the
+background. In this case you need to specify whether you want a cone,
+<a href="#polygon">polygon</A>, or <a
+href="#multijobj">multiple-target</A> search, and, for cone searches,
+the <a href="#radius">radius</A> around the specified position (see
+more specifics above).<P>
+
+<img src="img/inspectobjects.png" width="80%" style="border:3px
+solid gray"><P>
+
+
+
+
+
+
+<hr width="50%">
+<h3><A NAME="byID">Search by ID</A></h3>
+
+You can search for an individual Tile ID or Object ID, or a list of
+IDs. At the time of writing, you can request a maximum of 20 IDs at a
+time, whether the list is manually input or <a
+href="upload.html">uploaded</A> via a file. <P>
+
+<img src="img/searchbyid.png" width="80%" style="border:3px
+solid gray"><P>
+
+
+
+
+
+
+
+<hr width="50%">
+<h3><A NAME="euclidcatalogs">Euclid Catalogs</A></h3>
+
+You can also use this interface to search all of the Euclid catalogs.
+This interface is identical to a <a href="othersearches.html#tap">TAP
+search</A>, just one that is limited to a search of Euclid tables, so head
+over to <a href="othersearches.html#euclid">that section</A> to read
+more about it.<P>
+
+<img src="img/euclidcatalogs.png" width="80%" style="border:3px
+solid gray"><P>
+
+
+
+
+
+
+
+
+
+
+
+<hr width="50%">
+<h3><A NAME="results">Results</A></h3>
+
+Results are described in detail in <a href="results.html">another
+section</A>.<P>
+
+
+The <a href="visualization.html">Visualization section</A> has
+much more information about interacting with images.<P>
+
+
+The <a href="tables.html">Tables section</A> has
+much more information about interacting with tables in general.
+The <a href="catalogs.html">Catalogs section</A> has much more
+information about searching for IRSA catalogs. You can do
+<a href="othersearches.html">many other searches as well</A>.<P>
+
+When you load a table, you get an x-y plot displayed as well. See the
+<a href="plots.html">Plots section</A> for lots more information.<P>
+
+
+<P>
+
+
+
+
+</BODY>
+</HTML>

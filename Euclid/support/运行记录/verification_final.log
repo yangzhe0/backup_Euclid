@@ -1,0 +1,81 @@
+Validated 100/1666
+Validated 200/1666
+Validated 300/1666
+Validated 400/1666
+Validated 500/1666
+Validated 600/1666
+Validated 700/1666
+Validated 800/1666
+Validated 900/1666
+Validated 1000/1666
+Validated 1100/1666
+Validated 1200/1666
+Validated 1300/1666
+Validated 1400/1666
+Validated 1500/1666
+Validated 1600/1666
+{
+  "generated_at": "2026-07-24T23:14:08+08:00",
+  "file_count": 1666,
+  "total_bytes": 7323101410,
+  "validation_counts": {
+    "unchecked": 306,
+    "ok": 1360
+  },
+  "invalid_or_partial": [],
+  "duplicate_groups": 6,
+  "categories": {
+    "00_����": {
+      "files": 14,
+      "bytes": 1962684
+    },
+    "01_��������": {
+      "files": 13,
+      "bytes": 103516914
+    },
+    "02_����_VIS_NISP": {
+      "files": 14,
+      "bytes": 1255584
+    },
+    "03_Ѳ�����": {
+      "files": 10,
+      "bytes": 1095720
+    },
+    "04_���ݲ�Ʒ�뵵��": {
+      "files": 265,
+      "bytes": 26198919
+    },
+    "05_ERO_Q1_Q2": {
+      "files": 41,
+      "bytes": 21226293
+    },
+    "06_��������": {
+      "files": 19,
+      "bytes": 486160220
+    },
+    "07_Ѳ������뷽��": {
+      "files": 8,
+      "bytes": 441382
+    },
+    "08_չ���봫���ز�": {
+      "files": 28,
+      "bytes": 1944747948
+    },
+    "09_��������": {
+      "files": 1160,
+      "bytes": 4735465479
+    },
+    "10_������̳�": {
+      "files": 92,
+      "bytes": 1024866
+    },
+    "11_�ֶ���������չ": {
+      "files": 1,
+      "bytes": 2062
+    },
+    "README.md": {
+      "files": 1,
+      "bytes": 3339
+    }
+  }
+}

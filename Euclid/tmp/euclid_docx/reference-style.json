@@ -1,0 +1,101 @@
+{
+  "input": "C:\\Software\\Tencent\\File\\xwechat_files\\wxid_4shecikg27xy22_8dab\\msg\\file\\2026-08\\LSST\u5e03\u5c55\u5efa\u8bae.docx",
+  "fonts_by_char_count": {
+    "SimSun": 2440,
+    "Arial Unicode MS": 1160
+  },
+  "direct_run_formatting_runs": 99,
+  "direct_paragraph_formatting_paragraphs": 40,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 2,
+      "text": "\u5f20\u6709\u95fb ",
+      "style": "normal"
+    },
+    {
+      "para_index": 7,
+      "text": "29th June 2026\uff5e2036",
+      "style": "Subtitle"
+    },
+    {
+      "para_index": 14,
+      "text": "\u516c\u5f00\u7684\u4e13\u4e1a\u6570\u636e\uff08\u672a\u5305\u88c5\uff0c\u7f72\u540d\u540e\u53ef\u81ea\u7531\u4f7f\u7528\uff09\uff1a",
+      "style": "normal"
+    },
+    {
+      "para_index": 16,
+      "text": "\u79d1\u7814\u6570\u636e\uff08\u9700\u8981\u6743\u9650\uff0c\u53d1\u88682\u5e74\u540e\u516c\u5f00\uff09\uff1a",
+      "style": "normal"
+    },
+    {
+      "para_index": 27,
+      "text": "\u5373\u65f6\u5904\u7406\u8def\u5f84\uff1a",
+      "style": "normal"
+    },
+    {
+      "para_index": 31,
+      "text": "\u5e74\u5ea6\u7d2f\u8ba1\u8def\u5f84\uff1a",
+      "style": "normal"
+    }
+  ],
+  "examples": {
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 1,
+        "text": "",
+        "style": "normal"
+      },
+      {
+        "para_index": 2,
+        "text": "\u5f20\u6709\u95fb ",
+        "style": "normal"
+      },
+      {
+        "para_index": 3,
+        "text": "zhangyouwen@sjtu.edu.cn",
+        "style": "normal"
+      },
+      {
+        "para_index": 4,
+        "text": "Shanghai, 25th July 2026",
+        "style": "normal"
+      },
+      {
+        "para_index": 5,
+        "text": "15902130592",
+        "style": "normal"
+      }
+    ],
+    "direct_run_formatting": [
+      {
+        "para_index": 2,
+        "run_text": "\u5f20\u6709\u95fb ",
+        "style": "normal"
+      },
+      {
+        "para_index": 3,
+        "run_text": "zhangyouwen@sjtu.edu.cn",
+        "style": "normal"
+      },
+      {
+        "para_index": 4,
+        "run_text": "Shanghai, 25th July 2026",
+        "style": "normal"
+      },
+      {
+        "para_index": 5,
+        "run_text": "15902130592",
+        "style": "normal"
+      },
+      {
+        "para_index": 6,
+        "run_text": "\u201c\u5de1\u5929\u201dLSST\u90e8\u5206\u5e03\u5c55\u5efa\u8bae",
+        "style": "Title"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

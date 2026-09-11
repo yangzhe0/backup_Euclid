@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>Introduction &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/classic.css" />
+    
+    <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+    <script src="../_static/jquery.js"></script>
+    <script src="../_static/underscore.js"></script>
+    <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
+    
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="MER Photometry Cookbook" href="merphotometrycookbook.html" />
+    <link rel="prev" title="MER Data Products" href="merindex.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="merphotometrycookbook.html" title="MER Photometry Cookbook"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="merindex.html" title="MER Data Products"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="merindex.html" accesskey="U">MER Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Introduction</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="introduction">
+<span id="merintro"></span><h1>Introduction<a class="headerlink" href="#introduction" title="Permalink to this heading">¶</a></h1>
+<p>The MER <a class="reference internal" href="../acronyms.html#term-Processing-Function"><span class="xref std std-term">Processing Function</span></a> realizes the merging of all the
+level 2 information and provides source catalogs containing photometric
+and morphological object information relevant to the Euclid project.</p>
+<p>Inputs to the MER <a class="reference internal" href="../acronyms.html#term-Pipeline"><span class="xref std std-term">Pipeline</span></a> are image lists (calibrated frames and
+stacks) and associated products (PSFs, zero points) provided by the VIS,
+NIR and EXT Stage-2 Processing Functions. Some of these inputs are
+optional, since the MER pipeline is flexible enough to work even in those cases
+when some of the NIR calibrated frames or the EXT stacks are not available.</p>
+<p>A standard run of the MER pipeline is performed on sky regions called MER tiles
+fed with the following input:</p>
+<ul class="simple">
+<li><p>The MERTile (not distributed in Q1) to process;</p></li>
+<li><p>The list of <a class="reference internal" href="../visdpd/dpcards/vis_calibratedquadframe.html#viscalibratedquadframe"><span class="std std-ref">VIS calibrated quad frames</span></a>
+intersecting the tile;</p></li>
+<li><p>The list of <a class="reference internal" href="../nirdpd/dpcards/nir_calibratedframe.html#nircalibratedframe"><span class="std std-ref">NIR calibrated frames</span></a> intersecting
+the tile;</p></li>
+<li><p>The list of EXTExtStackedFrame (not distributed in Q1) covering the tile;</p></li>
+<li><p>A MERConfigurationSet (not distributed in Q1), specifying the
+parametrization of the pipeline processing elements;</p></li>
+<li><p>The MERMachineLearningModels (not distributed in Q1)  to
+be used for source classification;</p></li>
+<li><p>A MERDqcStaticFlagLimits (not distributed in Q1)
+containing a list of quality parameter ranges used to flag invalid output
+data products;</p></li>
+<li><p>An EXTExtGaiaCutout not distributed in Q1, used to flag objects close
+to Gaia sources that are likely false positives detections;</p></li>
+<li><p>A set of ancillary files, stored in the <a class="reference internal" href="../acronyms.html#term-Mission-Data-Base"><span class="xref std std-term">Mission Data Base</span></a> product.</p></li>
+</ul>
+<p>The MER pipeline workflow is summarised in the figure below.</p>
+<figure class="align-center" id="id1">
+<span id="mer-pipeline-workflow-fig"></span><img alt="../_images/MER_Simplified_Workflow.png" src="../_images/MER_Simplified_Workflow.png" />
+<figcaption>
+<p><span class="caption-number">Fig. 31 </span><span class="caption-text">Schematic view of the MER processing pipeline.</span><a class="headerlink" href="#id1" title="Permalink to this image">¶</a></p>
+</figcaption>
+</figure>
+<p>After a first initialization step, aimed at decompressing and sorting the input
+images, the MER pipeline produces the mosaiced images. On each mosaic, a
+background subtraction algorithm evaluates the background. The goal of this
+step is to remove any remaining residual background from the input images.</p>
+<p>The list of source candidates is extracted from the VIS mosaic and from a stack
+of the three NIR bands, independently. This preliminary segmentation of the
+image is then refined by an optimal deblending algorithm and the VIS and NIR
+source lists are then merged in one single list, taking care of source
+duplicates.</p>
+<p>At this point, the input Point Spread Functions (PSFs) are propagated for each
+mosaiced image and evaluated at the detected sources positions, together with
+the PSF convolution kernels required by the Photometry algorithms.</p>
+<p>The list of VIS+NIR detected sources is used as a baseline to force the
+photometry measurements in the detected loci. For each source, the MER pipeline
+measures:</p>
+<ul class="simple">
+<li><p>The Kron total flux, measured on the detection mosaics;</p></li>
+<li><p>Aperture photometry on all the input bands;</p></li>
+<li><p>Template fitting photometry on all the input bands.</p></li>
+</ul>
+<p>For all the sources detected in the VIS band, the MER pipeline provides a
+measure of the CAS parameters, a point-like probability and a list of other
+morphological features measured via a Machine Learning approach.</p>
+<p>A cataloging unit then carries out the merging of all the information provided
+by the previous steps. Before releasing the output products to the Euclid
+Archive System (EAS), a final step runs on all the mosaiced images and the
+final source catalogue, performing a Sersic fit and adding further photometry
+and morphology informations.</p>
+<p>The MER pipeline returns the following products:</p>
+<ul class="simple">
+<li><p>The list of <a class="reference internal" href="dpcards/mer_bksmosaic.html#merbksmosaic"><span class="std std-ref">MER background-subtracted mosaics</span></a>, one for
+each band, used to measure the source photometry;</p></li>
+<li><p>The MERDetectionMosaic (not distributed in Q1) used to get the list of
+VIS and NIR detected sources;</p></li>
+<li><p>The <a class="reference internal" href="dpcards/mer_segmentationmap.html#mersegmentationmap"><span class="std std-ref">MER segmentation map</span></a> containing the spatial
+pixels associated to each individual source;</p></li>
+<li><p>The <a class="reference internal" href="dpcards/mer_finalcatalog.html#merfinalcatalog"><span class="std std-ref">MER final catalog</span></a> storing all the source
+information measured by the pipeline.</p></li>
+</ul>
+<p>MER has a second validation pipeline that is generally run after the main
+pipeline has completed. This pipeline takes all the MER output products together
+with an EXTExtGaiaCutout (or a MERTrueUniverseStarCatalog and a MERTrueUniverseGalaxyCatalog in the
+case of running on simulations) and returns a
+MERAnalysisResult product containing many useful
+parameters and figures that are used to evaluate the quality of the products. All these products are not distributed in Q1.</p>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="merindex.html"
+                          title="previous chapter">MER Data Products</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="merphotometrycookbook.html"
+                          title="next chapter">MER Photometry Cookbook</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../_sources/merdpd/merintro.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="merphotometrycookbook.html" title="MER Photometry Cookbook"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="merindex.html" title="MER Data Products"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="merindex.html" >MER Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Introduction</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

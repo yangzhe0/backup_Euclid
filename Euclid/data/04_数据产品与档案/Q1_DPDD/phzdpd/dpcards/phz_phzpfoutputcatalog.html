@@ -1,0 +1,1038 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>PHZ PF output catalog product for WL &#8212; EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</title>
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/classic.css" />
+    
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/sphinx_highlight.js"></script>
+    
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="PHZ PF output catalog product for LE3" href="phz_phzpfoutputforl3.html" />
+    <link rel="prev" title="Introduction" href="../phzintro.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="phz_phzpfoutputforl3.html" title="PHZ PF output catalog product for LE3"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="../phzintro.html" title="Introduction"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../phzindex.html" accesskey="U">PHZ Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">PHZ PF output catalog product for WL</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="phz-pf-output-catalog-product-for-wl">
+<span id="phzpfoutputcatalog"></span><h1>PHZ PF output catalog product for WL<a class="headerlink" href="#phz-pf-output-catalog-product-for-wl" title="Permalink to this heading">¶</a></h1>
+<p>[Output Product]</p>
+<section id="data-product-name">
+<h2>Data Product Name<a class="headerlink" href="#data-product-name" title="Permalink to this heading">¶</a></h2>
+<p>DpdPhzPfOutputCatalog</p>
+</section>
+<section id="data-product-custodian">
+<h2>Data Product Custodian<a class="headerlink" href="#data-product-custodian" title="Permalink to this heading">¶</a></h2>
+<p>PHZ</p>
+</section>
+<section id="name-of-the-schema-file">
+<h2>Name of the Schema File<a class="headerlink" href="#name-of-the-schema-file" title="Permalink to this heading">¶</a></h2>
+<a href="https://gitlab.euclid-sgs.uk/ST-DM/ST_DataModel/-/blob/10.0.4/ST_DM_Schema/auxdir/ST_DM_Schema/dpd/phz/euc-phz-PhzPfOutputCatalog.xsd" target="_blank">euc-phz-PhzPfOutputCatalog.xsd</a></section>
+<section id="data-product-elements">
+<h2>Data Product Elements<a class="headerlink" href="#data-product-elements" title="Permalink to this heading">¶</a></h2>
+<dl class="field-list simple">
+<dt class="field-odd">Header<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type sys:genericHeader</p>
+</dd>
+<dt class="field-even">Data<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type phz:phzPfOutputCatalog</p>
+</dd>
+<dt class="field-odd">QualityFlags<span class="colon">:</span></dt>
+<dd class="field-odd"><p>object of type dqc:sqfPlaceHolder</p>
+</dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><p>object of type ppr:genericKeyValueParameters</p>
+</dd>
+</dl>
+</section>
+<section id="schema-documentation-tag">
+<h2>Schema documentation tag<a class="headerlink" href="#schema-documentation-tag" title="Permalink to this heading">¶</a></h2>
+<p><em>Documentation for data product element dpdPhzPfOutputCatalog:</em></p>
+<p>This product contains the PHZ PF output catalog for the WL. This consists in 3 different files, one containing the photometric redshift related columns, one containing the star  SED templates used for calibrating the PSF and one containing the galaxy SED templates.</p>
+<p><em>Documentation for data product element Header:</em></p>
+<p>The generic header of the product.</p>
+</section>
+<section id="detailed-description-of-the-data-product">
+<h2>Detailed Description of the Data Product<a class="headerlink" href="#detailed-description-of-the-data-product" title="Permalink to this heading">¶</a></h2>
+<p>The information carried by this product are split in four FITS files:</p>
+<ul class="simple">
+<li><p><em>Photo Z catalog</em></p></li>
+<li><p><em>Star SED catalog</em></p></li>
+<li><p><em>Galaxy SED catalog</em></p></li>
+</ul>
+<section id="processing-element-s-creating-using-the-data-product">
+<h3>Processing Element(s) creating/using the data product<a class="headerlink" href="#processing-element-s-creating-using-the-data-product" title="Permalink to this heading">¶</a></h3>
+<ul class="simple">
+<li><p>This product is created by the <em>PHZ Catalog Merger</em> processing element of the PHZ PF, which merges the outputs of the following PHZ PF processing elements: <em>NNPZ</em> (PHZ PDF and SED information), <em>PDF Statistics</em> (statistical information of the PDF) and <em>Classification</em> (Classification information).</p></li>
+</ul>
+</section>
+<section id="processing-function-using-the-data-product">
+<h3>Processing function using the data product<a class="headerlink" href="#processing-function-using-the-data-product" title="Permalink to this heading">¶</a></h3>
+<ul class="simple">
+<li><p>PHZ PF output product to be used by SHE and LE3 PFs.</p></li>
+</ul>
+<p>They are described in details bellow:</p>
+</section>
+<section id="photo-z-catalog">
+<span id="phzcatalog"></span><h3>Photo Z catalog<a class="headerlink" href="#photo-z-catalog" title="Permalink to this heading">¶</a></h3>
+<p>This part of the product is a FITS binary table containing the photometric redshift and its PDF, as it is computed by the PHZ PF. The table is expected to follow the format described by the phz.photoZCatalog version 0.9 description, which defines the following columns:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>Catalog</strong>: 41 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_PDF</p></td>
+<td><p>A vector containing the PHZ PDF values, for Z in range [0,6] with 0.01 step</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>601E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_MEDIAN</p></td>
+<td><p>The median of the PHZ PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_70_INT</p></td>
+<td><p>The smallest PHZ PDF interval containing 70% of the probability</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_90_INT</p></td>
+<td><p>The smallest PHZ PDF interval containing 90% of the probability</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_95_INT</p></td>
+<td><p>The smallest PHZ PDF interval containing 95% of the probability</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>2E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_MODE_1</p></td>
+<td><p>The first mode of the PHZ PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_MODE_1_AREA</p></td>
+<td><p>The total area of the first mode</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_MODE_2</p></td>
+<td><p>The second mode of the PHZ PDF</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_MODE_2_AREA</p></td>
+<td><p>The total area of the second mode</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>BIAS_ID</p></td>
+<td><p>The identifier to be used for retrieving the bias correction shift from the bias correction map</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>J</em></p></td>
+</tr>
+<tr class="row-even"><td><p>TOM_BIN_ID</p></td>
+<td><p>The identifier of the tomographic bin the source belongs to (Equipopulated-bins)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>J</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>ALT_TOM_BIN_ID</p></td>
+<td><p>The identifier of the alternate tomographic bin the source belongs to (Equidistant-bins)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>J</em></p></td>
+</tr>
+<tr class="row-even"><td><p>POS_TOM_BIN_ID</p></td>
+<td><p>The identifier of the photometric clustering tomographic bin the source belongs to (Equipopulated-bins)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>J</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLAG_SOM_TOMOBIN</p></td>
+<td><p>Flag telling if the source belong to a combination of SOM cell and Tom. bin which can be calibrated (=1) or not (=0).</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>J</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLAG_SOM_ALT_TOMOBIN</p></td>
+<td><p>Flag telling if the source belong to a combination of SOM cell and Alt Tom. bin which can be calibrated (=1) or not (=0).</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>J</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLAG_SOM_POS_TOMOBIN</p></td>
+<td><p>Flag telling if the source belong to a combination of SOM cell and POS Tom. bin which can be calibrated (=1) or not (=0).</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>J</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHOTOMETRIC_SYSTEM</p></td>
+<td><p>Encode the Photometric band configuration (indicating also the number of missing columns)</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>J</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_CLASSIFICATION</p></td>
+<td><p>Classification flag: <a href="#id1"><span class="problematic" id="id2">|</span></a>1 if the source is accepted as star, <a href="#id3"><span class="problematic" id="id4">|</span></a>2 if it is accepted as a galaxy <a href="#id5"><span class="problematic" id="id6">|</span></a>4 if it is accepted as a QSO <a href="#id7"><span class="problematic" id="id8">|</span></a>8 if the source is accepted as a globular Cluster</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>J</em></p></td>
+</tr>
+<tr class="row-even"><td><p>IE_CUTS_WEIGHTS</p></td>
+<td><p>Vector of probability to be a usable source for different VIS MAG cuts [20.25, 21.25, 22.25, 24.5]</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>4E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_WEIGHT</p></td>
+<td><p>Probability to be a usable source at VIS MAG=23.5</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_FLAGS</p></td>
+<td><p>An integer containing the flags of the PHZ processing. Meaning: 0 =&gt; OK,  1 =&gt; NNPZ flag: no close neighbor, 10 not VIS detected, 11 missing band, 12 too faint</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>J</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_U_EXT_DECAM_UNIF</p></td>
+<td><p>Unified flux recomputed after correction from galactic extinction and filter shifts</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_G_EXT_DECAM_UNIF</p></td>
+<td></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_R_EXT_DECAM_UNIF</p></td>
+<td></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_I_EXT_DECAM_UNIF</p></td>
+<td></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_Z_EXT_DECAM_UNIF</p></td>
+<td></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_VIS_UNIF</p></td>
+<td></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_Y_UNIF</p></td>
+<td></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_J_UNIF</p></td>
+<td></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_H_UNIF</p></td>
+<td></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_U_EXT_DECAM_UNIF</p></td>
+<td></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_G_EXT_DECAM_UNIF</p></td>
+<td></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_R_EXT_DECAM_UNIF</p></td>
+<td></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_I_EXT_DECAM_UNIF</p></td>
+<td></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_Z_EXT_DECAM_UNIF</p></td>
+<td></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_VIS_UNIF</p></td>
+<td></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_Y_UNIF</p></td>
+<td></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_J_UNIF</p></td>
+<td></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_H_UNIF</p></td>
+<td></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>BEST_CHI2</p></td>
+<td><p>Chi2 of the best fit model or the closest neighbor</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="star-sed-catalog">
+<span id="phzstarsedcatalog"></span><h3>Star SED catalog<a class="headerlink" href="#star-sed-catalog" title="Permalink to this heading">¶</a></h3>
+<p>This part of the product is a FITS binary table containing the spectral energy distributions for objects identified as stars. The table is expected to follow the format described by the phz.starSedCatalog version 0.9 description, which defines the following columns:</p>
+</section>
+<section id="galaxy-sed-catalog">
+<span id="phzgalaxysedcatalog"></span><h3>Galaxy SED catalog<a class="headerlink" href="#galaxy-sed-catalog" title="Permalink to this heading">¶</a></h3>
+<p>This part of the product is a FITS binary table containing the spectral energy distributions for objects identified as galaxy. The table is expected to follow the format described by the phz.sedCatalog version 0.9 description, which defines the following columns:</p>
+<table class="docutils align-default" style="width: 100%">
+<thead>
+<tr class="row-odd"><th class="head" colspan="4"><p><strong>Catalog</strong>: 120 columns table</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Name</strong></p></td>
+<td><p><strong>Description</strong></p></td>
+<td><p><strong>Unit</strong></p></td>
+<td><p><strong>Format</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p>OBJECT_ID</p></td>
+<td><p>Unique ID of the object in the survey, as set by MER</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_4500_4600</p></td>
+<td><p>Flux for the top-hat band between 4500 and 4600 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_4600_4700</p></td>
+<td><p>Flux for the top-hat band between 4600 and 4700 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_4700_4800</p></td>
+<td><p>Flux for the top-hat band between 4700 and 4800 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_4800_4900</p></td>
+<td><p>Flux for the top-hat band between 4800 and 4900 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_4900_5000</p></td>
+<td><p>Flux for the top-hat band between 4900 and 5000 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_5000_5100</p></td>
+<td><p>Flux for the top-hat band between 5000 and 5100 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_5100_5200</p></td>
+<td><p>Flux for the top-hat band between 5100 and 5200 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_5200_5300</p></td>
+<td><p>Flux for the top-hat band between 5200 and 5300 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_5300_5400</p></td>
+<td><p>Flux for the top-hat band between 5300 and 5400 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_5400_5500</p></td>
+<td><p>Flux for the top-hat band between 5400 and 5500 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_5500_5600</p></td>
+<td><p>Flux for the top-hat band between 5500 and 5600 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_5600_5700</p></td>
+<td><p>Flux for the top-hat band between 5600 and 5700 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_5700_5800</p></td>
+<td><p>Flux for the top-hat band between 5700 and 5800 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_5800_5900</p></td>
+<td><p>Flux for the top-hat band between 5800 and 5900 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_5900_6000</p></td>
+<td><p>Flux for the top-hat band between 5900 and 6000 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_6000_6100</p></td>
+<td><p>Flux for the top-hat band between 6000 and 6100 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_6100_6200</p></td>
+<td><p>Flux for the top-hat band between 6100 and 6200 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_6200_6300</p></td>
+<td><p>Flux for the top-hat band between 6200 and 6300 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_6300_6400</p></td>
+<td><p>Flux for the top-hat band between 6300 and 6400 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_6400_6500</p></td>
+<td><p>Flux for the top-hat band between 6400 and 6500 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_6500_6600</p></td>
+<td><p>Flux for the top-hat band between 6500 and 6600 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_6600_6700</p></td>
+<td><p>Flux for the top-hat band between 6600 and 6700 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_6700_6800</p></td>
+<td><p>Flux for the top-hat band between 6700 and 6800 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_6800_6900</p></td>
+<td><p>Flux for the top-hat band between 6800 and 6900 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_6900_7000</p></td>
+<td><p>Flux for the top-hat band between 6900 and 7000 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_7000_7100</p></td>
+<td><p>Flux for the top-hat band between 7000 and 7100 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_7100_7200</p></td>
+<td><p>Flux for the top-hat band between 7100 and 7200 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_7200_7300</p></td>
+<td><p>Flux for the top-hat band between 7200 and 7300 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_7300_7400</p></td>
+<td><p>Flux for the top-hat band between 7300 and 7400 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_7400_7500</p></td>
+<td><p>Flux for the top-hat band between 7400 and 7500 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_7500_7600</p></td>
+<td><p>Flux for the top-hat band between 7500 and 7600 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_7600_7700</p></td>
+<td><p>Flux for the top-hat band between 7600 and 7700 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_7700_7800</p></td>
+<td><p>Flux for the top-hat band between 7700 and 7800 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_7800_7900</p></td>
+<td><p>Flux for the top-hat band between 7800 and 7900 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_7900_8000</p></td>
+<td><p>Flux for the top-hat band between 7900 and 8000 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_8000_8100</p></td>
+<td><p>Flux for the top-hat band between 8000 and 8100 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_8100_8200</p></td>
+<td><p>Flux for the top-hat band between 8100 and 8200 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_8200_8300</p></td>
+<td><p>Flux for the top-hat band between 8200 and 8300 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_8300_8400</p></td>
+<td><p>Flux for the top-hat band between 8300 and 8400 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_8400_8500</p></td>
+<td><p>Flux for the top-hat band between 8400 and 8500 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_8500_8600</p></td>
+<td><p>Flux for the top-hat band between 8500 and 8600 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_8600_8700</p></td>
+<td><p>Flux for the top-hat band between 8600 and 8700 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_8700_8800</p></td>
+<td><p>Flux for the top-hat band between 8700 and 8800 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_8800_8900</p></td>
+<td><p>Flux for the top-hat band between 8800 and 8900 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_8900_9000</p></td>
+<td><p>Flux for the top-hat band between 8900 and 9000 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_9000_9100</p></td>
+<td><p>Flux for the top-hat band between 9000 and 9100 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_9100_9200</p></td>
+<td><p>Flux for the top-hat band between 9100 and 9200 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_9200_9300</p></td>
+<td><p>Flux for the top-hat band between 9200 and 9300 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_9300_9400</p></td>
+<td><p>Flux for the top-hat band between 9300 and 9400 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_9400_9500</p></td>
+<td><p>Flux for the top-hat band between 9400 and 9500 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_9500_9600</p></td>
+<td><p>Flux for the top-hat band between 9500 and 9600 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_9600_9700</p></td>
+<td><p>Flux for the top-hat band between 9600 and 9700 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_9700_9800</p></td>
+<td><p>Flux for the top-hat band between 9700 and 9800 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUX_9800_9900</p></td>
+<td><p>Flux for the top-hat band between 9800 and 9900 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUX_9900_10000</p></td>
+<td><p>Flux for the top-hat band between 9900 and 10000 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_4500_4600</p></td>
+<td><p>Flux Error for the top-hat band between 4500 and 4600 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_4600_4700</p></td>
+<td><p>Flux Error for the top-hat band between 4600 and 4700 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_4700_4800</p></td>
+<td><p>Flux Error for the top-hat band between 4700 and 4800 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_4800_4900</p></td>
+<td><p>Flux Error for the top-hat band between 4800 and 4900 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_4900_5000</p></td>
+<td><p>Flux Error for the top-hat band between 4900 and 5000 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_5000_5100</p></td>
+<td><p>Flux Error for the top-hat band between 5000 and 5100 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_5100_5200</p></td>
+<td><p>Flux Error for the top-hat band between 5100 and 5200 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_5200_5300</p></td>
+<td><p>Flux Error for the top-hat band between 5200 and 5300 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_5300_5400</p></td>
+<td><p>Flux Error for the top-hat band between 5300 and 5400 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_5400_5500</p></td>
+<td><p>Flux Error for the top-hat band between 5400 and 5500 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_5500_5600</p></td>
+<td><p>Flux Error for the top-hat band between 5500 and 5600 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_5600_5700</p></td>
+<td><p>Flux Error for the top-hat band between 5600 and 5700 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_5700_5800</p></td>
+<td><p>Flux Error for the top-hat band between 5700 and 5800 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_5800_5900</p></td>
+<td><p>Flux Error for the top-hat band between 5800 and 5900 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_5900_6000</p></td>
+<td><p>Flux Error for the top-hat band between 5900 and 6000 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_6000_6100</p></td>
+<td><p>Flux Error for the top-hat band between 6000 and 6100 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_6100_6200</p></td>
+<td><p>Flux Error for the top-hat band between 6100 and 6200 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_6200_6300</p></td>
+<td><p>Flux Error for the top-hat band between 6200 and 6300 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_6300_6400</p></td>
+<td><p>Flux Error for the top-hat band between 6300 and 6400 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_6400_6500</p></td>
+<td><p>Flux Error for the top-hat band between 6400 and 6500 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_6500_6600</p></td>
+<td><p>Flux Error for the top-hat band between 6500 and 6600 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_6600_6700</p></td>
+<td><p>Flux Error for the top-hat band between 6600 and 6700 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_6700_6800</p></td>
+<td><p>Flux Error for the top-hat band between 6700 and 6800 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_6800_6900</p></td>
+<td><p>Flux Error for the top-hat band between 6800 and 6900 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_6900_7000</p></td>
+<td><p>Flux Error for the top-hat band between 6900 and 7000 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_7000_7100</p></td>
+<td><p>Flux Error for the top-hat band between 7000 and 7100 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_7100_7200</p></td>
+<td><p>Flux Error for the top-hat band between 7100 and 7200 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_7200_7300</p></td>
+<td><p>Flux Error for the top-hat band between 7200 and 7300 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_7300_7400</p></td>
+<td><p>Flux Error for the top-hat band between 7300 and 7400 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_7400_7500</p></td>
+<td><p>Flux Error for the top-hat band between 7400 and 7500 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_7500_7600</p></td>
+<td><p>Flux Error for the top-hat band between 7500 and 7600 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_7600_7700</p></td>
+<td><p>Flux Error for the top-hat band between 7600 and 7700 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_7700_7800</p></td>
+<td><p>Flux Error for the top-hat band between 7700 and 7800 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_7800_7900</p></td>
+<td><p>Flux Error for the top-hat band between 7800 and 7900 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_7900_8000</p></td>
+<td><p>Flux Error for the top-hat band between 7900 and 8000 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_8000_8100</p></td>
+<td><p>Flux Error for the top-hat band between 8000 and 8100 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_8100_8200</p></td>
+<td><p>Flux Error for the top-hat band between 8100 and 8200 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_8200_8300</p></td>
+<td><p>Flux Error for the top-hat band between 8200 and 8300 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_8300_8400</p></td>
+<td><p>Flux Error for the top-hat band between 8300 and 8400 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_8400_8500</p></td>
+<td><p>Flux Error for the top-hat band between 8400 and 8500 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_8500_8600</p></td>
+<td><p>Flux Error for the top-hat band between 8500 and 8600 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_8600_8700</p></td>
+<td><p>Flux Error for the top-hat band between 8600 and 8700 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_8700_8800</p></td>
+<td><p>Flux Error for the top-hat band between 8700 and 8800 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_8800_8900</p></td>
+<td><p>Flux Error for the top-hat band between 8800 and 8900 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_8900_9000</p></td>
+<td><p>Flux Error for the top-hat band between 8900 and 9000 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_9000_9100</p></td>
+<td><p>Flux Error for the top-hat band between 9000 and 9100 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_9100_9200</p></td>
+<td><p>Flux Error for the top-hat band between 9100 and 9200 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_9200_9300</p></td>
+<td><p>Flux Error for the top-hat band between 9200 and 9300 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_9300_9400</p></td>
+<td><p>Flux Error for the top-hat band between 9300 and 9400 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_9400_9500</p></td>
+<td><p>Flux Error for the top-hat band between 9400 and 9500 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_9500_9600</p></td>
+<td><p>Flux Error for the top-hat band between 9500 and 9600 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_9600_9700</p></td>
+<td><p>Flux Error for the top-hat band between 9600 and 9700 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_9700_9800</p></td>
+<td><p>Flux Error for the top-hat band between 9700 and 9800 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>FLUXERR_9800_9900</p></td>
+<td><p>Flux Error for the top-hat band between 9800 and 9900 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>FLUXERR_9900_10000</p></td>
+<td><p>Flux Error for the top-hat band between 9900 and 10000 A</p></td>
+<td><p>uJy</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>PHZ_FLAGS</p></td>
+<td><p>A 64 bit integer containing the flag: 0 =&gt; OK I =&gt; No close Neighbor</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>K</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_GAL_PROB</p></td>
+<td></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>GALAXY_THRESHOLD</p></td>
+<td></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_STAR_PROB</p></td>
+<td></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>STAR_THRESHOLD</p></td>
+<td></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_QSO_PROB</p></td>
+<td><p>The probability of the object to be a QSO</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>QSO_THERSHOLD</p></td>
+<td><p>The QSO probability above which the object is accepted as a QSO</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>PHZ_GLOB_CL_PROB</p></td>
+<td><p>The probability of the object to be a Globular Cluster</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+<tr class="row-even"><td><p>GLOBC_THRESHOLD</p></td>
+<td><p>The globular cluster probability above which the object is accepted as a globular cluster</p></td>
+<td><p>NA</p></td>
+<td><p>FITS <em>E</em></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../../index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">PHZ PF output catalog product for WL</a><ul>
+<li><a class="reference internal" href="#data-product-name">Data Product Name</a></li>
+<li><a class="reference internal" href="#data-product-custodian">Data Product Custodian</a></li>
+<li><a class="reference internal" href="#name-of-the-schema-file">Name of the Schema File</a></li>
+<li><a class="reference internal" href="#data-product-elements">Data Product Elements</a></li>
+<li><a class="reference internal" href="#schema-documentation-tag">Schema documentation tag</a></li>
+<li><a class="reference internal" href="#detailed-description-of-the-data-product">Detailed Description of the Data Product</a><ul>
+<li><a class="reference internal" href="#processing-element-s-creating-using-the-data-product">Processing Element(s) creating/using the data product</a></li>
+<li><a class="reference internal" href="#processing-function-using-the-data-product">Processing function using the data product</a></li>
+<li><a class="reference internal" href="#photo-z-catalog">Photo Z catalog</a></li>
+<li><a class="reference internal" href="#star-sed-catalog">Star SED catalog</a></li>
+<li><a class="reference internal" href="#galaxy-sed-catalog">Galaxy SED catalog</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="../phzintro.html"
+                          title="previous chapter">Introduction</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="phz_phzpfoutputforl3.html"
+                          title="next chapter">PHZ PF output catalog product for LE3</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../../_sources/phzdpd/dpcards/phz_phzpfoutputcatalog.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="phz_phzpfoutputforl3.html" title="PHZ PF output catalog product for LE3"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="../phzintro.html" title="Introduction"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../phzindex.html" >PHZ Data Products</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">PHZ PF output catalog product for WL</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>

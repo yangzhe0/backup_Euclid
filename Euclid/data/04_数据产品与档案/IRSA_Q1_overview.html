@@ -1,0 +1,425 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1"/>
+    <link rel="stylesheet" type="text/css" media="screen,projection,print" href="/applications/Atlas/atlas.css" />
+    <link rel="stylesheet" type="text/css" media="screen,projection,print" href="/datasets.css" />
+    <title>Euclid Q1</title>
+
+
+<link rel="stylesheet" type="text/css" media="screen,projection" href="/style.css" />
+<link rel="stylesheet" type="text/css" media="print" href="/print_style.css" />
+<link rel="stylesheet" type="text/css" media="screen,projection" href="/ui.css" />
+<script type="text/javascript" src="/ui_verbose.js"></script>
+
+<!--[if lt IE 7]>
+<style type="text/css" media="screen, projection">
+#irsa-menu li
+{
+float: left;
+height: 1%;
+}
+#irsa-menu a
+{
+height: 1%;
+}
+</style>
+<![endif]-->
+</head>
+<body >
+
+<div id="irsa-banner"   style= "min-width:768px; min-height:95px"></div>
+<script type="text/javascript" language='javascript' src='/frontpage/frontpage.nocache.js'> </script>
+
+
+
+<span class="Atlas">
+<div id="content">
+<!--   #include virtual="/include/sysnotice.html"  -->
+
+
+<div id="ds">
+    <div id="ds_title">
+<table>
+<tr>
+<td width="50">
+<td width="924" style="text-align:center">Euclid Quick Release 1 (Q1) Overview</td>
+</td>
+</tr>
+</table></div>
+
+<center>
+<table cellpadding=10>
+<tr>
+<td class="current" style="text-align:left" width="200" valign="top"><!--a href="/data/Euclid/docs/overview_q1.html"--><img src="/images/icons/irsa_data_icons/IRSA_0021_Overview.jpg" alt="" width="50" style="float:left" /><font-color: "#CCCCCC;">Euclid Q1 Overview</a></td>
+<td style="text-align:left" width="200" valign="top"><a href="/applications/euclid"><img src="/images/icons/missions/thumbnail_Euclid_iconB.jpg" alt="" width="50" style="float:left" />Euclid Data Explorer</a></td>
+<td style="text-align:left" width="200" valign="top"><a href="euclid_archive_at_irsa_user_guide.pdf"><img src="/images/icons/Documentation_blue.jpg" alt="" width="50" style="float:left" />User Guide</a></td>
+</tr>
+</table>
+</center>
+
+<center>
+<h3>Overview</h3>
+<table class="image" width="1024">
+<tr>
+<td class="dataset">
+Euclid Quick Release 1 (Q1) consists of approximately 35 TB of imaging, spectroscopy, and catalogs covering four non-contiguous fields: Euclid Deep Field North (22.9 sq deg), Euclid Deep Field Fornax (12.1 sq deg), Euclid Deep Field South (28.1 sq deg), and LDN1641.
+<br /><br />
+<!--Q1 data products include Level 1 raw VIS and NISP frames; Level 2 Calibrated VIS and NISP imaging data; Level 2 calibrated 2-D and 1-D spectra; Level 2 multiwavelength space- and ground-based mosaics; Level 2 catalogs of photometry, photometric redshifts, and spectroscopic measurements; and Level 3 visibility masks.
+<br /><br /-->
+If you use Euclid Q1 data from the IRSA archive, please cite the journal article, cite the appropriate Digital Object Identifier (see <a href="#dois">below</a>), and include the following acknowledgement: "This work has made use of the Quick Release (Q1) data from the Euclid mission of the European Space Agency (ESA)."
+<!--p class="right"><a href="#docs">Jump to documentation.</a></p-->
+</tr></td>
+</table>
+</center>
+<br />
+
+<h3>Data Set Characteristics</h3>
+<center>
+<table class="dataset" width="1024">
+<tr>
+<th class="dataset">Data Access Mechanism</th><th class="dataset" >Images</th><th class="dataset">Catalogs</th><th class="dataset">Spectra</th>
+</tr>
+<tr>
+<td class="dataset"><a href="/applications/euclid">Euclid Data Explorer</a></td>
+<td class="dataset">
+MER mosaics via direct search, associated NIR and VIS calibrated frames upon download.</td>
+<td class="dataset">
+<ul>
+<li>Level 2 MER catalog, MER Morphology catalog, MER Cutouts catalog</li>
+<li>Level 2 PHZ Photo-z Catalog, PHZ Star SED, PHZ Galaxy SED, PHZ Classification, PHZ QSO Physical Parameters, PHZ NIR Physical Parameters, PHZ Star Template</li>
+<li>Level 2 SPE Redshift Catalog - Quality, Galaxy Candidates, Star Candidates, QSO Candidates</li>
+<li>Level 2 SPE Lines Catalog - Spectral Lines, Atomic Indices, Molecular Indices, Continuum Features</li>
+<li>Level 2 SPE Models Catalog, SPE Star Models Catalog</li>
+</ul>
+</td>
+<td class="dataset">
+SIR 1D combined spectra
+</td>
+</tr>
+<tr>
+<td class="dataset"><a href="/cgi-bin/Gator/nph-scan?mission=irsa&amp;submit=Select&amp;projshort=Euclid">Interactive Catalog Search Tool</a></td>
+<td class="dataset">
+</td>
+<td class="dataset">
+Same as Euclid Data Explorer
+</td>
+<td class="dataset">
+</td>
+</tr>
+<tr>
+<td class="dataset"><a href="https://astroquery.readthedocs.io/en/latest/ipac/irsa/irsa.html">IRSA Astroquery Python module</a></td>
+<td class="dataset">
+MER mosaics and NIR/VIS calibrated frames via <a href="/ibe/sia.html">SIA</a>
+</td>
+<td class="dataset">
+Same as Euclid Data Explorer
+</td>
+<td class="dataset">
+SIR 1D combined spectra via <a href="/ibe/ssa.html">SSA</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">Virtual Observatory Protocols</a></td>
+<td class="dataset">
+MER mosaics and NIR/VIS calibrated frames via <a href="/ibe/sia.html">SIA</a>
+</td>
+<td class="dataset">
+Same as Euclid Data Explorer, via <a href="/docs/program_interface/TAP.html">TAP</a> and <a href="/docs/vo_scs.html">SCS</a>.
+</td>
+<td class="dataset">
+SIR 1D combined spectra via <a href="/ibe/ssa.html">SSA</a>
+</td>
+</tr>
+<tr>
+<td class="dataset"><a href="/ibe/data/euclid/q1/">Browsable directories</a></td>
+<td class="dataset" colspan="3">
+<center>All Q1 data products. (<a href="/ibe/data/euclid/q1/checksums/">checksums</a>)</center>
+</td>
+</tr>
+<tr>
+<td class="dataset"><a href="/cloud_access/#euclid">Cloud data access</a></td>
+<td class="dataset" colspan="3">
+<center>All Q1 data products.</center>
+</td>
+</tr>
+</table>
+</center>
+
+<a name="docs"></a>
+<h3>Documentation</h3>
+<center>
+<table class="dataset" width="1024">
+<tr>
+<td class="dataset">
+<a href="https://euclid.esac.esa.int/dr/q1/expsup/master.html">Euclid Explanatory Supplement Data Release Q1</a><br />
+<a href="https://www.cosmos.esa.int/documents/10647/12245842/EUCL-EST-ME-8-018_v1_Q1_fields_definition_2024-09-30.pdf">Euclid Science Team Memo EUCL-EST-ME-8-018 describing the Q1 release</a><br />
+<a href="/data/Euclid/docs/euclid_archive_at_irsa_user_guide.pdf">Euclid Archive at IRSA User Guide</a><br />
+<a href="https://www.cosmos.esa.int/web/euclid/q1-data">ESA Release Notes</a><br />
+<a href="https://euclid.caltech.edu">ENSCI: Euclid NASA Science Center</a><br />
+<a href="https://caltech-ipac.github.io/irsa-tutorials/#accessing-euclid-data">Related Python Tutorials</a><br />
+</td>
+</tr>
+</table>
+
+<a name="dois"></a>
+<h3>DOIs</h3>
+<center>
+<table class="dataset" width="1024">
+<th class="dataset">Data Product</th><th class="dataset">DOI</th>
+<tr>
+<td class="dataset">
+Euclid Q1 Level 2 MER multiwavelength mosaics
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA601">https://doi.org/10.26131/IRSA601</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 Euclid Q1 Level 2 NIR calibrated NISP imaging data
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA600">https://doi.org/10.26131/IRSA600</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 Level 2 calibrated VIS imaging data
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA599">https://doi.org/10.26131/IRSA599</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 Level 1 Raw VIS and NISP Frames
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA614">https://doi.org/10.26131/IRSA614</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 Level 2 SIR Calibrated 2-D Science Frames
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA615">https://doi.org/10.26131/IRSA615</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 Level 2 SIR 1-D Spectra
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA616">https://doi.org/10.26131/IRSA616</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 MER Catalog
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA602">https://doi.org/10.26131/IRSA602</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 MER Morphology catalog
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA603">https://doi.org/10.26131/IRSA603</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 MER Cutouts catalog
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA619">https://doi.org/10.26131/IRSA619</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 PHZ Photo-z catalog
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA604">https://doi.org/10.26131/IRSA604</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 PHZ Star SED catalog
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA620">https://doi.org/10.26131/IRSA620</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 PHZ Galaxy SED catalog
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA621">https://doi.org/10.26131/IRSA621</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 PHZ Classification catalog
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA622">https://doi.org/10.26131/IRSA622</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 PHZ QSO Physical Parameters catalog
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA623">https://doi.org/10.26131/IRSA623</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 PHZ NIR Physical Parameters catalog
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA624">https://doi.org/10.26131/IRSA624</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 PHZ Star Template catalog
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA625">https://doi.org/10.26131/IRSA625</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 SPE Redshift Catalog - Quality
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA605">https://doi.org/10.26131/IRSA605</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 SPE Redshift Catalog - Classification
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA606">https://doi.org/10.26131/IRSA606</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 SPE Redshift Catalog - Galaxy Candidates
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA607">https://doi.org/10.26131/IRSA607</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 SPE Redshift Catalog - QSO Candidates
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA608">https://doi.org/10.26131/IRSA608</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 SPE Redshift Catalog - Star Candidates
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA609">https://doi.org/10.26131/IRSA609</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 SPE Lines Catalog - Spectral Lines
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA610">https://doi.org/10.26131/IRSA610</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 SPE Lines Catalog - Continuum Features
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA611">https://doi.org/10.26131/IRSA611</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 SPE Lines Catalog - Atomic Indices
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA612">https://doi.org/10.26131/IRSA612</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 SPE Lines Catalog - Molecular Indices
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA613">https://doi.org/10.26131/IRSA613</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 SPE Models catalog
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA626">https://doi.org/10.26131/IRSA626</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 SPE Star Models catalog
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA627">https://doi.org/10.26131/IRSA627</a>
+</td>
+</tr>
+<tr>
+<td class="dataset">
+Euclid Q1 Level 3 Visibility Masks
+</td>
+<td class="dataset">
+<a href="https://doi.org/10.26131/IRSA617">https://doi.org/10.26131/IRSA617</a>
+</td>
+</tr>
+</table>
+
+</center>
+
+<center>
+<table width=700px>
+<tr>
+<td width=200px><a href="http://esa.int/"> <img src="/images/icons/missions/ESA_logo_small.png" border="0" alt="ESA Logo" /> </a></td>
+<td width=150px><a href="http://nasa.gov/"> <img src="/images/nasa_logo.gif" border="0" alt="NASA Logo" /> </a></td>
+<td width=150px><a href="https://www.esa.int/Science_Exploration/Space_Science/Euclid//"> <img src="/images/icons/missions/Euclid_logo_small.png" border="0" alt="Euclid Logo" /> </a></td>
+<td width=100px><a href="https://www.euclid-ec.org/"> <img src="/images/icons/missions/EC_logo_small.png" border="0" alt="EC Logo" /> </a></td>
+</tr>
+</table>
+</center>
+
+</div>
+
+
+</form>
+
+</div> <!-- end #content -->
+
+</span>
+<div id="irsa-footer" style="position:absolute;left:0;right:0;margin-top:20px">
+<iframe src="/frontpage/footer.html" width="100%" frameborder=0 scrolling=0 seamless=1/>
+</div>  <!-- end #irsa-footer -->
+
+</body>
+</html>
+

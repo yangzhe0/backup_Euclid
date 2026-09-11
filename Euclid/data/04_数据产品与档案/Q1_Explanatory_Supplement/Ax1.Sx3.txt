@@ -1,0 +1,32 @@
+Source URL: https://euclid.esac.esa.int/dr/q1/expsup/Ax1.Sx3.html
+Title: Colophon ‣ Miscellaneous ‣ Part IV User Guide ‣ Euclid Explanatory Supplement Data Release Q1 Documentation release 1
+
+Colophon ‣ Miscellaneous ‣ Part IV User Guide ‣ Euclid Explanatory Supplement Data Release Q1 Documentation release 1
+Miscellaneous
+Credit and citation instructions
+Acronyms
+Colophon
+This documentation has been prepared by ESA and the Euclid Consortium. The preparation was lead by Hervé Aussel (CNRS, AIM) and Xavier Dupac (ESA-ESAC).
+Initial development of the file by John Hoar (ESA-ESAC).
+The authors acknowledge the work of the Gaia DPAC work package 920 ‘Documentation’, whose high quality work provided both the technical and structural foundation for this document.
+The HTML version of this documentation has been produced with the
+L
+a
+T
+e
+X
+to XML/HTML/MathML converter
+LaTeXML
+developed by Bruce Miller at the US National Institute of Standards and Technology (
+NIST
+).
+The names of contributors of chapters and (sub)sections are provided in the documentation.
+Credit and citation instructions
+References
+Acronyms
+Generated  on Wed Mar 19 02:06:10 2025 by
+L
+a
+T
+e
+XML

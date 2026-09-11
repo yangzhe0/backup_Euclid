@@ -1,0 +1,64 @@
+Source URL: https://euclid.esac.esa.int/dr/q1/dpdd/index.html
+Title: Welcome to the Euclid SGS Data Product Description Document — EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+
+Welcome to the Euclid SGS Data Product Description Document — EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+Navigation
+index
+next
+|
+EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+»
+Welcome to the Euclid SGS Data Product Description Document
+Welcome to the Euclid SGS Data Product Description Document
+¶
+Q1 Version
+¶
+Front page
+Purpose and scope
+Related documents
+Acronyms, abbreviations and definitions of terms
+System overview
+Data Product Custodians
+Data Products in the EAS/SAS
+Introduction
+LE1 Data Products
+SIM Data Products
+VIS Data Products
+NIR Data Products
+SIR Data Products
+EXT Data Products
+MER Data Products
+PHZ Data Products
+SPE Data Products
+SHE Data Products
+LE3 Data Products
+Missing Data Products
+Indices and tables
+¶
+Index
+Module Index
+Search Page
+Table of Contents
+Welcome to the Euclid SGS Data Product Description Document
+Q1 Version
+Indices and tables
+Next topic
+Data Product Description Document - Q1 Data Release
+This Page
+Show Source
+Quick search
+Navigation
+index
+next
+|
+EUCL-EC-ICD-8-001 Data Product Description v2.0 (DM 10.0.4 - FDM 10.0.4 - EDEN 3.1
+) documentation
+»
+Welcome to the Euclid SGS Data Product Description Document
+© Copyright 2017-2025, The presented document is information prepared by the Euclid Science Ground Segment, a collaboration between ESA and the Euclid Consortium. Distributed under CC BY-NC SA license..
+Created using
+Sphinx
+5.3.0.

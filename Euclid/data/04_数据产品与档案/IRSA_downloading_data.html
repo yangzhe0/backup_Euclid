@@ -1,0 +1,302 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<!--NewPage-->
+<HTML>
+<!-- FOOTER LEFT "Euclid Data Explorer at IRSA: Downloading Data" -->
+<HEAD>
+<TITLE>Euclid Data Explorer at IRSA: Downloading Data
+</TITLE>
+
+</HEAD>
+
+<BODY BGCOLOR="white" >
+<h2>Euclid Data Explorer at IRSA: Downloading Data</h2>
+
+
+<em>Contents of page/chapter:</em><br>
++<A href="#overview">Overview</A> <br>
++<A href="#downloadoptions">Options for Downloading Data</A> <br>
++<A href="#jobmon">Job Monitor</A> <br> 
++<A href="#email">Sending Email</A><br> 
++<A href="#scripts">Scripts</A><br>
++<A href="#info">Job Information</A> <br> 
+<P>&nbsp;<P>
+
+
+<hr width="50%">
+<H3><A NAME="overview">Overview</A></H3>
+
+
+
+To save individual things like single tables, images, or plots, look
+for a diskette icon (<img src="img/save.png">) in the corresponding
+pane. <a href="tables.html#save">Tables</A>, <a
+href="visualization.html#saveimage">images</A>, and <a
+href="plots.html#saving">plots</A> can all be saved individually.<P>
+
+
+To download data, in the simplest case, on the search <A
+href="results.html">results</A> page, just click the checkboxes on the
+far left of each row to pick specific observations to download, and
+then click the "Generate Download Script" button <img
+src="img/generatescript.png"> to begin the process.  A pop-up window
+will appear in order to define exactly what kinds of data you would
+like to download. Clicking "Download Script" in the pop-up initializes
+this process.<P>
+
+To select <em>all</em> of the data you have displayed, click on the
+checkbox at the top of the column of checkboxes, and all of the rows
+are automatically clicked (even those on subsequent pages if you have
+more than one page).  Then click "Generate Download Script" to
+initiate the process.<P>
+
+The packaging process spins off into the <a href="#jobmon">Job
+Monitor</A>, which keeps track of its progress and notifies you when
+the downloads are complete. You can choose to have an <a
+href="#email">email</A> sent to you to let you know when things are
+ready, even after the packaging process has started.  <P> 
+
+<strong><font color="orange">&#x26A0;</font> Tips and Troubleshooting</A></strong> 
+<UL>
+<LI><strong>You</strong> control where the file is saved on your disk
+through your browser; your browser may be configured to store all
+downloads in a particular location on your disk. Try looking in a
+"Downloads" directory, or for "recently modified files."
+<LI>You need to be <a href="user.html">logged in</A> to use the <a
+href="/docs/workspace/" target="_blank">IRSA Workspace <img
+src="img/jumpout.jpg" height="10"></A>.
+</UL>
+
+
+<hr width="50%">
+<H3><A NAME="downloadoptions">Options for Downloading Data</A></H3>
+
+The choices you have for downloading data are a function of where you
+are when you initiate the process. The left screen shot here is from
+an Images results tab, and the right is from an Inspect Objects
+results tab:<br>
+<img src="img/downloadoptions.png" width="40%" style="border:3px solid gray">
+<img src="img/downloadoptions2.png" width="40%" style="border:3px solid gray"><P>
+
+From the pop-up, you can choose what to download. In both cases, you
+need:
+<DL>
+<Dt><strong>Title</strong>
+<dd>The name by which this packaging job will be known to
+the <a href="#jobmon">Job Monitor</A> as well as what the root
+filename is for the saved file - change it to whatever you want (time
+or a description of your search is usually the most helpful).
+<dt><strong>Products</strong>
+<dd>What, exactly, would you like to download? Read the documentation
+linked <a href="https://irsa.ipac.caltech.edu/Missions/euclid.html"
+target="_blank">here <img src="img/jumpout.jpg" height="10"></a> and
+decide what you need. 
+<dt><strong>Flattened file structure</strong>
+<dd>The observations can be bundled one per subdirectory (structured)
+or all in one directory (flattened).
+<dt><strong>File location</strong>
+<dd>Where do you want the script to be saved? It can be saved in a
+file on your local disk or the <a href="/docs/workspace/"
+target="_blank">IRSA Workspace <img src="img/jumpout.jpg"
+height="10"></A>.
+</dl>
+
+Click on "Download script." If you request relatively little data, the
+download will happen quickly. If you request a lot of data, you are
+given a choice to place the job in the  <a href="#jobmon">Job
+Monitor</A>.   <P>
+
+<strong><font color="orange">&#x26A0;</font> Tips and Troubleshooting</A></strong> 
+<UL>
+<LI>If you select cutouts to download, it will provide for you cutouts
+of the same size as you currently have displayed in the tool. If you
+want to have cutouts that are a different size, you need to change
+what is displayed in the tool before intiating the download. It will
+remind you of this:<br>
+<img src="img/downloadcutouts.png" width="40%" style="border:3px solid gray">
+</UL>
+
+
+<hr width="50%">
+<h3><A NAME="jobmon">Job Monitor</A></h3>
+
+To explore the Job Monitor, click on the Job Monitor tab at the top of
+the screen:<br>
+<img src="img/jobmonitortabs.png"><P>
+
+Here is a well-populated job monitor list:<br>
+<img src="img/jobmonlist.png" width="80%" style="border:3px solid
+gray"> <P>
+
+At the top, it summarizes (in this case) that there are 20 jobs, one
+of which is currently active, and none of which have failed. The email
+has been filled out, so that <a href="#email">email notification</A>
+can easily be toggled on (or off) with a single click.  By default, it
+shows created, start, and end times in UT, but you can toggle it to
+match the same time as wherever your computer is currently; in the
+screenshot above, it's Pacific Standard Time (PST).  <P>
+
+Below that, there is a table, like <a href="tables.html">any other
+table in this tool</A> (with all the associated sorting and filtering
+cabilities), that lists all of the jobs that have been sent to the Job
+Monitor in this session, along with basic information like what time
+(in Universal Time) they were launched. Several in this screenshot are
+generating data download scripts (type = script), one of which is
+still executing. There are other jobs that are various kinds of
+searches (type = search or tap).<P>
+
+On the far right is a collection of icons. The different icons do
+different things:
+<table> 
+<tr><td><img src="img/jm_executing.png">
+</td><td>Usually this icon is animated -- the job is executing.</td></tr>
+<tr><td><img src="img/jm_plot.png">
+</td><td>Display the results of this job in the tool -- usually this
+appears in reference to a catalog search, and the icon matches that in
+the "Results" tab, which is where the results will appear after you
+click on this icon.</td></tr>
+<tr><td><img src="img/bluebellon.png">
+</td><td>Notification toggled on -- if an email is provided in the top
+of the Job Monitor, then email will be sent upon completion (see <a
+href="#email">below</A>).</td></tr>
+<tr><td><img src="img/bluebelloff.png">
+</td><td>Notification toggled off -- this is the default state.</td></tr>
+<tr><td><img src="img/jm_download.png">
+</td><td>Download the results of this job to your disk -- this could
+be a zip file, a data file (e.g., a FITS file), or a download script,
+depending on what data you are accessing.</td></tr>
+<tr><td><img src="img/jm_info.png">
+</td><td>Get more information about this job (see <a
+href="#info">below</A>).</td></tr>
+<tr><td><img src="img/jm_stop.png">
+</td><td>Stop this job.</td></tr>
+<tr><td><img src="img/jm_trash.png">
+</td><td>Discard this job from this list.</td></tr>
+</table>
+<P>
+
+Jobs accumulate in the Job Monitor over a given session, which could
+include more than one browser window accessing the same archive,
+because it relies on cookies being set. Jobs that are older than 2
+weeks will not appear. <P>
+
+
+<strong><font color="orange">&#x26A0;</font> Tips and Troubleshooting</A></strong> 
+<UL>
+<LI><strong>You</strong> control where the file is saved on your disk
+through your browser; your browser may be configured to store all
+downloads in a particular location on your disk. Try looking in a
+"Downloads" directory, or for "recently modified files."
+</UL>
+
+
+
+
+<hr width="50%">
+<h3><A NAME="email">Sending Email</A></h3>
+
+For large data packaging jobs, you may wish to have the system email
+you when it is done and ready for downloading.<P>
+
+In order to make this happen, you have to do two things. <P>
+
+<OL>
+<LI>Enter a valid email at the top of the Job Monitor page. (It should
+go without saying that if you don't enter a correct email, it can't do
+anything to fix that.)<P>
+
+<LI> Tell it that you want it to send you an email for the specific
+job in question. Click on the blue bell at any time before the job
+completes to toggle an email being sent to you upon completion.
+<table><tr><td><img src="img/bluebelloff.png"></td><td> This means
+don't send email</td></tr>
+<tr><td><img src="img/bluebellon.png"></td><td> This means
+do send email</td></tr>
+</table>
+The reason it defaults to "don't send email" is so that you avoid
+spamming yourself - if you make a lot of requests, you most likely
+don't want it to send you a lot of emails in rapid succession.  <P>
+</OL>
+
+If you ask it to email you for a download packaging request, you will
+be emailed links to obtain a curl or wget script, or a list of URLs
+that you can feed to your own code to get your data. See the <a
+href="#scripts">scripts section</A> for more details.
+<P>
+
+
+<strong><font color="orange">&#x26A0;</font> Tips and Troubleshooting</A></strong> 
+<UL>
+<LI>By default, it will NOT send you email when it is complete, even
+if you have an email filled out. (This is to avoid accidentally
+spamming yourself!) Click on the blue bell at any time before the job
+completes to toggle an email being sent to you upon completion.
+</UL>
+
+
+<hr width="50%">
+<h3><A NAME="scripts">Scripts</A></h3>
+
+If you <a href="#email">get an email from the Job Monitor</A>, you
+will get a curl or wget script that you can execute on your computer
+to download the files you have requested, or you may choose to obtain
+just a list of URLs that you can feed to your own code to download the
+data. The scripts are designed to echo to the screen updates on what
+they are doing, so that you can track the download's progress.<P>
+
+To use these, save the script to a plain text file, and invoke the
+script. You may need to do something at the commmand line like "chmod
++x script.sh" and then "./script.sh" to invoke it.  You could also
+copy and paste the script lines individually into your terminal
+window. <P>
+
+Generally speaking, the wget script is best for Linux and Unix users.
+The curl script is best for Mac users, because curl is part of the
+standard OS distribution; Mac users can also go retrieve and install
+<a href="http://www.gnu.org/software/wget/" target="_blank">wget <img
+src="img/jumpout.jpg" height="10"></A> and then use the wget
+scripts.<P>
+
+Double-clicking on the downloaded zip files should uncompress them,
+and then you should be off and running. However, some Windows users
+have reported having difficulty unzipping files downloaded from the
+SOFIA archive using the default application. We recommend using <a
+href="https://www.7-zip.org/download.html" target="_blank">7-zip <img
+src="img/jumpout.jpg" height="10"></A>.<P>
+
+
+
+
+
+
+<hr width="50%">
+<h3><A NAME="info">Job Information</A></h3>
+
+The information you get when you click on the i-in-a-circle <img
+src="img/jm_info.png"> in the Job Monitor looks
+something like this:<br>
+<img src="img/backgroundinfo.png" style="border:3px solid
+gray"><br>
+
+It specifies things about the query, like when it was submitted and
+how long it took, but also the job ID (useful for helpdesk tickets),
+and the parameters you used (which you can copy using the ellipsis,
+just like for <A href="tables.html#cells">table cells</A>), and also
+what information you provided -- username if you <a
+href="user.html">logged in</A>, <a href="#email">email</A> if you
+provided it, title if you provided it, and the URL that links directly
+to the job (also useful for helpdesk tickets; to copy it, click on the
+tiny clipboard icon). 
+
+
+
+
+
+
+
+
+
+
+
+</BODY>
+</HTML>

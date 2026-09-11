@@ -1,0 +1,127 @@
+Source URL: https://www.euclid-ec.org/public/mission/satellite/
+Title: Satellite – Euclid Consortium
+
+Satellite – Euclid Consortium
+Skip to content
+Euclid Consortium
+A space mission to map the Dark Universe
+The Mission
+Science
+Core Science
+Legacy Science
+Mission Components
+Satellite
+Telescope
+VIS
+NISP
+Data
+Surveys
+Simulations
+Ground Segment
+Timeline
+Public & Media
+Galleries
+Instrumentation
+Telescope
+Euclid Anniversary
+Morphology Tuning Fork
+Euclid Videos
+Euclid 3d model
+Press Releases
+Press Contacts
+Media Response
+For Scientists
+Overview
+Data release Q1
+Data release Q2
+Newsletter
+Publications
+Careers
+The Consortium
+About the EC
+Euclid Community
+Points of contact
+Equity, Diversity, and Conduct
+EC Founders
+EC Builders
+EC Roles
+STAR Prize
+2026
+2025
+2024
+2023
+2022
+2021
+2020
+2019
+2018
+2017
+Getting-Started Guide
+Internal (login required)
+The Euclid Blog
+Euclid Consortium
+A space mission to map the Dark Universe
+The Mission
+Science
+Core Science
+Legacy Science
+Mission Components
+Satellite
+Telescope
+VIS
+NISP
+Data
+Surveys
+Simulations
+Ground Segment
+Timeline
+Public & Media
+Galleries
+Instrumentation
+Telescope
+Euclid Anniversary
+Morphology Tuning Fork
+Euclid Videos
+Euclid 3d model
+Press Releases
+Press Contacts
+Media Response
+For Scientists
+Overview
+Data release Q1
+Data release Q2
+Newsletter
+Publications
+Careers
+Consortium
+About
+Euclid Community
+Points of Contact
+Equity, Diversity, and Conduct
+EC Founders
+EC Builders
+EC Roles
+STAR Prize
+Getting-Started Guide
+Internal (login required)
+Euclid Consortium Blog
+The Satellite and Service Module (SVM)
+The Euclid spacecraft is composed of three main parts: the Service Module, the Payload Module, including the telescope and the Scientific Instruments.  It will have a launch mass of around 2100 kg and is designed for a nominal mission lifetime is six years.
+The Service Module (SVM) hosts most of the spacecraft subsystems that are needed to operate the payload, including telemetry, power, thermal control, and attitude and orbit control (AOCS) systems.
+The Euclid Payload module has been designed, manufactured and tested by Thales Alenia Space, the Euclid Prime Contractor for ESA.
+It provides X and K band communications, with a K band science data rate of about 55 Mbit/s during the daily telecommanding and communications period of 4 hours, leading to a daily downlink capability of 850 Gbits. To store the large data volume that will be accumulated during observations, Euclid will have a mass memory of 4 Tbit. To meet the high precision imaging requirements, the Euclid attitude and orbit control system provides an extremely stable pointing with a dispersion of less than 75 milli-arcseconds per visual exposure. At those accuracies, a high thermal stability is also required to protect the telescope assembly from optical misalignments due to thermal drifts.
+The
+Sunshield
+, part of this SVM, protects the Payload Module (PLM) from illumination by the sun and supports the photovoltaic assembly supplying electrical power to the spacecraft with an available power of more than 2 kW.
+In 2022, the fully integrated spacecraft was subjected to the conditions of space and all its subsystems were fully tested together at the Cannes facilities of Thales Alenia Space,
+as described in this video
+. This was one of the last verification stages before this spacecraft was launched for its mission.
+Fully integrated Euclid Satellite at the Turin facilities of Thales Alenia Space, July 1st 2022 ©Thales Alenia Space
+© 2026 Euclid Consortium
+Contact
+Terms & Conditions
+Mastodon
+Bluesky
+Instagram
+YouTube
+Scroll to Top
