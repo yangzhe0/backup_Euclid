@@ -1,0 +1,7815 @@
+
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="description" content="Gravitational Wave Open Science Center" />
+    <meta name="keywords" content="gravitational waves, open data" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>GWTC</title>
+    <link
+      rel="shortcut icon"
+      href="/static/images/icons/gwosc-fav.ico"
+    />
+    <!-- jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
+    <!-- Font Awesome -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/js/solid.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/js/fontawesome.min.js"></script>
+    <!-- Popperjs -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"
+      integrity="sha256-BRqBN7dYgABqtY9Hd4ynE+1slnEw+roEPFzQ7TRRfcg="
+      crossorigin="anonymous"
+    ></script>
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@300&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Google Icons -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Sharp:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+    <!-- Gwosc style and scripts -->
+    <link rel="stylesheet" href="/static/css/gwosc.css" />
+    <script src="/static/js/gwosc.js"></script>
+
+    
+<!-- Get RWD-Table from CDN (see issue #655) -->
+<script src="https://cdn.jsdelivr.net/npm/RWD-Table-Patterns@6.1.3/dist/js/rwd-table.min.js"
+        integrity="sha256-WbKUg9Ta9YxMjv1j0q3XaXonesYtFBZXF/vA43Iuxok="
+        crossorigin="anonymous">
+</script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/RWD-Table-Patterns@6.1.3/dist/css/rwd-table.min.css"
+      integrity="sha256-+Tvx/K+1gRdQKKEbjo2cTH740apU/fDuLI3QmNTdIKY="
+      crossorigin="anonymous"
+>
+<script>
+  $(document).ready(function () {
+    $("#events-per-page-sel").on("change", function () {
+      const url_params = new URLSearchParams(window.location.search);
+      url_params.delete("page");
+      url_params.delete("pagesize");
+      pagesize = $("#events-per-page-sel").val();
+      if (pagesize == "all") {
+        url_params.append("pagesize", "all");
+      } else {
+        url_params.append("page", 1);
+        url_params.append("pagesize", pagesize);
+      }
+      window.location.href = location.pathname + "?" + url_params;
+    });
+
+    // Initialize RWD-Table options
+    $(function() {
+      $('.table-responsive').responsiveTable({
+        pattern: "priority-columns",
+        sortable: true,
+        // We use a special comparison function to properly handle columns of floating point values.
+        // See issue #655.
+        // `a` and `b` are arrays [value of the row (as string), index]
+        // so we usually only use the first element.
+        // `dir` is the direction of sorting
+        compareFunction: function(a, b, dir) {
+          // Try to compare as floats
+          // We don't convert `a[0]` and `b[0]` to floats otherwise string comparison doesn't work
+          // Missing values are represented as "--" so parseFloat return NaN
+          // Therefore, they are handled as strings
+          a0 = isNaN(parseFloat(a[0])) ? a[0] : parseFloat(a[0])
+          b0 = isNaN(parseFloat(b[0])) ? b[0] : parseFloat(b[0])
+          if (typeof(a0) === "number" && typeof(b0) === "number") {
+            return a0 < b0 ? -dir : dir;
+          }
+          // Compare as strings (this is similar to the default sort function)
+          return a[0].localeCompare(b[0], undefined, {numeric: true}) < 0 ? -dir : dir
+        },
+      });
+    });
+  });
+</script>
+<style>
+  .directions-box {
+    margin-bottom: 2em;
+    padding: 1em;
+  }
+  .directions-box > * {
+    margin-top: 2em;
+  }
+  .download-options {
+    margin-block: 2em;
+  }
+  .table-responsive table :not(sup, sub) {
+    font-size: var(--step--1);
+  }
+  .table-responsive table :is(sup, sub) {
+    font-size: var(--step--2);
+  }
+  .table-responsive table * {
+    white-space: nowrap;
+  }
+  .table-responsive table th {
+    background-color: var(--clr-primary);
+    color: var(--clr-neutral-100);
+  }
+  .table-responsive table.focus-on tbody tr.focused td {
+    background-color: black;
+    color: var(--clr-accent);
+  }
+  .table-responsive table.focus-on tbody tr.focused td a {
+    color: var(--clr-accent);
+  }
+  .pagination {
+    margin-block: 1em;
+  }
+</style>
+
+  </head>
+
+  <body>
+    <header class="primary-header">
+      <div class="brand-logo">
+        <a href="/">
+          <img src="/static/images/gwosc_logo.svg" alt="GWOSC logo" />
+        </a>
+      </div>
+      <nav class="primary-nav" role="navigation" id="top-menu">
+        <ul class="nav-list">
+          <li class="nav-list-item">
+            Get Data
+            <ul class="nav-sublist">
+              <li class="nav-sublist-item"><a href="/data/">Data Sets</a></li>
+              <li class="nav-sublist-item">
+                <a href="/eventapi/">Events and Catalogs</a>
+              </li>
+              <li class="nav-sublist-item">
+                <a href="/timeline/">Timelines</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-list-item">
+            Tutorials
+            <ul class="nav-sublist">
+              <li class="nav-sublist-item">
+                <a href="/path/">Learning Path</a>
+              </li>
+              <li class="nav-sublist-item">
+                <a href="/tutorials/">Tutorials</a>
+              </li>
+              <li class="nav-sublist-item">
+                <a href="/workshops/">Workshops</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-list-item">
+            Software
+            <ul class="nav-sublist">
+              <li class="nav-sublist-item">
+                <a href="/interactive/">Web Apps</a>
+              </li>
+              <li class="nav-sublist-item">
+                <a href="/gps/">GPS Time Converter</a>
+              </li>
+              <li class="nav-sublist-item">
+                <a href="/mysources/">Source Visibility Check</a>
+              </li>
+              <li class="nav-sublist-item">
+                <a href="/software/">Libraries</a>
+              </li>
+              <li class="nav-sublist-item">
+                <a href="/api/">API Documentation</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-list-item">
+            About
+            <ul class="nav-sublist">
+              <li class="nav-sublist-item">
+                <a href="/about/">About GWOSC</a>
+              </li>
+              <li class="nav-sublist-item">
+                <a href="/acknowledgement/">Acknowledge</a>
+              </li>
+              <li class="nav-sublist-item">
+                <a href="/contact/">Contact Us</a>
+              </li>
+              <li class="nav-sublist-item">
+                <a href="/projects/">Papers and Projects</a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <button class="mobile-nav-toggle">
+        <img
+          class="hamburger-icon"
+          src="/static/images/hamburger_menu.svg"
+          alt=""
+        />
+      </button>
+    </header>
+
+    <main>
+      <nav class="contextual-menu">
+        
+      </nav>
+      
+      <div class="main-container">
+        
+<div class="tiny-menu">
+  <a href="/eventapi"
+    ><i class="fa-solid fa-arrows-rotate"></i> New Search</a
+  >
+  &nbsp; &nbsp;
+  <a href="/eventportaldocs"
+    ><i class="fa-solid fa-circle-question"></i> Help</a
+  >
+</div>
+
+<h1 class="h1-docs">GWTC</h1>
+
+<div class="directions-box">
+  <div class="alert alert-info">
+    <p>
+        The Gravitational-wave Transient Catalog (GWTC) is a cumulative set of gravitational wave transients maintained by
+        the LIGO/Virgo/KAGRA collaboration. The online GWTC contains confidently-detected events from multiple data releases.
+        For further information, see
+        documentation for individual releases:
+        <a href='/GWTC-1'  >GWTC-1</a>,
+        <a href='/GWTC-2'  >GWTC-2</a>,
+        <a href='/GWTC-2.1'>GWTC-2.1</a>,
+        <a href='/GWTC-3'  >GWTC-3</a>, 
+        <a href='/GWTC-4.0'  >GWTC-4.0</a>,
+        <a href='/GWTC-4.1'  >GWTC-4.1</a>, and
+        <a href='/GWTC-5.0'  >GWTC-5.0</a>.
+        <br/><br/>
+        Note, this catalog is only updated
+        periodically, and may not contain recently published events.  For the most recent events, you can browse
+        <a href='/eventapi/html/allevents/'>all available events</a>.
+        <br/><br/>
+        Previous versions of this catalog are archived in <a href='https://doi.org/10.5281/zenodo.5602018'>zenodo</a>
+        or are available using the following links:
+        <ul>
+        <li><a href='/eventapi/html/query/show?release=GWTC-1-confident&lastver=true'>
+        Cumulative GWTC-1.0</a></li>
+        <li><a href='/eventapi/html/query/show?release=GWTC-1-confident,GWTC-2&lastver=true'>
+        Cumulative GWTC-2.0</a></li>
+        <li><a href='/eventapi/html/query/show?release=GWTC-1-confident,GWTC-2.1-confident&lastver=true'>
+        Cumulative GWTC-2.1</a></li>
+        <li><a href='/eventapi/html/query/show?release=GWTC-1-confident,GWTC-2.1-confident,GWTC-3-confident&lastver=true'>
+        Cumulative GWTC-3.0</a></li>
+        <li><a href='/eventapi/html/query/show?release=GWTC-1-confident,GWTC-2.1-confident,GWTC-3-confident,GWTC-4.0&lastver=true'>
+        Cumulative GWTC-4.0</a></li>
+        <li><a href='/eventapi/html/query/show?release=GWTC-1-confident,GWTC-2.1-confident,GWTC-3-confident,GWTC-4.1&lastver=true'>
+        Cumulative GWTC-4.1</a></li>
+        <li><a href='/eventapi/html/query/show?release=GWTC-1-confident,GWTC-2.1-confident,GWTC-3-confident,GWTC-4.1,GWTC-5.0&lastver=true'>
+        Cumulative GWTC-5.0</a></li>
+        </ul>
+        </p>
+  </div>
+  
+  
+
+  <ul style="list-style-type: square">
+    <li>Toggle columns on/off with Display button at right.</li>
+    <li>Click an event name for all versions and more information.</li>
+    <li>
+      Values in the table below are from the <b>Default SEARCH</b> and
+      <b>Default PE</b> cases found in the individual event's page.
+    </li>
+    <li>
+      See <a href="/eventportaldocs/">Event Portal Usage Notes</a> for more
+      details.
+    </li>
+  </ul>
+  <div class="num-events-box">List contains 391 events.</div>
+</div>
+
+<div data-responsive-table-toolbar="events-table"></div>
+<div
+  class="table-responsive"
+>
+  <table
+    class="table table-bordered table-striped table-hover"
+    id="events-table"
+  >
+    <thead>
+      <tr>
+        <th scope="col" data-priority="1">Name</th>
+        <th scope="col" data-priority="1">Version</th>
+        <th scope="col" data-priority="3">Release</th>
+        <th scope="col" data-priority="3">Run</th>
+        <th>GPS</th>
+
+        
+        <th data-priority="5" style="min-width: 50px">
+          Mass 1 (M<sub>&#9737;</sub>)
+        </th>
+        
+        <th data-priority="5" style="min-width: 50px">
+          Mass 2 (M<sub>&#9737;</sub>)
+        </th>
+        
+        <th data-priority="6" style="min-width: 50px">
+          Network SNR
+        </th>
+        
+        <th data-priority="6" style="min-width: 50px">
+          Distance (Mpc)
+        </th>
+        
+        <th data-priority="6" style="min-width: 50px">
+          &chi;<sub>eff</sub>
+        </th>
+        
+        <th data-priority="6" style="min-width: 50px">
+          Total Mass (M<sub>&#9737;</sub>)
+        </th>
+        
+        <th data-priority="0" style="min-width: 50px">
+          Chirp Mass (M<sub>&#9737;</sub>)
+        </th>
+        
+        <th data-priority="0" style="min-width: 50px">
+          Detector Frame Chirp Mass (M<sub>&#9737;</sub>)
+        </th>
+        
+        <th data-priority="0" style="min-width: 50px">
+          Redshift
+        </th>
+        
+        <th data-priority="0" style="min-width: 50px">
+          False Alarm Rate (yr<sup>-1</sup>)
+        </th>
+        
+        <th data-priority="0" style="min-width: 50px">
+          P<sub>astro</sub>
+        </th>
+        
+        <th data-priority="0" style="min-width: 50px">
+          Final Mass (M<sub>&#9737;</sub>)
+        </th>
+        
+      </tr>
+    </thead>
+    <tbody>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW250120_042414/v1/">GW250120_042414</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1421382272.1">1421382272.1</td>
+
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="8.7">
+          
+          
+          8.7 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="1.6">
+          
+          
+          1.6 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.89">
+          
+          
+          0.89 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW250119_190238/v1/">GW250119_190238</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1421348576.3">1421348576.3</td>
+
+        
+        
+        <td data-value="11.54">
+          
+          
+          11.54 
+          <span class="supsub"
+            ><sup>+1.95</sup>
+            <sub>-0.81</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="9.95">
+          
+          
+          9.95 
+          <span class="supsub"
+            ><sup>+0.77</sup>
+            <sub>-1.56</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="21.3">
+          
+          
+          21.3 
+          
+        </td>
+        
+        
+        
+        <td data-value="311.0">
+          
+          
+          311 
+          <span class="supsub"
+            ><sup>+289</sup>
+            <sub>-68</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.09">
+          
+          
+          0.09 
+          <span class="supsub"
+            ><sup>+0.05</sup>
+            <sub>-0.03</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="21.64">
+          
+          
+          21.64 
+          <span class="supsub"
+            ><sup>+0.55</sup>
+            <sub>-1.03</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="9.38">
+          
+          
+          9.38 
+          <span class="supsub"
+            ><sup>+0.14</sup>
+            <sub>-0.48</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.07">
+          
+          
+          0.07 
+          <span class="supsub"
+            ><sup>+0.06</sup>
+            <sub>-0.01</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="20.56">
+          
+          
+          20.56 
+          <span class="supsub"
+            ><sup>+0.57</sup>
+            <sub>-0.97</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW250119_025138/v1/">GW250119_025138</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1421290316.8">1421290316.8</td>
+
+        
+        
+        <td data-value="33.8">
+          
+          
+          33.8 
+          <span class="supsub"
+            ><sup>+6.3</sup>
+            <sub>-4.8</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="26.7">
+          
+          
+          26.7 
+          <span class="supsub"
+            ><sup>+5.6</sup>
+            <sub>-6.3</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="14.5">
+          
+          
+          14.5 
+          
+        </td>
+        
+        
+        
+        <td data-value="3100.0">
+          
+          
+          3100 
+          <span class="supsub"
+            ><sup>+1100</sup>
+            <sub>-1300</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.06">
+          
+          
+          0.06 
+          <span class="supsub"
+            ><sup>+0.18</sup>
+            <sub>-0.18</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="59.9">
+          
+          
+          59.9 
+          <span class="supsub"
+            ><sup>+8.8</sup>
+            <sub>-5.4</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="25.7">
+          
+          
+          25.7 
+          <span class="supsub"
+            ><sup>+4.0</sup>
+            <sub>-2.5</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.52">
+          
+          
+          0.52 
+          <span class="supsub"
+            ><sup>+0.15</sup>
+            <sub>-0.19</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="57.1">
+          
+          
+          57.1 
+          <span class="supsub"
+            ><sup>+8.2</sup>
+            <sub>-5.0</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW250118_170523/v1/">GW250118_170523</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1421255141.2">1421255141.2</td>
+
+        
+        
+        <td data-value="38.1">
+          
+          
+          38.1 
+          <span class="supsub"
+            ><sup>+8.1</sup>
+            <sub>-5.6</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="29.6">
+          
+          
+          29.6 
+          <span class="supsub"
+            ><sup>+5.4</sup>
+            <sub>-6.3</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="13.9">
+          
+          
+          13.9 
+          
+        </td>
+        
+        
+        
+        <td data-value="1910.0">
+          
+          
+          1910 
+          <span class="supsub"
+            ><sup>+800</sup>
+            <sub>-740</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.12">
+          
+          
+          0.12 
+          <span class="supsub"
+            ><sup>+0.18</sup>
+            <sub>-0.19</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="67.8">
+          
+          
+          67.8 
+          <span class="supsub"
+            ><sup>+7.9</sup>
+            <sub>-6.7</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="29.0">
+          
+          
+          29.0 
+          <span class="supsub"
+            ><sup>+3.5</sup>
+            <sub>-2.9</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.35">
+          
+          
+          0.35 
+          <span class="supsub"
+            ><sup>+0.12</sup>
+            <sub>-0.12</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="64.4">
+          
+          
+          64.4 
+          <span class="supsub"
+            ><sup>+7.3</sup>
+            <sub>-6.2</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW250118_055802/v1/">GW250118_055802</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1421215100.5">1421215100.5</td>
+
+        
+        
+        <td data-value="10.3">
+          
+          
+          10.3 
+          <span class="supsub"
+            ><sup>+7.5</sup>
+            <sub>-1.8</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="6.9">
+          
+          
+          6.9 
+          <span class="supsub"
+            ><sup>+1.5</sup>
+            <sub>-2.6</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="10.5">
+          
+          
+          10.5 
+          
+        </td>
+        
+        
+        
+        <td data-value="940.0">
+          
+          
+          940 
+          <span class="supsub"
+            ><sup>+630</sup>
+            <sub>-380</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.11">
+          
+          
+          0.11 
+          <span class="supsub"
+            ><sup>+0.24</sup>
+            <sub>-0.09</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="17.5">
+          
+          
+          17.5 
+          <span class="supsub"
+            ><sup>+4.7</sup>
+            <sub>-1.6</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="7.36">
+          
+          
+          7.36 
+          <span class="supsub"
+            ><sup>+0.45</sup>
+            <sub>-0.63</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.19">
+          
+          
+          0.19 
+          <span class="supsub"
+            ><sup>+0.11</sup>
+            <sub>-0.07</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.0089">
+          
+          
+          0.0089 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="16.6">
+          
+          
+          16.6 
+          <span class="supsub"
+            ><sup>+4.9</sup>
+            <sub>-1.5</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW250118_023225/v1/">GW250118_023225</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1421202763.9">1421202763.9</td>
+
+        
+        
+        <td data-value="44.0">
+          
+          
+          44 
+          <span class="supsub"
+            ><sup>+15</sup>
+            <sub>-10</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="31.0">
+          
+          
+          31 
+          <span class="supsub"
+            ><sup>+11</sup>
+            <sub>-11</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="9.0">
+          
+          
+          9.0 
+          
+        </td>
+        
+        
+        
+        <td data-value="5800.0">
+          
+          
+          5800 
+          <span class="supsub"
+            ><sup>+3800</sup>
+            <sub>-2900</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.04">
+          
+          
+          0.04 
+          <span class="supsub"
+            ><sup>+0.28</sup>
+            <sub>-0.31</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="74.0">
+          
+          
+          74 
+          <span class="supsub"
+            ><sup>+20</sup>
+            <sub>-13</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="31.1">
+          
+          
+          31.1 
+          <span class="supsub"
+            ><sup>+8.9</sup>
+            <sub>-6.0</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.88">
+          
+          
+          0.88 
+          <span class="supsub"
+            ><sup>+0.45</sup>
+            <sub>-0.39</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.0035">
+          
+          
+          0.0035 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="71.0">
+          
+          
+          71 
+          <span class="supsub"
+            ><sup>+19</sup>
+            <sub>-13</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW250116_051426/v1/">GW250116_051426</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1421039685.0">1421039685.0</td>
+
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="7.9">
+          
+          
+          7.9 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="4.8">
+          
+          
+          4.8 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.63">
+          
+          
+          0.63 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW250116_015318/v1/">GW250116_015318</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1421027616.4">1421027616.4</td>
+
+        
+        
+        <td data-value="34.2">
+          
+          
+          34.2 
+          <span class="supsub"
+            ><sup>+14.5</sup>
+            <sub>-9.3</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="21.3">
+          
+          
+          21.3 
+          <span class="supsub"
+            ><sup>+8.8</sup>
+            <sub>-8.3</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="8.0">
+          
+          
+          8.0 
+          
+        </td>
+        
+        
+        
+        <td data-value="5200.0">
+          
+          
+          5200 
+          <span class="supsub"
+            ><sup>+3900</sup>
+            <sub>-2500</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.15">
+          
+          
+          0.15 
+          <span class="supsub"
+            ><sup>+0.31</sup>
+            <sub>-0.33</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="56.0">
+          
+          
+          56 
+          <span class="supsub"
+            ><sup>+16</sup>
+            <sub>-11</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="23.0">
+          
+          
+          23.0 
+          <span class="supsub"
+            ><sup>+6.9</sup>
+            <sub>-5.0</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.8">
+          
+          
+          0.80 
+          <span class="supsub"
+            ><sup>+0.47</sup>
+            <sub>-0.33</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.12">
+          
+          
+          0.12 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="53.0">
+          
+          
+          53 
+          <span class="supsub"
+            ><sup>+15</sup>
+            <sub>-11</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW250114_082203/v2/">GW250114_082203</a>
+          </b>
+        </td>
+        <td data-value="2">v2</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1420878141.2">1420878141.2</td>
+
+        
+        
+        <td data-value="33.76">
+          
+          
+          33.76 
+          <span class="supsub"
+            ><sup>+1.28</sup>
+            <sub>-0.90</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="32.26">
+          
+          
+          32.26 
+          <span class="supsub"
+            ><sup>+0.95</sup>
+            <sub>-1.47</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="78.6">
+          
+          
+          78.6 
+          
+        </td>
+        
+        
+        
+        <td data-value="405.0">
+          
+          
+          405 
+          <span class="supsub"
+            ><sup>+84</sup>
+            <sub>-73</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="-0.03">
+          
+          
+          -0.03 
+          <span class="supsub"
+            ><sup>+0.04</sup>
+            <sub>-0.05</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="66.0">
+          
+          
+          66.0 
+          <span class="supsub"
+            ><sup>+1.1</sup>
+            <sub>-1.2</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="28.71">
+          
+          
+          28.71 
+          <span class="supsub"
+            ><sup>+0.50</sup>
+            <sub>-0.51</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.09">
+          
+          
+          0.09 
+          <span class="supsub"
+            ><sup>+0.02</sup>
+            <sub>-0.01</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="62.9">
+          
+          
+          62.9 
+          <span class="supsub"
+            ><sup>+1.0</sup>
+            <sub>-1.1</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW250109_083206/v1/">GW250109_083206</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1420446744.3">1420446744.3</td>
+
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="10.5">
+          
+          
+          10.5 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="1.4">
+          
+          
+          1.4 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW250109_074552/v1/">GW250109_074552</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1420443970.4">1420443970.4</td>
+
+        
+        
+        <td data-value="39.0">
+          
+          
+          39.0 
+          <span class="supsub"
+            ><sup>+8.3</sup>
+            <sub>-6.3</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="30.2">
+          
+          
+          30.2 
+          <span class="supsub"
+            ><sup>+6.8</sup>
+            <sub>-7.2</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="10.7">
+          
+          
+          10.7 
+          
+        </td>
+        
+        
+        
+        <td data-value="2300.0">
+          
+          
+          2300 
+          <span class="supsub"
+            ><sup>+1400</sup>
+            <sub>-1100</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.07">
+          
+          
+          0.07 
+          <span class="supsub"
+            ><sup>+0.20</sup>
+            <sub>-0.20</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="69.2">
+          
+          
+          69.2 
+          <span class="supsub"
+            ><sup>+10.5</sup>
+            <sub>-8.6</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="29.6">
+          
+          
+          29.6 
+          <span class="supsub"
+            ><sup>+4.7</sup>
+            <sub>-3.8</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.41">
+          
+          
+          0.41 
+          <span class="supsub"
+            ><sup>+0.20</sup>
+            <sub>-0.18</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.42">
+          
+          
+          0.42 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.95">
+          
+          
+          0.95 
+          
+        </td>
+        
+        
+        
+        <td data-value="65.9">
+          
+          
+          65.9 
+          <span class="supsub"
+            ><sup>+9.8</sup>
+            <sub>-8.1</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW250109_010541/v1/">GW250109_010541</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1420419959.5">1420419959.5</td>
+
+        
+        
+        <td data-value="37.5">
+          
+          
+          37.5 
+          <span class="supsub"
+            ><sup>+14.7</sup>
+            <sub>-7.1</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="27.4">
+          
+          
+          27.4 
+          <span class="supsub"
+            ><sup>+8.0</sup>
+            <sub>-8.9</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="13.1">
+          
+          
+          13.1 
+          
+        </td>
+        
+        
+        
+        <td data-value="3400.0">
+          
+          
+          3400 
+          <span class="supsub"
+            ><sup>+1700</sup>
+            <sub>-1700</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="-0.11">
+          
+          
+          -0.11 
+          <span class="supsub"
+            ><sup>+0.27</sup>
+            <sub>-0.29</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="64.9">
+          
+          
+          64.9 
+          <span class="supsub"
+            ><sup>+14.7</sup>
+            <sub>-8.6</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="27.4">
+          
+          
+          27.4 
+          <span class="supsub"
+            ><sup>+6.4</sup>
+            <sub>-3.9</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.56">
+          
+          
+          0.56 
+          <span class="supsub"
+            ><sup>+0.22</sup>
+            <sub>-0.25</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="62.2">
+          
+          
+          62.2 
+          <span class="supsub"
+            ><sup>+14.0</sup>
+            <sub>-8.2</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW250108_152221/v1/">GW250108_152221</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1420384959.7">1420384959.7</td>
+
+        
+        
+        <td data-value="54.0">
+          
+          
+          54 
+          <span class="supsub"
+            ><sup>+15</sup>
+            <sub>-12</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="36.0">
+          
+          
+          36 
+          <span class="supsub"
+            ><sup>+10</sup>
+            <sub>-10</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="11.8">
+          
+          
+          11.8 
+          
+        </td>
+        
+        
+        
+        <td data-value="3800.0">
+          
+          
+          3800 
+          <span class="supsub"
+            ><sup>+2400</sup>
+            <sub>-1900</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.05">
+          
+          
+          0.05 
+          <span class="supsub"
+            ><sup>+0.28</sup>
+            <sub>-0.28</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="90.0">
+          
+          
+          90 
+          <span class="supsub"
+            ><sup>+17</sup>
+            <sub>-13</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="37.6">
+          
+          
+          37.6 
+          <span class="supsub"
+            ><sup>+7.7</sup>
+            <sub>-5.5</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.63">
+          
+          
+          0.63 
+          <span class="supsub"
+            ><sup>+0.30</sup>
+            <sub>-0.28</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00015">
+          
+          
+          0.00015 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="86.0">
+          
+          
+          86 
+          <span class="supsub"
+            ><sup>+17</sup>
+            <sub>-12</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW250105_134047/v1/">GW250105_134047</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1420119665.7">1420119665.7</td>
+
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="8.7">
+          
+          
+          8.7 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="10.0">
+          
+          
+          10 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.51">
+          
+          
+          0.51 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW250104_015122/v1/">GW250104_015122</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1419990700.3">1419990700.3</td>
+
+        
+        
+        <td data-value="45.8">
+          
+          
+          45.8 
+          <span class="supsub"
+            ><sup>+11.0</sup>
+            <sub>-8.8</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="34.5">
+          
+          
+          34.5 
+          <span class="supsub"
+            ><sup>+10.7</sup>
+            <sub>-9.9</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="12.1">
+          
+          
+          12.1 
+          
+        </td>
+        
+        
+        
+        <td data-value="4800.0">
+          
+          
+          4800 
+          <span class="supsub"
+            ><sup>+2500</sup>
+            <sub>-2300</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.11">
+          
+          
+          0.11 
+          <span class="supsub"
+            ><sup>+0.22</sup>
+            <sub>-0.23</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="80.0">
+          
+          
+          80 
+          <span class="supsub"
+            ><sup>+18</sup>
+            <sub>-11</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="33.9">
+          
+          
+          33.9 
+          <span class="supsub"
+            ><sup>+8.1</sup>
+            <sub>-5.2</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.76">
+          
+          
+          0.76 
+          <span class="supsub"
+            ><sup>+0.31</sup>
+            <sub>-0.32</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="76.0">
+          
+          
+          76 
+          <span class="supsub"
+            ><sup>+17</sup>
+            <sub>-11</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW250101_011205/v1/">GW250101_011205</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1419729143.0">1419729143.0</td>
+
+        
+        
+        <td data-value="30.0">
+          
+          
+          30.0 
+          <span class="supsub"
+            ><sup>+8.8</sup>
+            <sub>-5.8</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="21.1">
+          
+          
+          21.1 
+          <span class="supsub"
+            ><sup>+5.9</sup>
+            <sub>-7.2</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="9.8">
+          
+          
+          9.8 
+          
+        </td>
+        
+        
+        
+        <td data-value="3200.0">
+          
+          
+          3200 
+          <span class="supsub"
+            ><sup>+1700</sup>
+            <sub>-1500</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="-0.05">
+          
+          
+          -0.05 
+          <span class="supsub"
+            ><sup>+0.24</sup>
+            <sub>-0.31</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="50.8">
+          
+          
+          50.8 
+          <span class="supsub"
+            ><sup>+9.3</sup>
+            <sub>-6.6</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="21.5">
+          
+          
+          21.5 
+          <span class="supsub"
+            ><sup>+4.1</sup>
+            <sub>-3.3</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.54">
+          
+          
+          0.54 
+          <span class="supsub"
+            ><sup>+0.23</sup>
+            <sub>-0.23</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.02">
+          
+          
+          0.020 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="48.7">
+          
+          
+          48.7 
+          <span class="supsub"
+            ><sup>+8.8</sup>
+            <sub>-6.2</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241231_054133/v1/">GW241231_054133</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1419658911.6">1419658911.6</td>
+
+        
+        
+        <td data-value="12.4">
+          
+          
+          12.4 
+          <span class="supsub"
+            ><sup>+3.3</sup>
+            <sub>-2.8</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="7.1">
+          
+          
+          7.1 
+          <span class="supsub"
+            ><sup>+2.0</sup>
+            <sub>-1.3</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="17.4">
+          
+          
+          17.4 
+          
+        </td>
+        
+        
+        
+        <td data-value="910.0">
+          
+          
+          910 
+          <span class="supsub"
+            ><sup>+190</sup>
+            <sub>-330</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.08">
+          
+          
+          0.08 
+          <span class="supsub"
+            ><sup>+0.12</sup>
+            <sub>-0.08</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="19.6">
+          
+          
+          19.6 
+          <span class="supsub"
+            ><sup>+2.0</sup>
+            <sub>-1.2</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="8.08">
+          
+          
+          8.08 
+          <span class="supsub"
+            ><sup>+0.43</sup>
+            <sub>-0.22</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.18">
+          
+          
+          0.18 
+          <span class="supsub"
+            ><sup>+0.03</sup>
+            <sub>-0.06</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="18.7">
+          
+          
+          18.7 
+          <span class="supsub"
+            ><sup>+2.1</sup>
+            <sub>-1.3</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241230_233618/v1/">GW241230_233618</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1419636996.1">1419636996.1</td>
+
+        
+        
+        <td data-value="68.0">
+          
+          
+          68 
+          <span class="supsub"
+            ><sup>+17</sup>
+            <sub>-14</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="49.0">
+          
+          
+          49 
+          <span class="supsub"
+            ><sup>+16</sup>
+            <sub>-19</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="12.2">
+          
+          
+          12.2 
+          
+        </td>
+        
+        
+        
+        <td data-value="2700.0">
+          
+          
+          2700 
+          <span class="supsub"
+            ><sup>+2100</sup>
+            <sub>-1300</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="-0.14">
+          
+          
+          -0.14 
+          <span class="supsub"
+            ><sup>+0.25</sup>
+            <sub>-0.29</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="116.0">
+          
+          
+          116 
+          <span class="supsub"
+            ><sup>+23</sup>
+            <sub>-18</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="49.3">
+          
+          
+          49.3 
+          <span class="supsub"
+            ><sup>+10.8</sup>
+            <sub>-9.7</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.47">
+          
+          
+          0.47 
+          <span class="supsub"
+            ><sup>+0.29</sup>
+            <sub>-0.20</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.48">
+          
+          
+          0.48 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.95">
+          
+          
+          0.95 
+          
+        </td>
+        
+        
+        
+        <td data-value="112.0">
+          
+          
+          112 
+          <span class="supsub"
+            ><sup>+22</sup>
+            <sub>-18</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241230_084504/v1/">GW241230_084504</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1419583522.5">1419583522.5</td>
+
+        
+        
+        <td data-value="42.4">
+          
+          
+          42.4 
+          <span class="supsub"
+            ><sup>+9.5</sup>
+            <sub>-6.7</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="33.5">
+          
+          
+          33.5 
+          <span class="supsub"
+            ><sup>+7.7</sup>
+            <sub>-8.3</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="11.1">
+          
+          
+          11.1 
+          
+        </td>
+        
+        
+        
+        <td data-value="2900.0">
+          
+          
+          2900 
+          <span class="supsub"
+            ><sup>+1400</sup>
+            <sub>-1300</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="-0.14">
+          
+          
+          -0.14 
+          <span class="supsub"
+            ><sup>+0.21</sup>
+            <sub>-0.23</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="75.6">
+          
+          
+          75.6 
+          <span class="supsub"
+            ><sup>+12.9</sup>
+            <sub>-8.9</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="32.4">
+          
+          
+          32.4 
+          <span class="supsub"
+            ><sup>+5.7</sup>
+            <sub>-4.0</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.5">
+          
+          
+          0.50 
+          <span class="supsub"
+            ><sup>+0.19</sup>
+            <sub>-0.20</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="72.4">
+          
+          
+          72.4 
+          <span class="supsub"
+            ><sup>+12.1</sup>
+            <sub>-8.4</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241229_155844/v1/">GW241229_155844</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1419523142.7">1419523142.7</td>
+
+        
+        
+        <td data-value="52.0">
+          
+          
+          52 
+          <span class="supsub"
+            ><sup>+22</sup>
+            <sub>-15</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="33.0">
+          
+          
+          33 
+          <span class="supsub"
+            ><sup>+16</sup>
+            <sub>-15</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="8.7">
+          
+          
+          8.7 
+          
+        </td>
+        
+        
+        
+        <td data-value="6800.0">
+          
+          
+          6800 
+          <span class="supsub"
+            ><sup>+5200</sup>
+            <sub>-3400</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.05">
+          
+          
+          0.05 
+          <span class="supsub"
+            ><sup>+0.31</sup>
+            <sub>-0.32</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="85.0">
+          
+          
+          85 
+          <span class="supsub"
+            ><sup>+27</sup>
+            <sub>-19</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="35.0">
+          
+          
+          35.0 
+          <span class="supsub"
+            ><sup>+12.3</sup>
+            <sub>-8.5</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="1.0">
+          
+          
+          1.00 
+          <span class="supsub"
+            ><sup>+0.59</sup>
+            <sub>-0.44</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.083">
+          
+          
+          0.083 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="82.0">
+          
+          
+          82 
+          <span class="supsub"
+            ><sup>+26</sup>
+            <sub>-18</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241225_082815/v1/">GW241225_082815</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1419150513.7">1419150513.7</td>
+
+        
+        
+        <td data-value="55.7">
+          
+          
+          55.7 
+          <span class="supsub"
+            ><sup>+11.0</sup>
+            <sub>-8.5</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="42.2">
+          
+          
+          42.2 
+          <span class="supsub"
+            ><sup>+8.4</sup>
+            <sub>-9.4</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="19.5">
+          
+          
+          19.5 
+          
+        </td>
+        
+        
+        
+        <td data-value="1880.0">
+          
+          
+          1880 
+          <span class="supsub"
+            ><sup>+1080</sup>
+            <sub>-880</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="-0.17">
+          
+          
+          -0.17 
+          <span class="supsub"
+            ><sup>+0.21</sup>
+            <sub>-0.22</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="98.0">
+          
+          
+          98 
+          <span class="supsub"
+            ><sup>+14</sup>
+            <sub>-11</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="41.8">
+          
+          
+          41.8 
+          <span class="supsub"
+            ><sup>+6.1</sup>
+            <sub>-5.2</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.34">
+          
+          
+          0.34 
+          <span class="supsub"
+            ><sup>+0.16</sup>
+            <sub>-0.15</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="94.0">
+          
+          
+          94 
+          <span class="supsub"
+            ><sup>+13</sup>
+            <sub>-11</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241225_042553/v1/">GW241225_042553</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1419135971.2">1419135971.2</td>
+
+        
+        
+        <td data-value="12.4">
+          
+          
+          12.4 
+          <span class="supsub"
+            ><sup>+3.0</sup>
+            <sub>-2.3</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="8.1">
+          
+          
+          8.1 
+          <span class="supsub"
+            ><sup>+1.5</sup>
+            <sub>-1.5</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="16.5">
+          
+          
+          16.5 
+          
+        </td>
+        
+        
+        
+        <td data-value="660.0">
+          
+          
+          660 
+          <span class="supsub"
+            ><sup>+190</sup>
+            <sub>-270</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.12">
+          
+          
+          0.12 
+          <span class="supsub"
+            ><sup>+0.09</sup>
+            <sub>-0.05</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="20.6">
+          
+          
+          20.6 
+          <span class="supsub"
+            ><sup>+1.7</sup>
+            <sub>-1.1</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="8.65">
+          
+          
+          8.65 
+          <span class="supsub"
+            ><sup>+0.42</sup>
+            <sub>-0.26</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.14">
+          
+          
+          0.14 
+          <span class="supsub"
+            ><sup>+0.04</sup>
+            <sub>-0.05</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="19.6">
+          
+          
+          19.6 
+          <span class="supsub"
+            ><sup>+1.8</sup>
+            <sub>-1.1</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241220_062146/v1/">GW241220_062146</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1418710924.5">1418710924.5</td>
+
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="7.9">
+          
+          
+          7.9 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="9.4">
+          
+          
+          9.4 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.57">
+          
+          
+          0.57 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241219_222607/v1/">GW241219_222607</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1418682385.3">1418682385.3</td>
+
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="8.7">
+          
+          
+          8.7 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="7.900000000000001">
+          
+          
+          7.9 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.56">
+          
+          
+          0.56 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241210_120900/v1/">GW241210_120900</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1417867758.6">1417867758.6</td>
+
+        
+        
+        <td data-value="40.0">
+          
+          
+          40 
+          <span class="supsub"
+            ><sup>+15</sup>
+            <sub>-11</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="23.6">
+          
+          
+          23.6 
+          <span class="supsub"
+            ><sup>+9.2</sup>
+            <sub>-8.0</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="9.0">
+          
+          
+          9.0 
+          
+        </td>
+        
+        
+        
+        <td data-value="3600.0">
+          
+          
+          3600 
+          <span class="supsub"
+            ><sup>+3000</sup>
+            <sub>-1800</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="-0.07">
+          
+          
+          -0.07 
+          <span class="supsub"
+            ><sup>+0.24</sup>
+            <sub>-0.30</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="64.0">
+          
+          
+          64 
+          <span class="supsub"
+            ><sup>+15</sup>
+            <sub>-12</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="26.3">
+          
+          
+          26.3 
+          <span class="supsub"
+            ><sup>+6.4</sup>
+            <sub>-4.9</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.59">
+          
+          
+          0.59 
+          <span class="supsub"
+            ><sup>+0.38</sup>
+            <sub>-0.26</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.28">
+          
+          
+          0.28 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.97">
+          
+          
+          0.97 
+          
+        </td>
+        
+        
+        
+        <td data-value="62.0">
+          
+          
+          62 
+          <span class="supsub"
+            ><sup>+14</sup>
+            <sub>-12</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241210_060606/v1/">GW241210_060606</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1417845984.8">1417845984.8</td>
+
+        
+        
+        <td data-value="29.0">
+          
+          
+          29.0 
+          <span class="supsub"
+            ><sup>+8.2</sup>
+            <sub>-5.2</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="21.4">
+          
+          
+          21.4 
+          <span class="supsub"
+            ><sup>+5.5</sup>
+            <sub>-5.5</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="13.4">
+          
+          
+          13.4 
+          
+        </td>
+        
+        
+        
+        <td data-value="2600.0">
+          
+          
+          2600 
+          <span class="supsub"
+            ><sup>+1200</sup>
+            <sub>-1200</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.04">
+          
+          
+          0.04 
+          <span class="supsub"
+            ><sup>+0.22</sup>
+            <sub>-0.19</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="50.2">
+          
+          
+          50.2 
+          <span class="supsub"
+            ><sup>+9.4</sup>
+            <sub>-5.7</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="21.3">
+          
+          
+          21.3 
+          <span class="supsub"
+            ><sup>+4.1</sup>
+            <sub>-2.4</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.45">
+          
+          
+          0.45 
+          <span class="supsub"
+            ><sup>+0.17</sup>
+            <sub>-0.19</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="47.9">
+          
+          
+          47.9 
+          <span class="supsub"
+            ><sup>+8.8</sup>
+            <sub>-5.5</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241210_023335/v1/">GW241210_023335</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1417833233.2">1417833233.2</td>
+
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="7.8">
+          
+          
+          7.8 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="1.9000000000000001">
+          
+          
+          1.9 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.87">
+          
+          
+          0.87 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241201_142737/v1/">GW241201_142737</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1417098475.1">1417098475.1</td>
+
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="7.5">
+          
+          
+          7.5 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="7.6000000000000005">
+          
+          
+          7.6 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.66">
+          
+          
+          0.66 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241201_055758/v1/">GW241201_055758</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1417067896.6">1417067896.6</td>
+
+        
+        
+        <td data-value="47.0">
+          
+          
+          47 
+          <span class="supsub"
+            ><sup>+19</sup>
+            <sub>-12</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="33.0">
+          
+          
+          33 
+          <span class="supsub"
+            ><sup>+13</sup>
+            <sub>-13</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="9.0">
+          
+          
+          9.0 
+          
+        </td>
+        
+        
+        
+        <td data-value="7100.0">
+          
+          
+          7100 
+          <span class="supsub"
+            ><sup>+4700</sup>
+            <sub>-3800</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.13">
+          
+          
+          0.13 
+          <span class="supsub"
+            ><sup>+0.36</sup>
+            <sub>-0.36</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="80.0">
+          
+          
+          80 
+          <span class="supsub"
+            ><sup>+24</sup>
+            <sub>-16</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="33.5">
+          
+          
+          33.5 
+          <span class="supsub"
+            ><sup>+10.7</sup>
+            <sub>-7.5</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="1.03">
+          
+          
+          1.03 
+          <span class="supsub"
+            ><sup>+0.53</sup>
+            <sub>-0.48</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.83">
+          
+          
+          0.83 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.92">
+          
+          
+          0.92 
+          
+        </td>
+        
+        
+        
+        <td data-value="76.0">
+          
+          
+          76 
+          <span class="supsub"
+            ><sup>+23</sup>
+            <sub>-15</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241130_110422/v1/">GW241130_110422</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1416999880.1">1416999880.1</td>
+
+        
+        
+        <td data-value="11.1">
+          
+          
+          11.1 
+          <span class="supsub"
+            ><sup>+5.2</sup>
+            <sub>-2.5</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="6.5">
+          
+          
+          6.5 
+          <span class="supsub"
+            ><sup>+1.8</sup>
+            <sub>-1.9</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="10.3">
+          
+          
+          10.3 
+          
+        </td>
+        
+        
+        
+        <td data-value="1320.0">
+          
+          
+          1320 
+          <span class="supsub"
+            ><sup>+530</sup>
+            <sub>-570</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.04">
+          
+          
+          0.04 
+          <span class="supsub"
+            ><sup>+0.20</sup>
+            <sub>-0.10</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="17.8">
+          
+          
+          17.8 
+          <span class="supsub"
+            ><sup>+3.4</sup>
+            <sub>-1.7</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="7.31">
+          
+          
+          7.31 
+          <span class="supsub"
+            ><sup>+0.64</sup>
+            <sub>-0.48</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.25">
+          
+          
+          0.25 
+          <span class="supsub"
+            ><sup>+0.09</sup>
+            <sub>-0.10</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00055">
+          
+          
+          0.00055 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="17.0">
+          
+          
+          17.0 
+          <span class="supsub"
+            ><sup>+3.5</sup>
+            <sub>-1.7</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241130_034908/v1/">GW241130_034908</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1416973766.6">1416973766.6</td>
+
+        
+        
+        <td data-value="29.9">
+          
+          
+          29.9 
+          <span class="supsub"
+            ><sup>+5.8</sup>
+            <sub>-4.1</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="24.3">
+          
+          
+          24.3 
+          <span class="supsub"
+            ><sup>+4.1</sup>
+            <sub>-4.1</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="13.8">
+          
+          
+          13.8 
+          
+        </td>
+        
+        
+        
+        <td data-value="1990.0">
+          
+          
+          1990 
+          <span class="supsub"
+            ><sup>+990</sup>
+            <sub>-930</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.05">
+          
+          
+          0.05 
+          <span class="supsub"
+            ><sup>+0.15</sup>
+            <sub>-0.15</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="54.2">
+          
+          
+          54.2 
+          <span class="supsub"
+            ><sup>+6.7</sup>
+            <sub>-5.1</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="23.3">
+          
+          
+          23.3 
+          <span class="supsub"
+            ><sup>+2.9</sup>
+            <sub>-2.2</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.36">
+          
+          
+          0.36 
+          <span class="supsub"
+            ><sup>+0.15</sup>
+            <sub>-0.15</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="51.6">
+          
+          
+          51.6 
+          <span class="supsub"
+            ><sup>+6.3</sup>
+            <sub>-4.9</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241129_140416/v1/">GW241129_140416</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1416924274.7">1416924274.7</td>
+
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="8.2">
+          
+          
+          8.2 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="16.0">
+          
+          
+          16 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.51">
+          
+          
+          0.51 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241129_021832/v1/">GW241129_021832</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1416881930.6">1416881930.6</td>
+
+        
+        
+        <td data-value="30.4">
+          
+          
+          30.4 
+          <span class="supsub"
+            ><sup>+6.8</sup>
+            <sub>-4.5</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="23.0">
+          
+          
+          23.0 
+          <span class="supsub"
+            ><sup>+4.5</sup>
+            <sub>-4.8</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="16.7">
+          
+          
+          16.7 
+          
+        </td>
+        
+        
+        
+        <td data-value="2550.0">
+          
+          
+          2550 
+          <span class="supsub"
+            ><sup>+740</sup>
+            <sub>-910</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.17">
+          
+          
+          0.17 
+          <span class="supsub"
+            ><sup>+0.16</sup>
+            <sub>-0.16</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="53.3">
+          
+          
+          53.3 
+          <span class="supsub"
+            ><sup>+6.1</sup>
+            <sub>-4.2</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="22.7">
+          
+          
+          22.7 
+          <span class="supsub"
+            ><sup>+2.8</sup>
+            <sub>-1.7</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.45">
+          
+          
+          0.45 
+          <span class="supsub"
+            ><sup>+0.11</sup>
+            <sub>-0.14</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="50.6">
+          
+          
+          50.6 
+          <span class="supsub"
+            ><sup>+5.7</sup>
+            <sub>-3.9</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241127_061008/v1/">GW241127_061008</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1416723026.2">1416723026.2</td>
+
+        
+        
+        <td data-value="63.8">
+          
+          
+          63.8 
+          <span class="supsub"
+            ><sup>+8.7</sup>
+            <sub>-7.7</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="20.8">
+          
+          
+          20.8 
+          <span class="supsub"
+            ><sup>+6.5</sup>
+            <sub>-3.4</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="31.3">
+          
+          
+          31.3 
+          
+        </td>
+        
+        
+        
+        <td data-value="1080.0">
+          
+          
+          1080 
+          <span class="supsub"
+            ><sup>+220</sup>
+            <sub>-180</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="-0.16">
+          
+          
+          -0.16 
+          <span class="supsub"
+            ><sup>+0.13</sup>
+            <sub>-0.14</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="85.3">
+          
+          
+          85.3 
+          <span class="supsub"
+            ><sup>+6.0</sup>
+            <sub>-5.6</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="30.8">
+          
+          
+          30.8 
+          <span class="supsub"
+            ><sup>+3.6</sup>
+            <sub>-2.0</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.21">
+          
+          
+          0.21 
+          <span class="supsub"
+            ><sup>+0.04</sup>
+            <sub>-0.03</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="83.0">
+          
+          
+          83.0 
+          <span class="supsub"
+            ><sup>+6.2</sup>
+            <sub>-5.4</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241125_010116/v1/">GW241125_010116</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1416531694.8">1416531694.8</td>
+
+        
+        
+        <td data-value="60.0">
+          
+          
+          60 
+          <span class="supsub"
+            ><sup>+14</sup>
+            <sub>-13</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="47.0">
+          
+          
+          47 
+          <span class="supsub"
+            ><sup>+14</sup>
+            <sub>-17</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="11.0">
+          
+          
+          11.0 
+          
+        </td>
+        
+        
+        
+        <td data-value="4700.0">
+          
+          
+          4700 
+          <span class="supsub"
+            ><sup>+3900</sup>
+            <sub>-2200</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.09">
+          
+          
+          0.09 
+          <span class="supsub"
+            ><sup>+0.27</sup>
+            <sub>-0.27</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="106.0">
+          
+          
+          106 
+          <span class="supsub"
+            ><sup>+23</sup>
+            <sub>-22</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="45.0">
+          
+          
+          45 
+          <span class="supsub"
+            ><sup>+10</sup>
+            <sub>-10</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.74">
+          
+          
+          0.74 
+          <span class="supsub"
+            ><sup>+0.47</sup>
+            <sub>-0.30</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.000011">
+          
+          
+          0.000011 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="101.0">
+          
+          
+          101 
+          <span class="supsub"
+            ><sup>+22</sup>
+            <sub>-20</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241124_024914/v1/">GW241124_024914</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1416451772.3">1416451772.3</td>
+
+        
+        
+        <td data-value="42.0">
+          
+          
+          42 
+          <span class="supsub"
+            ><sup>+32</sup>
+            <sub>-12</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="26.0">
+          
+          
+          26 
+          <span class="supsub"
+            ><sup>+11</sup>
+            <sub>-11</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="8.7">
+          
+          
+          8.7 
+          
+        </td>
+        
+        
+        
+        <td data-value="4500.0">
+          
+          
+          4500 
+          <span class="supsub"
+            ><sup>+4000</sup>
+            <sub>-2300</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.04">
+          
+          
+          0.04 
+          <span class="supsub"
+            ><sup>+0.33</sup>
+            <sub>-0.29</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="70.0">
+          
+          
+          70 
+          <span class="supsub"
+            ><sup>+26</sup>
+            <sub>-15</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="28.4">
+          
+          
+          28.4 
+          <span class="supsub"
+            ><sup>+8.6</sup>
+            <sub>-6.1</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.72">
+          
+          
+          0.72 
+          <span class="supsub"
+            ><sup>+0.48</sup>
+            <sub>-0.31</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.78">
+          
+          
+          0.78 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.94">
+          
+          
+          0.94 
+          
+        </td>
+        
+        
+        
+        <td data-value="67.0">
+          
+          
+          67 
+          <span class="supsub"
+            ><sup>+26</sup>
+            <sub>-15</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241116_151753/v1/">GW241116_151753</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1415805491.7">1415805491.7</td>
+
+        
+        
+        <td data-value="70.0">
+          
+          
+          70 
+          <span class="supsub"
+            ><sup>+57</sup>
+            <sub>-28</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="24.0">
+          
+          
+          24 
+          <span class="supsub"
+            ><sup>+26</sup>
+            <sub>-13</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="10.5">
+          
+          
+          10.5 
+          
+        </td>
+        
+        
+        
+        <td data-value="5700.0">
+          
+          
+          5700 
+          <span class="supsub"
+            ><sup>+5600</sup>
+            <sub>-2900</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.28">
+          
+          
+          0.28 
+          <span class="supsub"
+            ><sup>+0.34</sup>
+            <sub>-0.48</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="99.0">
+          
+          
+          99 
+          <span class="supsub"
+            ><sup>+48</sup>
+            <sub>-30</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="34.0">
+          
+          
+          34.0 
+          <span class="supsub"
+            ><sup>+18.8</sup>
+            <sub>-9.6</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.87">
+          
+          
+          0.87 
+          <span class="supsub"
+            ><sup>+0.64</sup>
+            <sub>-0.39</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.0044">
+          
+          
+          0.0044 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="95.0">
+          
+          
+          95 
+          <span class="supsub"
+            ><sup>+48</sup>
+            <sub>-29</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241114_235258/v1/">GW241114_235258</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1415663596.1">1415663596.1</td>
+
+        
+        
+        <td data-value="11.3">
+          
+          
+          11.3 
+          <span class="supsub"
+            ><sup>+5.2</sup>
+            <sub>-1.9</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="7.7">
+          
+          
+          7.7 
+          <span class="supsub"
+            ><sup>+1.5</sup>
+            <sub>-2.2</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="12.4">
+          
+          
+          12.4 
+          
+        </td>
+        
+        
+        
+        <td data-value="790.0">
+          
+          
+          790 
+          <span class="supsub"
+            ><sup>+300</sup>
+            <sub>-350</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.06">
+          
+          
+          0.06 
+          <span class="supsub"
+            ><sup>+0.18</sup>
+            <sub>-0.08</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="19.1">
+          
+          
+          19.1 
+          <span class="supsub"
+            ><sup>+2.9</sup>
+            <sub>-1.3</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="8.04">
+          
+          
+          8.04 
+          <span class="supsub"
+            ><sup>+0.50</sup>
+            <sub>-0.37</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.16">
+          
+          
+          0.16 
+          <span class="supsub"
+            ><sup>+0.05</sup>
+            <sub>-0.07</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="18.2">
+          
+          
+          18.2 
+          <span class="supsub"
+            ><sup>+3.0</sup>
+            <sub>-1.2</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241114_024711/v1/">GW241114_024711</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1415587649.8">1415587649.8</td>
+
+        
+        
+        <td data-value="47.0">
+          
+          
+          47.0 
+          <span class="supsub"
+            ><sup>+9.7</sup>
+            <sub>-11.0</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="25.0">
+          
+          
+          25.0 
+          <span class="supsub"
+            ><sup>+8.2</sup>
+            <sub>-7.3</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="11.3">
+          
+          
+          11.3 
+          
+        </td>
+        
+        
+        
+        <td data-value="2600.0">
+          
+          
+          2600 
+          <span class="supsub"
+            ><sup>+1600</sup>
+            <sub>-1000</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.12">
+          
+          
+          0.12 
+          <span class="supsub"
+            ><sup>+0.21</sup>
+            <sub>-0.24</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="71.9">
+          
+          
+          71.9 
+          <span class="supsub"
+            ><sup>+9.9</sup>
+            <sub>-9.5</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="29.2">
+          
+          
+          29.2 
+          <span class="supsub"
+            ><sup>+4.7</sup>
+            <sub>-4.3</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.45">
+          
+          
+          0.45 
+          <span class="supsub"
+            ><sup>+0.22</sup>
+            <sub>-0.16</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="68.9">
+          
+          
+          68.9 
+          <span class="supsub"
+            ><sup>+9.4</sup>
+            <sub>-9.3</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241113_163507/v1/">GW241113_163507</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1415550925.5">1415550925.5</td>
+
+        
+        
+        <td data-value="19.3">
+          
+          
+          19.3 
+          <span class="supsub"
+            ><sup>+5.4</sup>
+            <sub>-3.0</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="14.4">
+          
+          
+          14.4 
+          <span class="supsub"
+            ><sup>+2.7</sup>
+            <sub>-3.3</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="12.5">
+          
+          
+          12.5 
+          
+        </td>
+        
+        
+        
+        <td data-value="1360.0">
+          
+          
+          1360 
+          <span class="supsub"
+            ><sup>+670</sup>
+            <sub>-630</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.5">
+          
+          
+          0.50 
+          <span class="supsub"
+            ><sup>+0.11</sup>
+            <sub>-0.11</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="33.9">
+          
+          
+          33.9 
+          <span class="supsub"
+            ><sup>+3.9</sup>
+            <sub>-3.0</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="14.4">
+          
+          
+          14.4 
+          <span class="supsub"
+            ><sup>+1.5</sup>
+            <sub>-1.1</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.26">
+          
+          
+          0.26 
+          <span class="supsub"
+            ><sup>+0.11</sup>
+            <sub>-0.11</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="31.7">
+          
+          
+          31.7 
+          <span class="supsub"
+            ><sup>+3.7</sup>
+            <sub>-2.8</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241111_111552/v1/">GW241111_111552</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1415358970.6">1415358970.6</td>
+
+        
+        
+        <td data-value="25.3">
+          
+          
+          25.3 
+          <span class="supsub"
+            ><sup>+4.4</sup>
+            <sub>-3.3</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="20.5">
+          
+          
+          20.5 
+          <span class="supsub"
+            ><sup>+3.9</sup>
+            <sub>-4.2</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="16.3">
+          
+          
+          16.3 
+          
+        </td>
+        
+        
+        
+        <td data-value="1550.0">
+          
+          
+          1550 
+          <span class="supsub"
+            ><sup>+580</sup>
+            <sub>-740</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.1">
+          
+          
+          0.10 
+          <span class="supsub"
+            ><sup>+0.15</sup>
+            <sub>-0.14</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="45.4">
+          
+          
+          45.4 
+          <span class="supsub"
+            ><sup>+5.9</sup>
+            <sub>-3.7</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="19.5">
+          
+          
+          19.5 
+          <span class="supsub"
+            ><sup>+2.7</sup>
+            <sub>-1.6</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.29">
+          
+          
+          0.29 
+          <span class="supsub"
+            ><sup>+0.09</sup>
+            <sub>-0.13</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="43.2">
+          
+          
+          43.2 
+          <span class="supsub"
+            ><sup>+5.4</sup>
+            <sub>-3.4</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241110_124123/v2/">GW241110_124123</a>
+          </b>
+        </td>
+        <td data-value="2">v2</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1415277701.7">1415277701.7</td>
+
+        
+        
+        <td data-value="16.4">
+          
+          
+          16.4 
+          <span class="supsub"
+            ><sup>+5.1</sup>
+            <sub>-4.1</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="8.0">
+          
+          
+          8.0 
+          <span class="supsub"
+            ><sup>+2.2</sup>
+            <sub>-1.6</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="10.2">
+          
+          
+          10.2 
+          
+        </td>
+        
+        
+        
+        <td data-value="740.0">
+          
+          
+          740 
+          <span class="supsub"
+            ><sup>+260</sup>
+            <sub>-260</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="-0.31">
+          
+          
+          -0.31 
+          <span class="supsub"
+            ><sup>+0.23</sup>
+            <sub>-0.18</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="24.5">
+          
+          
+          24.5 
+          <span class="supsub"
+            ><sup>+3.5</sup>
+            <sub>-2.2</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="9.84">
+          
+          
+          9.84 
+          <span class="supsub"
+            ><sup>+0.50</sup>
+            <sub>-0.42</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.15">
+          
+          
+          0.15 
+          <span class="supsub"
+            ><sup>+0.05</sup>
+            <sub>-0.05</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00063">
+          
+          
+          0.00063 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="23.7">
+          
+          
+          23.7 
+          <span class="supsub"
+            ><sup>+3.6</sup>
+            <sub>-2.2</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241109_115924/v1/">GW241109_115924</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1415188782.9">1415188782.9</td>
+
+        
+        
+        <td data-value="7.3">
+          
+          
+          7.3 
+          <span class="supsub"
+            ><sup>+2.8</sup>
+            <sub>-1.1</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="5.14">
+          
+          
+          5.14 
+          <span class="supsub"
+            ><sup>+0.90</sup>
+            <sub>-1.26</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="11.9">
+          
+          
+          11.9 
+          
+        </td>
+        
+        
+        
+        <td data-value="600.0">
+          
+          
+          600 
+          <span class="supsub"
+            ><sup>+230</sup>
+            <sub>-290</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.01">
+          
+          
+          0.01 
+          <span class="supsub"
+            ><sup>+0.16</sup>
+            <sub>-0.05</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="12.51">
+          
+          
+          12.51 
+          <span class="supsub"
+            ><sup>+1.51</sup>
+            <sub>-0.68</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="5.29">
+          
+          
+          5.29 
+          <span class="supsub"
+            ><sup>+0.28</sup>
+            <sub>-0.20</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.12">
+          
+          
+          0.12 
+          <span class="supsub"
+            ><sup>+0.04</sup>
+            <sub>-0.06</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00011999999999999999">
+          
+          
+          0.00012 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="11.94">
+          
+          
+          11.94 
+          <span class="supsub"
+            ><sup>+1.58</sup>
+            <sub>-0.66</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241109_033317/v1/">GW241109_033317</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1415158416.0">1415158416.0</td>
+
+        
+        
+        <td data-value="42.4">
+          
+          
+          42.4 
+          <span class="supsub"
+            ><sup>+11.3</sup>
+            <sub>-8.5</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="31.7">
+          
+          
+          31.7 
+          <span class="supsub"
+            ><sup>+9.3</sup>
+            <sub>-9.4</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="11.3">
+          
+          
+          11.3 
+          
+        </td>
+        
+        
+        
+        <td data-value="2700.0">
+          
+          
+          2700 
+          <span class="supsub"
+            ><sup>+2000</sup>
+            <sub>-1500</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.01">
+          
+          
+          0.01 
+          <span class="supsub"
+            ><sup>+0.22</sup>
+            <sub>-0.24</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="74.0">
+          
+          
+          74 
+          <span class="supsub"
+            ><sup>+16</sup>
+            <sub>-11</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="31.4">
+          
+          
+          31.4 
+          <span class="supsub"
+            ><sup>+7.0</sup>
+            <sub>-5.2</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.46">
+          
+          
+          0.46 
+          <span class="supsub"
+            ><sup>+0.28</sup>
+            <sub>-0.24</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.0013">
+          
+          
+          0.0013 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="70.0">
+          
+          
+          70 
+          <span class="supsub"
+            ><sup>+15</sup>
+            <sub>-11</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241109_005349/v1/">GW241109_005349</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1415148847.3">1415148847.3</td>
+
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="10.5">
+          
+          
+          10.5 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="7.400000000000001">
+          
+          
+          7.4 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.56">
+          
+          
+          0.56 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241106_110932/v1/">GW241106_110932</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1414926590.1">1414926590.1</td>
+
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="9.2">
+          
+          
+          9.2 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="3.8999999999999995">
+          
+          
+          3.9 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.73">
+          
+          
+          0.73 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241102_144729/v1/">GW241102_144729</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1414594067.7">1414594067.7</td>
+
+        
+        
+        <td data-value="44.4">
+          
+          
+          44.4 
+          <span class="supsub"
+            ><sup>+12.3</sup>
+            <sub>-8.6</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="31.0">
+          
+          
+          31.0 
+          <span class="supsub"
+            ><sup>+9.9</sup>
+            <sub>-11.1</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="12.7">
+          
+          
+          12.7 
+          
+        </td>
+        
+        
+        
+        <td data-value="3400.0">
+          
+          
+          3400 
+          <span class="supsub"
+            ><sup>+2000</sup>
+            <sub>-1600</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="-0.09">
+          
+          
+          -0.09 
+          <span class="supsub"
+            ><sup>+0.21</sup>
+            <sub>-0.27</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="75.1">
+          
+          
+          75.1 
+          <span class="supsub"
+            ><sup>+13.6</sup>
+            <sub>-9.8</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="31.5">
+          
+          
+          31.5 
+          <span class="supsub"
+            ><sup>+6.5</sup>
+            <sub>-4.8</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.57">
+          
+          
+          0.57 
+          <span class="supsub"
+            ><sup>+0.26</sup>
+            <sub>-0.23</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="72.0">
+          
+          
+          72.0 
+          <span class="supsub"
+            ><sup>+12.7</sup>
+            <sub>-9.4</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241102_124058/v1/">GW241102_124058</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1414586476.8">1414586476.8</td>
+
+        
+        
+        <td data-value="10.9">
+          
+          
+          10.9 
+          <span class="supsub"
+            ><sup>+3.2</sup>
+            <sub>-1.4</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="8.0">
+          
+          
+          8.0 
+          <span class="supsub"
+            ><sup>+1.2</sup>
+            <sub>-1.7</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="21.7">
+          
+          
+          21.7 
+          
+        </td>
+        
+        
+        
+        <td data-value="390.0">
+          
+          
+          390 
+          <span class="supsub"
+            ><sup>+59</sup>
+            <sub>-112</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.06">
+          
+          
+          0.06 
+          <span class="supsub"
+            ><sup>+0.11</sup>
+            <sub>-0.04</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="19.01">
+          
+          
+          19.01 
+          <span class="supsub"
+            ><sup>+1.45</sup>
+            <sub>-0.47</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="8.12">
+          
+          
+          8.12 
+          <span class="supsub"
+            ><sup>+0.17</sup>
+            <sub>-0.09</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.08">
+          
+          
+          0.08 
+          <span class="supsub"
+            ><sup>+0.01</sup>
+            <sub>-0.02</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00001">
+          
+           &le; 
+          0.000010 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="18.1">
+          
+          
+          18.10 
+          <span class="supsub"
+            ><sup>+1.54</sup>
+            <sub>-0.46</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241101_220523/v1/">GW241101_220523</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1414533941.1">1414533941.1</td>
+
+        
+        
+        <td data-value="41.0">
+          
+          
+          41 
+          <span class="supsub"
+            ><sup>+13</sup>
+            <sub>-12</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="19.3">
+          
+          
+          19.3 
+          <span class="supsub"
+            ><sup>+9.8</sup>
+            <sub>-5.7</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="10.6">
+          
+          
+          10.6 
+          
+        </td>
+        
+        
+        
+        <td data-value="2200.0">
+          
+          
+          2200 
+          <span class="supsub"
+            ><sup>+1400</sup>
+            <sub>-1000</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.15">
+          
+          
+          0.15 
+          <span class="supsub"
+            ><sup>+0.33</sup>
+            <sub>-0.29</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="60.2">
+          
+          
+          60.2 
+          <span class="supsub"
+            ><sup>+12.7</sup>
+            <sub>-9.2</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="23.6">
+          
+          
+          23.6 
+          <span class="supsub"
+            ><sup>+5.8</sup>
+            <sub>-3.1</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="0.39">
+          
+          
+          0.39 
+          <span class="supsub"
+            ><sup>+0.21</sup>
+            <sub>-0.17</sub></span
+          >
+          
+        </td>
+        
+        
+        
+        <td data-value="0.00055">
+          
+          
+          0.00055 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.99">
+          
+           &ge; 
+          0.99 
+          
+        </td>
+        
+        
+        
+        <td data-value="57.7">
+          
+          
+          57.7 
+          <span class="supsub"
+            ><sup>+11.9</sup>
+            <sub>-9.0</sub></span
+          >
+          
+        </td>
+        
+        
+      </tr>
+      
+      <tr>
+        <td data-value="">
+          <b>
+            <a href="/eventapi/html/GWTC-5.0/GW241101_034726/v1/">GW241101_034726</a>
+          </b>
+        </td>
+        <td data-value="1">v1</td>
+        <td data-value="GWTC-5.0">
+          <a href="/eventapi/html/GWTC-5.0/">
+            GWTC-5.0
+          </a>
+        </td>
+        <td data-value="O4b">O4b</td>
+        <td data-value="1414468064.2">1414468064.2</td>
+
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="8.2">
+          
+          
+          8.2 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+        
+        <td data-value="2.1">
+          
+          
+          2.1 
+          
+        </td>
+        
+        
+        
+        <td data-value="0.87">
+          
+          
+          0.87 
+          
+        </td>
+        
+        
+        
+        <td data-value="">
+           --
+          
+        </td>
+        
+        
+      </tr>
+      
+    </tbody>
+  </table>
+</div>
+
+
+
+<ul class="pagination">
+  
+  <li class="page-item disabled"><a class="page-link">First</a></li>
+  
+  
+  <li class="page-item disabled"><a class="page-link">&laquo;</a></li>
+  
+  <li class="page-item">
+    <a class="page-link"
+      >Page 1 of 8</a
+    >
+  </li>
+  
+  <li class="page-item">
+    <a
+      class="page-link"
+      href="?page=2&pagesize=50"
+      >&raquo;</a
+    >
+  </li>
+  
+  
+  <li class="page-item">
+    <a
+      class="page-link"
+      href="?page=8&pagesize=50"
+      >Last</a
+    >
+  </li>
+  
+</ul>
+
+
+<div class="form-inline">
+  <label for="events-per-page-sel">Events per page:</label>
+  <select id="events-per-page-sel">
+    
+    <option value="20" >20</option>
+    
+    <option value="50" selected>50</option>
+    
+    <option value="100" >100</option>
+    
+    <option value="all" >
+      Show All
+    </option>
+  </select>
+  of 391 events
+</div>
+<div class="download-options">
+  <p>
+Download table as: <a href="/eventapi/ascii/GWTC/" download>ASCII</a> -
+  <a href="/api/v2/catalogs/GWTC/events?include-default-parameters=true&amp;format=csv" download>CSV</a>
+  </p>
+  <p>
+    Or <a href="/api/v2/catalogs/GWTC/events?include-default-parameters=true&amp;format=api">query the API</a> for a JSON format.
+  </p>
+</div>
+
+      </div>
+      
+      <div id="toast-box"></div>
+    </main>
+
+    <footer>
+      <div class="footer-container container">
+        <div class="sponsor-list">
+          <div class="sponsor-row">
+            <div class="sponsor-icon-container sponsor-nsf">
+              <a href="https://www.nsf.gov/" target="_blank">
+                <img
+                  class="sponsor-icon"
+                  src="/static/images/footer_icons/monotone/nsf_logo.png"
+                  alt="NSF logo"
+                />
+              </a>
+            </div>
+            <div class="sponsor-icon-container sponsor-infn">
+              <a href="https://home.infn.it/" target="_blank">
+                <img
+                  class="sponsor-icon"
+                  src="/static/images/footer_icons/monotone/infn_logo.png"
+                  alt="INFN logo"
+                />
+              </a>
+            </div>
+            <div class="sponsor-icon-container sponsor-cnrs">
+              <a href="https://www.cnrs.fr/" target="_blank">
+                <img
+                  class="sponsor-icon"
+                  src="/static/images/footer_icons/monotone/cnrs_logo.png"
+                  alt="CNRS logo"
+                />
+              </a>
+            </div>
+            <div class="sponsor-icon-container sponsor-ego">
+              <a href="https://www.ego-gw.it/" target="_blank">
+                <img
+                  class="sponsor-icon"
+                  src="/static/images/footer_icons/monotone/ego_logo.png"
+                  alt="EGO logo"
+                />
+              </a>
+            </div>
+          </div>
+          <div class="sponsor-row">
+            <div class="sponsor-icon-container sponsor-lsc">
+              <a href="https://www.ligo.org/" target="_blank">
+                <img
+                  class="sponsor-icon"
+                  src="/static/images/footer_icons/monotone/lsc_logo.png"
+                  alt="LSC logo"
+                />
+              </a>
+            </div>
+            <div class="sponsor-icon-container sponsor-ligo">
+              <a href="https://www.ligo.caltech.edu/" target="_blank">
+                <img
+                  class="sponsor-icon"
+                  src="/static/images/footer_icons/monotone/ligo_logo.png"
+                  alt="LIGO logo"
+                />
+              </a>
+            </div>
+            <div class="sponsor-icon-container sponsor-virgo">
+              <a href="https://www.virgo-gw.eu/" target="_blank">
+                <img
+                  class="sponsor-icon"
+                  src="/static/images/footer_icons/monotone/virgo_logo.png"
+                  alt="Virgo logo"
+                />
+              </a>
+            </div>
+            <div class="sponsor-icon-container sponsor-kagra">
+              <a href="https://gwcenter.icrr.u-tokyo.ac.jp/en/" target="_blank">
+                <img
+                  class="sponsor-icon"
+                  src="/static/images/footer_icons/monotone/kagra_logo.png"
+                  alt="Kagra logo"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p>Other Related Sites</p>
+          <ul class="useful-sites">
+            <li>
+              <a class="accent-color" href="/detector_status/" target="_blank"
+                >Detector Status</a
+              >
+            </li>
+            <li>
+              <a
+                class="accent-color"
+                href="https://gracedb.ligo.org"
+                target="_blank"
+                >Low Latency Alerts</a
+              >
+            </li>
+            <li>
+              <a
+                class="accent-color"
+                href="https://zenodo.org/communities/ligo-virgo-kagra/"
+                target="_blank"
+                >Analysis Results on Zenodo.org</a
+              >
+            </li>
+            <li>
+              <a
+                class="accent-color"
+                href="https://ask.igwn.org/"
+                target="_blank"
+                >The gravitational wave community forum
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer-acknowledge">
+          <a
+            class="accent-color"
+            rel="license"
+            href="https://creativecommons.org/licenses/by/4.0/"
+          >
+            <img
+              id="cc-logo"
+              alt="Creative Commons License"
+              src="/static/images/by.png"
+              width="100px"
+              ;
+            />
+          </a>
+          <p>
+            Data released under a
+            <a
+              class="accent-color"
+              href="https://creativecommons.org/licenses/by/4.0/"
+              >CC BY 4.0 License</a
+            >.
+          </p>
+          <p>
+            Please follow
+            <a class="accent-color" href="/acknowledgement/"
+              >acknowledgement guidelines</a
+            >.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

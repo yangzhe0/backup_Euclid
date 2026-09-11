@@ -1,0 +1,4918 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+		
+			<!DOCTYPE html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html class="ltr" dir="ltr" lang="en-GB">
+
+<head>
+	<title>COSMOS Gaia Data Release 3 overview - Gaia - Cosmos</title>
+
+	<meta content="initial-scale=1.0, width=device-width" name="viewport" />
+
+    <link rel="icon" href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/favicon.ico?v=2024"/>
+    <!-- For non-Retina (@1× display) iPhone, iPod Touch, and Android 2.1+ devices: -->
+    <link rel="apple-touch-icon-precomposed" href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/apple-touch-icon-precomposed.png"/><!-- 57×57px -->
+    <!-- For the iPad mini and the first- and second-generation iPad (@1× display) on iOS ≤ 6: -->
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/apple-touch-icon-72x72-precomposed.png"/>
+    <!-- For the iPad mini and the first- and second-generation iPad (@1× display) on iOS ≥ 7: -->
+    <link rel="apple-touch-icon-precomposed" sizes="76x76" href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/apple-touch-icon-76x76-precomposed.png"/>
+    <!-- For iPhone with @2× display running iOS ≤ 6: -->
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/apple-touch-icon-114x114-precomposed.png"/>
+    <!-- For iPhone with @2× display running iOS ≥ 7: -->
+    <link rel="apple-touch-icon-precomposed" sizes="120x120" href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/apple-touch-icon-120x120-precomposed.png"/>
+    <!-- For iPad with @2× display running iOS ≤ 6: -->
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/apple-touch-icon-144x144-precomposed.png"/>
+    <!-- For iPad with @2× display running iOS ≥ 7: -->
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/apple-touch-icon-152x152-precomposed.png"/>
+    <!-- For iPhone 6 Plus with @3× display: -->
+    <link rel="apple-touch-icon-precomposed" sizes="180x180" href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/apple-touch-icon-180x180-precomposed.png"/>
+    <!-- For Chrome for Android: -->
+    <link rel="icon" sizes="180x180" href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/apple-touch-icon-180x180-precomposed.png"/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta content="text/html; charset=UTF-8" http-equiv="content-type" />
+
+
+
+
+
+
+
+
+
+<meta content="Gaia Data Release 3 overview page" lang="en-GB" name="description" /><meta content="Gaia, Gaia Mission, Gaia data, Gaia Space Telescope, Gaia DR3, GDR3, GaiaDR3" lang="en-GB" name="keywords" />
+
+
+<script data-senna-track="permanent" src="/o/frontend-js-svg4everybody-web/index.js" type="text/javascript"></script>
+<script data-senna-track="permanent" src="/combo?browserId=other&minifierType=js&languageId=en_GB&t=1782659830335&/o/frontend-js-jquery-web/jquery/jquery.min.js&/o/frontend-js-jquery-web/jquery/init.js&/o/frontend-js-jquery-web/jquery/ajax.js&/o/frontend-js-jquery-web/jquery/bootstrap.bundle.min.js&/o/frontend-js-jquery-web/jquery/collapsible_search.js&/o/frontend-js-jquery-web/jquery/fm.js&/o/frontend-js-jquery-web/jquery/form.js&/o/frontend-js-jquery-web/jquery/popper.min.js&/o/frontend-js-jquery-web/jquery/side_navigation.js" type="text/javascript"></script>
+<link data-senna-track="temporary" href="https://www.cosmos.esa.int/web/gaia/data-release-3" rel="canonical" />
+<meta property="og:description" content="Gaia Data Release 3 overview page">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:site_name" content="Gaia">
+<meta property="og:title" content="Gaia Data Release 3 overview - Gaia - Cosmos">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.cosmos.esa.int/web/gaia/data-release-3">
+<meta property="og:image" content="https://www.cosmos.esa.int/documents/29201/0/thumb_gaia_logo.png/a6e67e97-dcac-cccc-1e9c-d99ecffd559c?version=1.0&amp;t=1740130965698&amp;imagePreview=1">
+
+<meta property="og:image:secure_url" content="https://www.cosmos.esa.int/documents/29201/0/thumb_gaia_logo.png/a6e67e97-dcac-cccc-1e9c-d99ecffd559c?version=1.0&amp;t=1740130965698&amp;imagePreview=1">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:url" content="https://www.cosmos.esa.int/documents/29201/0/thumb_gaia_logo.png/a6e67e97-dcac-cccc-1e9c-d99ecffd559c?version=1.0&amp;t=1740130965698&amp;imagePreview=1">
+<meta property="og:image:height" content="256">
+<meta property="og:image:width" content="256">
+
+
+<link href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/favicon.ico" rel="icon" />
+
+
+
+<link class="lfr-css-file" data-senna-track="temporary" href="https://www.cosmos.esa.int/o/esa-cosmos-theme/css/clay.css?browserId=other&amp;themeId=esacosmostheme_WAR_esacosmostheme&amp;minifierType=css&amp;languageId=en_GB&amp;t=1781765754000" id="liferayAUICSS" rel="stylesheet" type="text/css" />
+
+
+
+<link data-senna-track="temporary" href="/o/frontend-css-web/main.css?browserId=other&amp;themeId=esacosmostheme_WAR_esacosmostheme&amp;minifierType=css&amp;languageId=en_GB&amp;t=1781765686874" id="liferayPortalCSS" rel="stylesheet" type="text/css" />
+
+
+
+
+
+
+
+
+
+	
+
+	
+
+
+
+
+
+	
+
+
+
+	
+
+		<link data-senna-track="temporary" href="/combo?browserId=other&amp;minifierType=&amp;themeId=esacosmostheme_WAR_esacosmostheme&amp;languageId=en_GB&amp;com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_TgheuvKaTaz5:%2Fcss%2Fmain.css&amp;com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet:%2Fcss%2Fmain.css&amp;t=1781765754000" id="a1a218bf" rel="stylesheet" type="text/css" />
+
+	
+
+
+
+
+
+
+
+<script data-senna-track="temporary" type="text/javascript">
+	// <![CDATA[
+		var Liferay = Liferay || {};
+
+		Liferay.Browser = {
+			acceptsGzip: function() {
+				return false;
+			},
+
+			
+
+			getMajorVersion: function() {
+				return 0;
+			},
+
+			getRevision: function() {
+				return '';
+			},
+			getVersion: function() {
+				return '';
+			},
+
+			
+
+			isAir: function() {
+				return false;
+			},
+			isChrome: function() {
+				return false;
+			},
+			isEdge: function() {
+				return false;
+			},
+			isFirefox: function() {
+				return false;
+			},
+			isGecko: function() {
+				return false;
+			},
+			isIe: function() {
+				return false;
+			},
+			isIphone: function() {
+				return false;
+			},
+			isLinux: function() {
+				return false;
+			},
+			isMac: function() {
+				return false;
+			},
+			isMobile: function() {
+				return false;
+			},
+			isMozilla: function() {
+				return false;
+			},
+			isOpera: function() {
+				return false;
+			},
+			isRtf: function() {
+				return false;
+			},
+			isSafari: function() {
+				return false;
+			},
+			isSun: function() {
+				return false;
+			},
+			isWebKit: function() {
+				return false;
+			},
+			isWindows: function() {
+				return false;
+			}
+		};
+
+		Liferay.Data = Liferay.Data || {};
+
+		Liferay.Data.ICONS_INLINE_SVG = true;
+
+		Liferay.Data.NAV_SELECTOR = '#navigation';
+
+		Liferay.Data.NAV_SELECTOR_MOBILE = '#navigationCollapse';
+
+		Liferay.Data.isCustomizationView = function() {
+			return false;
+		};
+
+		Liferay.Data.notices = [
+			
+
+			
+		];
+
+		Liferay.PortletKeys = {
+			DOCUMENT_LIBRARY: 'com_liferay_document_library_web_portlet_DLPortlet',
+			DYNAMIC_DATA_MAPPING: 'com_liferay_dynamic_data_mapping_web_portlet_DDMPortlet',
+			ITEM_SELECTOR: 'com_liferay_item_selector_web_portlet_ItemSelectorPortlet'
+		};
+
+		Liferay.PropsValues = {
+			JAVASCRIPT_SINGLE_PAGE_APPLICATION_TIMEOUT: 0,
+			NTLM_AUTH_ENABLED: false,
+			UPLOAD_SERVLET_REQUEST_IMPL_MAX_SIZE: 268435456
+		};
+
+		Liferay.ThemeDisplay = {
+
+			
+
+			
+				getLayoutId: function() {
+					return '914';
+				},
+
+				
+
+				getLayoutRelativeControlPanelURL: function() {
+					return '/group/gaia/~/control_panel/manage';
+				},
+
+				getLayoutRelativeURL: function() {
+					return '/web/gaia/data-release-3';
+				},
+				getLayoutURL: function() {
+					return 'https://www.cosmos.esa.int/web/gaia/data-release-3';
+				},
+				getParentLayoutId: function() {
+					return '68';
+				},
+				isControlPanel: function() {
+					return false;
+				},
+				isPrivateLayout: function() {
+					return 'false';
+				},
+				isVirtualLayout: function() {
+					return false;
+				},
+			
+
+			getBCP47LanguageId: function() {
+				return 'en-GB';
+			},
+			getCanonicalURL: function() {
+
+				
+
+				return 'https\x3a\x2f\x2fwww\x2ecosmos\x2eesa\x2eint\x2fweb\x2fgaia\x2fdata-release-3';
+			},
+			getCDNBaseURL: function() {
+				return 'https://www.cosmos.esa.int';
+			},
+			getCDNDynamicResourcesHost: function() {
+				return '';
+			},
+			getCDNHost: function() {
+				return '';
+			},
+			getCompanyGroupId: function() {
+				return '10192';
+			},
+			getCompanyId: function() {
+				return '10154';
+			},
+			getDefaultLanguageId: function() {
+				return 'en_GB';
+			},
+			getDoAsUserIdEncoded: function() {
+				return '';
+			},
+			getLanguageId: function() {
+				return 'en_GB';
+			},
+			getParentGroupId: function() {
+				return '29201';
+			},
+			getPathContext: function() {
+				return '';
+			},
+			getPathImage: function() {
+				return '/image';
+			},
+			getPathJavaScript: function() {
+				return '/o/frontend-js-web';
+			},
+			getPathMain: function() {
+				return '/c';
+			},
+			getPathThemeImages: function() {
+				return 'https://www.cosmos.esa.int/o/esa-cosmos-theme/images';
+			},
+			getPathThemeRoot: function() {
+				return '/o/esa-cosmos-theme';
+			},
+			getPlid: function() {
+				return '1788081';
+			},
+			getPortalURL: function() {
+				return 'https://www.cosmos.esa.int';
+			},
+			getRealUserId: function() {
+				return '10158';
+			},
+			getScopeGroupId: function() {
+				return '29201';
+			},
+			getScopeGroupIdOrLiveGroupId: function() {
+				return '29201';
+			},
+			getSessionId: function() {
+				return '';
+			},
+			getSiteAdminURL: function() {
+				return 'https://www.cosmos.esa.int/group/gaia/~/control_panel/manage?p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view';
+			},
+			getSiteGroupId: function() {
+				return '29201';
+			},
+			getURLControlPanel: function() {
+				return '/group/control_panel?refererPlid=1788081';
+			},
+			getURLHome: function() {
+				return 'https\x3a\x2f\x2fwww\x2ecosmos\x2eesa\x2eint\x2fweb\x2fguest';
+			},
+			getUserEmailAddress: function() {
+				return '';
+			},
+			getUserId: function() {
+				return '10158';
+			},
+			getUserName: function() {
+				return '';
+			},
+			isAddSessionIdToURL: function() {
+				return false;
+			},
+			isImpersonated: function() {
+				return false;
+			},
+			isSignedIn: function() {
+				return false;
+			},
+
+			isStagedPortlet: function() {
+				
+					
+						return false;
+					
+				
+			},
+
+			isStateExclusive: function() {
+				return false;
+			},
+			isStateMaximized: function() {
+				return false;
+			},
+			isStatePopUp: function() {
+				return false;
+			}
+		};
+
+		var themeDisplay = Liferay.ThemeDisplay;
+
+		Liferay.AUI = {
+
+			
+
+			getAvailableLangPath: function() {
+				return 'available_languages.jsp?browserId=other&themeId=esacosmostheme_WAR_esacosmostheme&colorSchemeId=01&minifierType=js&languageId=en_GB&t=1782979592021';
+			},
+			getCombine: function() {
+				return true;
+			},
+			getComboPath: function() {
+				return '/combo/?browserId=other&minifierType=&languageId=en_GB&t=1781765682939&';
+			},
+			getDateFormat: function() {
+				return '%d/%m/%Y';
+			},
+			getEditorCKEditorPath: function() {
+				return '/o/frontend-editor-ckeditor-web';
+			},
+			getFilter: function() {
+				var filter = 'raw';
+
+				
+					
+						filter = 'min';
+					
+					
+
+				return filter;
+			},
+			getFilterConfig: function() {
+				var instance = this;
+
+				var filterConfig = null;
+
+				if (!instance.getCombine()) {
+					filterConfig = {
+						replaceStr: '.js' + instance.getStaticResourceURLParams(),
+						searchExp: '\\.js$'
+					};
+				}
+
+				return filterConfig;
+			},
+			getJavaScriptRootPath: function() {
+				return '/o/frontend-js-web';
+			},
+			getLangPath: function() {
+				return 'aui_lang.jsp?browserId=other&themeId=esacosmostheme_WAR_esacosmostheme&colorSchemeId=01&minifierType=js&languageId=en_GB&t=1781765682939';
+			},
+			getPortletRootPath: function() {
+				return '/html/portlet';
+			},
+			getStaticResourceURLParams: function() {
+				return '?browserId=other&minifierType=&languageId=en_GB&t=1781765682939';
+			}
+		};
+
+		Liferay.authToken = 'q4abRWoX';
+
+		
+
+		Liferay.currentURL = '\x2fweb\x2fgaia\x2fdata-release-3';
+		Liferay.currentURLEncoded = '\x252Fweb\x252Fgaia\x252Fdata-release-3';
+	// ]]>
+</script>
+
+<script src="/o/js_loader_config?t=1782659830347" type="text/javascript"></script>
+<script data-senna-track="permanent" src="/combo?browserId=other&minifierType=js&languageId=en_GB&t=1781765682939&/o/frontend-js-aui-web/aui/aui/aui.js&/o/frontend-js-aui-web/liferay/modules.js&/o/frontend-js-aui-web/liferay/aui_sandbox.js&/o/frontend-js-aui-web/aui/attribute-base/attribute-base.js&/o/frontend-js-aui-web/aui/attribute-complex/attribute-complex.js&/o/frontend-js-aui-web/aui/attribute-core/attribute-core.js&/o/frontend-js-aui-web/aui/attribute-observable/attribute-observable.js&/o/frontend-js-aui-web/aui/attribute-extras/attribute-extras.js&/o/frontend-js-aui-web/aui/event-custom-base/event-custom-base.js&/o/frontend-js-aui-web/aui/event-custom-complex/event-custom-complex.js&/o/frontend-js-aui-web/aui/oop/oop.js&/o/frontend-js-aui-web/aui/aui-base-lang/aui-base-lang.js&/o/frontend-js-aui-web/liferay/dependency.js&/o/frontend-js-aui-web/liferay/util.js&/o/frontend-js-web/loader/config.js&/o/frontend-js-web/loader/loader.js&/o/frontend-js-web/liferay/dom_task_runner.js&/o/frontend-js-web/liferay/events.js&/o/frontend-js-web/liferay/lazy_load.js&/o/frontend-js-web/liferay/liferay.js&/o/frontend-js-web/liferay/global.bundle.js&/o/frontend-js-web/liferay/portlet.js&/o/frontend-js-web/liferay/workflow.js" type="text/javascript"></script>
+
+
+
+
+	
+
+	<script data-senna-track="temporary" src="/o/js_bundle_config?t=1782659849231" type="text/javascript"></script>
+
+
+<script data-senna-track="temporary" type="text/javascript">
+	// <![CDATA[
+		
+			
+				
+		
+
+		
+
+		
+	// ]]>
+</script>
+
+
+
+
+
+	
+		
+
+			
+
+			
+		
+		
+
+
+
+	
+		
+
+			
+
+			
+		
+	
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+	
+
+
+
+
+
+	
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link class="lfr-css-file" data-senna-track="temporary" href="https://www.cosmos.esa.int/o/esa-cosmos-theme/css/main.css?browserId=other&amp;themeId=esacosmostheme_WAR_esacosmostheme&amp;minifierType=css&amp;languageId=en_GB&amp;t=1781765754000" id="liferayThemeCSS" rel="stylesheet" type="text/css" />
+
+
+
+
+
+
+
+
+	<style data-senna-track="temporary" type="text/css">
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+	</style>
+
+
+<style data-senna-track="temporary" type="text/css">
+</style>
+<script type="text/javascript">
+// <![CDATA[
+Liferay.SPA = Liferay.SPA || {};
+Liferay.SPA.cacheExpirationTime = -1;
+Liferay.SPA.clearScreensCache = false;
+Liferay.SPA.debugEnabled = false;
+Liferay.SPA.excludedPaths = ["/c/document_library","/documents","/image"];
+Liferay.SPA.excludedTargetPortlets = ["com_liferay_users_admin_web_portlet_UsersAdminPortlet","com_liferay_server_admin_web_portlet_ServerAdminPortlet"];
+Liferay.SPA.loginRedirect = '';
+Liferay.SPA.navigationExceptionSelectors = ':not([target="_blank"]):not([data-senna-off]):not([data-resource-href]):not([href^="mailto:"]):not([data-cke-saved-href]):not([data-cke-saved-href])';
+Liferay.SPA.requestTimeout = 0;
+Liferay.SPA.userNotification = {
+	message: 'It looks like this is taking longer than expected.',
+	timeout: 30000,
+	title: 'Oops'
+};
+// ]]>
+</script><script type="text/javascript">
+// <![CDATA[
+Liferay.Loader.require('frontend-js-spa-web@4.0.50/liferay/init.es', function(frontendJsSpaWeb4050LiferayInitEs) {
+try {
+(function() {
+var frontendJsSpaWebLiferayInitEs = frontendJsSpaWeb4050LiferayInitEs;
+frontendJsSpaWebLiferayInitEs.default.init(
+	function(app) {
+		app.setPortletsBlacklist({"com_liferay_nested_portlets_web_portlet_NestedPortletsPortlet":true,"com_liferay_site_navigation_directory_web_portlet_SitesDirectoryPortlet":true,"com_liferay_login_web_portlet_LoginPortlet":true,"com_liferay_login_web_portlet_FastLoginPortlet":true});
+		app.setValidStatusCodes([221,490,494,499,491,492,493,495,220]);
+	}
+);
+})();
+} catch (err) {
+	console.error(err);
+}
+});
+// ]]>
+</script><link data-senna-track="permanent" href="https://www.cosmos.esa.int/combo?browserId=other&minifierType=css&languageId=en_GB&t=1781765695761&/o/esa-cosmos-theme-contributor/css/esa-cosmos-theme-contributor.css" rel="stylesheet" type = "text/css" />
+<script data-senna-track="permanent" src="https://www.cosmos.esa.int/combo?browserId=other&minifierType=js&languageId=en_GB&t=1781765695761&/o/esa-cosmos-theme-contributor/js/esa-cosmos-theme-contributor.js" type = "text/javascript"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script data-senna-track="temporary" type="text/javascript">
+	if (window.Analytics) {
+		window._com_liferay_document_library_analytics_isViewFileEntry = false;
+	}
+</script>
+
+<script type="text/javascript">
+// <![CDATA[
+Liferay.on(
+	'ddmFieldBlur', function(event) {
+		if (window.Analytics) {
+			Analytics.send(
+				'fieldBlurred',
+				'Form',
+				{
+					fieldName: event.fieldName,
+					focusDuration: event.focusDuration,
+					formId: event.formId,
+					formPageTitle: event.formPageTitle,
+					page: event.page,
+					title: event.title
+				}
+			);
+		}
+	}
+);
+
+Liferay.on(
+	'ddmFieldFocus', function(event) {
+		if (window.Analytics) {
+			Analytics.send(
+				'fieldFocused',
+				'Form',
+				{
+					fieldName: event.fieldName,
+					formId: event.formId,
+					formPageTitle: event.formPageTitle,
+					page: event.page,
+					title: event.title
+				}
+			);
+		}
+	}
+);
+
+Liferay.on(
+	'ddmFormPageShow', function(event) {
+		if (window.Analytics) {
+			Analytics.send(
+				'pageViewed',
+				'Form',
+				{
+					formId: event.formId,
+					formPageTitle: event.formPageTitle,
+					page: event.page,
+					title: event.title
+				}
+			);
+		}
+	}
+);
+
+Liferay.on(
+	'ddmFormSubmit', function(event) {
+		if (window.Analytics) {
+			Analytics.send(
+				'formSubmitted',
+				'Form',
+				{
+					formId: event.formId,
+					title: event.title
+				}
+			);
+		}
+	}
+);
+
+Liferay.on(
+	'ddmFormView', function(event) {
+		if (window.Analytics) {
+			Analytics.send(
+				'formViewed',
+				'Form',
+				{
+					formId: event.formId,
+					title: event.title
+				}
+			);
+		}
+	}
+);
+// ]]>
+</script>
+
+
+	<!-- Datatables include powered by theme settings -->
+    <link data-senna-track="permanent" rel="stylesheet" type="text/css" href="//cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.10.21/css/jquery.dataTables.min.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/buttons/1.6.2/css/buttons.dataTables.min.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/fixedheader/3.1.7/css/fixedHeader.dataTables.min.css"/>
+
+
+    <script type="text/javascript" src="https://cdn.datatables.net/1.10.21/js/jquery.dataTables.min.js"></script>
+    <script type="text/javascript" src="https://cdn.datatables.net/buttons/1.6.2/js/dataTables.buttons.min.js"></script>
+    <script type="text/javascript" src="https://cdn.datatables.net/buttons/1.6.2/js/buttons.colVis.min.js"></script>
+    <script type="text/javascript" src="https://cdn.datatables.net/buttons/1.6.2/js/buttons.flash.min.js"></script>
+    <script type="text/javascript" src="https://cdn.datatables.net/fixedheader/3.1.7/js/dataTables.fixedHeader.min.js"></script>
+
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.1.3/jszip.min.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.1.53/pdfmake.min.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.1.53/vfs_fonts.js"></script>
+    <script type="text/javascript" src="https://cdn.datatables.net/buttons/1.6.2/js/buttons.html5.min.js"></script>
+    <script type="text/javascript" src="https://cdn.datatables.net/buttons/1.6.2/js/buttons.print.min.js"></script>
+
+		<script src="https://www.cosmos.esa.int/o/esa-cosmos-theme/js/custom-datatables.js?t=1781765754000&amp;v=202606" type="text/javascript"></script>
+		<script src="https://www.cosmos.esa.int/o/esa-cosmos-theme/js/custom-ical.js?t=1781765754000" type="text/javascript"></script>
+
+	<script data-senna-track="permanent" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/js/isotope.pkgd.js"></script>
+	<script data-senna-track="permanent" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/js/jquery.smartmenus.js"></script>
+	<script data-senna-track="permanent" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/js/jquery.smartmenus.bootstrap-4.js"></script>
+	<script data-senna-track="permanent" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/js/external/showdown.js"></script>
+
+</head>
+
+<body class="other controls-visible  yui3-skin-sam signed-out public-page site  gaia fixed-width-disabled show-cosmos-logo hide-control-panel-button sm-cosmos-collapse-breakpoint  omniadmin-false  ">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<nav aria-label="Quick Links" class="quick-access-nav" id="ebbd_quickAccessNav">
+		<h1 class="hide-accessible">Navigation</h1>
+
+		<ul>
+			
+				<li><a href="#main-content">Skip to Content</a></li>
+			
+
+			
+		</ul>
+	</nav>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cosmos-top-bg">
+	<div class="bg-top"></div>
+	<div class="bg-bottom"></div>
+</div>
+
+<div class="container-fluid-cosmos" id="wrapper">
+
+
+<header id="banner" role="banner">
+
+        <div class="collapse" id="collapseLiferayMenu">
+                        </div>
+
+<!-----------------------------------------------------------
+    -- ESA Header module v2
+    -- Date: 23-10-2020
+    ------------------------------------------------------------>
+<section id="esa-header" class="esa-header">
+
+    <div class="esa-header__left">
+
+        
+        <button id="esa-cosmos-home" class="esa-header__toggle">
+            <a class="text-white" href="https://www.cosmos.esa.int">
+                <svg
+                        class="lexicon-icon lexicon-icon-home"
+                        focusable="false"
+                        role="presentation"
+                        style="margin-top: -5px;"
+                >
+                    <use xlink:href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/icons.svg#home"></use>
+                </svg>
+            </a>
+        </button>
+
+        <button id="esa-menu" class="esa-header__toggle">
+            <a style="padding-right: 20px;" class="text-white collapse-icon collapse-icon-middle collapsed" data-toggle="collapse" href="#collapseCosmosMenu" role="button" aria-expanded="false" aria-controls="collapseCosmosMenu">
+                <span class="collapse-icon-closed" style="right: inherit;">
+							<img style="margin-top: -14px;" class="esa-header__icon" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Menu.svg" alt="ESA menu toggle">
+						</span>
+                <span class="collapse-icon-open" style="right: inherit;">
+							<svg
+                                    class="lexicon-icon lexicon-icon-times"
+                                    focusable="false"
+                                    role="presentation"
+                            >
+								<use xlink:href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/icons.svg#times"></use>
+							</svg>
+						</span>
+            </a>
+        </button>
+
+            <button id="esa-login" class="esa-header__toggle">
+                <a data-redirect="true" href="/c/portal/login" id="sign-in" rel="nofollow">
+                    <img style="margin-top: 0px;" class="esa-header__icon show-mobile" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Login.svg" alt="ESA login toggle">
+                    <span class="badge badge-light show-desktop" style="top: 0px; position: relative;">
+                    	<span class="badge-item badge-item-expand">Sign in</span>
+                    </span>
+                </a>
+            </button>
+
+            <button class="header-link header-link-science-missions">
+
+                <a class="header-link text-white header-link-highlight header-link-highlight-esa-header" href="/browse-all-missions" data-senna-off="true" >
+                    <img class="esa-arrow" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">
+                    <span class="header-link-science-partial">Science</span> Missions
+                </a>
+            </button>
+        <div class="dropdown">
+            <button class="header-link show-desktop dropdown-toggle" type="button" data-toggle="dropdown" aria-expanded="false">
+                Explore ESA online
+                <svg class="explore-chevron" role="img" aria-label="dropdown" width="24" height="24" style="rotate: 90deg; margin-top: -2px;">
+                    <use xlink:href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/cosmos-spritemap.svg?t=1781765754000#arrow-chevron_right"></use>
+                </svg>
+            </button>
+            <div class="dropdown-menu dropdown-menu-cosmos">
+                <a class="dropdown-item dropdown-item-cosmos" target="_blank" class="external" href="https://www.esa.int/"><img class="esa-arrow" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow_Blue.svg"> The European Space Agency</a>
+                <a class="dropdown-item dropdown-item-cosmos" target="_blank" class="external" href="https://science.esa.int/"><img class="esa-arrow" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow_Blue.svg"> Science Programme</a>
+            </div>
+        </div>
+
+
+    </div>
+
+    <div class="esa-header__right">
+
+        <a class="esa-header__link" href="https://www.cosmos.esa.int">
+            <img class="esa-header__logo" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Logo.svg" alt="ESA logo">
+        </a>
+
+    </div>
+    <div id="readline"></div>
+    <div id="line" class="animate"></div>
+</section>
+
+
+<!-- End of module ----------------------------------------->
+
+<div class="collapse" id="collapseCosmosUser">
+
+    <div class="card cosmos-menu-card cosmos-menu-card-user">
+
+        <div class="container-fluid" >
+
+            <div class="row d-flex">
+                <div class="col-md-5 col-sm-12 col-xs-12">
+                    <div class="cosmos-avatar">
+                        <span class="sticker sticker-secondary sticker-user-icon">
+                            <span style="height: 1.9rem; width: 2.4rem; margin-top: -4px; font-size: 1.4rem; color:#335E6F;"></span>
+                        </span>
+                        <span class="cosmos-avatar-name text-weight-semi-bold"></span>
+                    </div>
+                </div>
+                <div class=" cosmos-menu-card-user-nav col-md-7 col-sm-12 col-xs-12 align-self-center">
+                    <ul class="nav justify-content-end nav-pills flex-column flex-md-row">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-expanded="false">
+                                <svg
+                                        class="lexicon-icon lexicon-icon-cog"
+                                        focusable="false"
+                                        role="presentation"
+                                        style="margin-right: 10px;"
+                                >
+                                    <use xlink:href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/icons.svg#cog"/>
+                                </svg>
+                                My settings
+                                <svg
+                                        class="lexicon-icon lexicon-icon-caret-bottom"
+                                        focusable="false"
+                                        role="presentation"
+                                >
+                                    <use href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/icons.svg#caret-bottom"></use>
+                                </svg>
+                            </a>
+
+                            <div class="dropdown-menu dropdown-menu-width-sm" id="mySettingsDropdown" style="overflow: auto;">
+                                <div class="dropdown-subheader">COSMOS</div>
+                                <a class="dropdown-item" href="/my-account">
+                                    <svg
+                                            class="lexicon-icon lexicon-icon-user-plus"
+                                            focusable="false"
+                                            role="presentation"
+                                            style="margin-right: 10px;"
+                                    >
+                                        <use xlink:href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/icons.svg#user-plus"/>
+                                    </svg>
+                                    My Account</a>
+                                <a class="dropdown-item" href="https://tools.cosmos.esa.int/privacy" target="_blank">
+                                    <svg
+                                            class="lexicon-icon lexicon-icon-asterisk"
+                                            focusable="false"
+                                            role="presentation"
+                                            style="margin-right: 10px;"
+                                    >
+                                        <use xlink:href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/icons.svg#asterisk"/>
+                                    </svg>
+                                    Privacy Options </a>
+                                <div class="dropdown-divider"></div>
+                                <div class="dropdown-subheader">Browser</div>
+                                <a class="dropdown-item delete-cosmos-cookies" href="#">
+                                    <svg
+                                            class="lexicon-icon lexicon-icon-cookie"
+                                            focusable="false"
+                                            role="presentation"
+                                            style="margin-right: 10px;"
+                                    >
+                                        <use xlink:href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/icons.svg#cookie"/>
+                                    </svg>Clear Cosmos cookies</a>
+                                <a class="dropdown-item delete-cosmos-motd-cache" href="#">
+                                    <svg
+                                            class="lexicon-icon lexicon-icon-announcement"
+                                            focusable="false"
+                                            role="presentation"
+                                            style="margin-right: 10px;"
+                                    >
+                                        <use xlink:href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/icons.svg#announcement"/>
+                                    </svg>Clear MOTD cache</a>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/c/portal/logout">
+                                <svg
+                                        class="lexicon-icon lexicon-icon-logout"
+                                        focusable="false"
+                                        role="presentation"
+                                        style="margin-right: 10px;"
+                                >
+                                    <use xlink:href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/icons.svg#logout"/>
+                                </svg>
+                                Sign out
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+<div class="collapse" id="collapseCosmosMenu">
+
+    <div class="card card-body cosmos-menu-card">
+        <a class="header-link text-white interactive" href="https://www.cosmos.esa.int">
+            <span class="icon-home text-white header-menu-icon"></span>
+            COSMOS Portal
+        </a>
+
+            <br/>
+            <a class="header-link text-white interactive" href="/c/portal/login" id="sign-in" rel="nofollow">
+                <img style="margin-top: -4px; margin-right: 12px; scale: 0.9;" class="esa-header__icon" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Login.svg" alt="ESA login toggle">
+                Sign in
+            </a>
+
+        <!-- Button trigger modal -->
+
+
+        <hr class="show-mobile"/>
+
+
+            <a class="show-mobile header-link text-white interactive" href="https://www.esa.int/" target="_blank" class="external">
+                <img class="esa-arrow indent" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">
+                European Space Agency
+            </a>
+
+            <br class="show-mobile" />
+
+            <a class="show-mobile header-link text-white interactive" href="https://science.esa.int/" target="_blank" class="external">
+                <img class="esa-arrow indent" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">
+                Science Programme
+            </a>
+
+
+
+    </div>
+</div>
+<section id="esa-banner" class="esa-banner js-scroll-banner">
+    <div class="cosmos-header gaia">
+        <div class="title">
+                <a class="logo custom-logo" href="https://www.cosmos.esa.int/web/gaia" title="Go to Gaia">
+                    <span class="sticker sticker-user-icon sticker-xxl">
+                        <span class="sticker-overlay">
+                            <img
+                                alt="thumbnail"
+                                class="sticker-img"
+                                src="/o/esa-cosmos-theme/images/cosmos/logos/thumb_gaia_logo.png"
+                            />
+                        </span>
+                    </span>
+                </a>
+            <h3 class="">gaia</h3>
+        </div>
+    </div>
+</section>
+
+
+</header>
+
+
+<section id="banner-navigation">
+
+
+
+
+
+
+        <nav class="main-nav" role="navigation">
+
+            <!-- Mobile menu toggle button (hamburger/x icon) -->
+            <input id="main-menu-state" type="checkbox" />
+            <label class="main-menu-btn" for="main-menu-state">
+                <span class="main-menu-btn-icon"></span> Navigation
+            </label>
+
+            <ul id="main-menu" class="sm sm-cosmos level-0">
+
+                    <li>
+                        <a href="https://www.cosmos.esa.int/web/gaia/home"  data-senna-off="true" class="">Home</a>
+                    </li>
+                    <li>
+                        <a href="https://www.cosmos.esa.int/web/gaia/data"  data-senna-off="true" class="selected">Data</a>
+                            <ul>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/data-access"  class="" data-senna-off="true" >Data access</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://gea.esac.esa.int/archive/"  class="" data-senna-off="true" >Gaia ESA Archive</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/data-access#PartnerDataCentres"  class="" data-senna-off="true" >Gaia Partner Data Centres</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/data-access#AffiliateDataCentres"  class="" data-senna-off="true" >Gaia Affliate Data Centres</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia-users/credits"  class="" data-senna-off="true" >Gaia data citation guidelines</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/faqs"  class="" data-senna-off="true" >FAQ on Gaia Archive and Data</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia-users/archive"  class="" data-senna-off="true" >Tutorials</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/data-release-4"  class="" data-senna-off="true" >Data Release 4</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/data-release-4"  class="" data-senna-off="true" >Gaia DR4 overview</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr4"  class="" data-senna-off="true" >Gaia DR4 content</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr4-prerelease"  class="" data-senna-off="true" >Gaia DR4 prerelease</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr4-papers"  class="" data-senna-off="true" >Gaia DR4 papers</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr4-software-tools"  class="" data-senna-off="true" >Gaia DR4 software tools</a>
+                <ul>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaia-source-update"  class="" data-senna-off="true" >Gaia Source Update</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr4-previews"  class="" data-senna-off="true" >Gaia DR4 previews</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/focused-product-release"  class="" data-senna-off="true" >Focused Product Release</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/focused-product-release"  class="" data-senna-off="true" >Gaia FPR overview</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/fpr"  class="" data-senna-off="true" >Gaia FPR content</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/fpr-papers"  class="" data-senna-off="true" >Gaia FPR papers</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://gea.esac.esa.int/archive/documentation/FPR/index.html"  class="" data-senna-off="true" >Gaia FPR Documentation</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/fpr-known-issues"  class="" data-senna-off="true" >Gaia FPR known issues</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/fpr-events"  class="" data-senna-off="true" >Gaia FPR events</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/fpr-stories"  class="" data-senna-off="true" >Gaia FPR stories</a>
+                <ul>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/fpr-sso-updated-astrometry"  class="" data-senna-off="true" >Updated orbits for solar system objects</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/fpr-dib-from-spectra"  class="" data-senna-off="true" >Diffuse Interstellar Bands from RVS spectra</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/fpr-gravitational-lens-search"  class="" data-senna-off="true" >Search for gravitational lenses with Gaia</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/fpr-rv-epoch-data-for-lpvs"  class="" data-senna-off="true" >Radial velocity time series for LPVs</a>
+                <ul>
+
+
+        <li class="level-3 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/fpr-long-period-variables-application"  class="" data-senna-off="true" >Long Period Variables Application</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/fpr-sif-crowded-field-omega-cen"  class="" data-senna-off="true" >Additional data from engineering images in omega Centauri</a>
+        </li>
+                </ul>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/data-release-3"  class="selected" data-senna-off="true" >Data Release 3</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/data-release-3"  class="" data-senna-off="true" >Gaia DR3 overview</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3"  class="" data-senna-off="true" >Gaia DR3 content</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-papers"  class="" data-senna-off="true" >Gaia DR3 papers</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://gea.esac.esa.int/archive/documentation/GDR3/index.html"  class="" data-senna-off="true" >Gaia DR3 documentation</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-known-issues"  class="" data-senna-off="true" >Gaia DR3 known issues</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaia-dr3-auxiliary-data"  class="" data-senna-off="true" >Gaia DR3 auxiliary data</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-software-tools"  class="" data-senna-off="true" >Gaia DR3 software tools</a>
+                <ul>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaiaxpy"  class="" data-senna-off="true" >GaiaXPy</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-bolometric-correction-tool"  class="" data-senna-off="true" >Bolometric Correction Tool</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-gspphot-metallicity-calibration"  class="" data-senna-off="true" >GSPPhot-metallicity calibration</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-gspspec-metallicity-logg-calibration"  class="" data-senna-off="true" >GSPSpec metallicity/logg calibration</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-oa-self-organising-map-tool"  class="" data-senna-off="true" >OA self-organising map tool</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-extinction-as-function-of-l-b"  class="" data-senna-off="true" >Extinction as function of l-b</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-extinction-coefficients-in-various-passbands"  class="" data-senna-off="true" >Extinction coefficients in various passbands</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/fitted-dr3-photometric-uncertainties-tool"  class="" data-senna-off="true" >Fitted dr3 photometric uncertainties tool</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-nss-tools"  class="" data-senna-off="true" >NSS Tools</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-events"  class="" data-senna-off="true" >Gaia DR3 events</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-stories"  class="" data-senna-off="true" >Gaia DR3 stories</a>
+                <ul>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-where-are-the-stars"  class="" data-senna-off="true" >Where are the stars?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-how-far-away-are-the-stars"  class="" data-senna-off="true" >How far away are the stars?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-how-bright-are-the-stars"  class="" data-senna-off="true" >How bright are the stars?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-what-colour-do-they-have"  class="" data-senna-off="true" >What colour do they have?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-where-do-the-stars-go-or-come-from"  class="" data-senna-off="true" >Where do the stars go or come from?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-do-they-approach-us-or-move-away"  class="" data-senna-off="true" >Do they approach us or move away?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-what-is-in-between-the-stars"  class="" data-senna-off="true" >What is in between the stars?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-do-they-go-boom"  class="" data-senna-off="true" >Do they go boom?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-what-are-they-made-of"  class="" data-senna-off="true" >What are they made of?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-how-big-or-warm-or-old-are-the-stars"  class="" data-senna-off="true" >How big or warm or old are the stars?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-non-single-stars"  class="" data-senna-off="true" >Is it a double star?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-galaxy-candidates"  class="" data-senna-off="true" >Is it a galaxy?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-quasar-candidates"  class="" data-senna-off="true" >Is it a quasar?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-solar-system-objects"  class="" data-senna-off="true" >Is it a Solar System object?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/where-is-the-dr3-data"  class="" data-senna-off="true" >Where is the DR3 data?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/how-did-dpac-produce-dr3"  class="" data-senna-off="true" >How did you produce the data for this star?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/who-produced-the-dr3-data"  class="" data-senna-off="true" >Who produced the data?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-how-do-they-blink"  class="" data-senna-off="true" >How do they blink?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-did-something-move-in-front"  class="" data-senna-off="true" >Did something move in front?</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/use-dr3-data-with-other-missions-or-observatories"  class="" data-senna-off="true" >Can I use the DR3 data with data from other missions or observatories</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-previews"  class="" data-senna-off="true" >Gaia DR3 previews</a>
+        </li>
+                </ul>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/early-data-release-3"  class="" data-senna-off="true" >Early Data Release 3</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/early-data-release-3"  class="" data-senna-off="true" >Gaia EDR3 overview</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/earlydr3"  class="" data-senna-off="true" >Gaia EDR3 content</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/edr3-papers"  class="" data-senna-off="true" >Gaia EDR3 papers</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://gea.esac.esa.int/archive/documentation/GEDR3/index.html"  class="" data-senna-off="true" >Gaia EDR3 documentation</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/edr3-known-issues"  class="" data-senna-off="true" >Gaia EDR3 known issues</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/edr3-passbands"  class="" data-senna-off="true" >Gaia (E)DR3 passbands</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaia-edr3-auxiliary-data"  class="" data-senna-off="true" >Gaia EDR3 auxiliary data</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/edr3-code"  class="" data-senna-off="true" >Gaia EDR3 Python code</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/edr3-events"  class="" data-senna-off="true" >Gaia EDR3 events</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/edr3-stories"  class="" data-senna-off="true" >Gaia EDR3 Stories</a>
+                <ul>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/edr3-dpac"  class="" data-senna-off="true" >Gaia EDR3 - DPAC</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/edr3-galactic-anticentre"  class="" data-senna-off="true" >Gaia EDR3 - Galactic anticentre</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/edr3-cu5"  class="" data-senna-off="true" >Gaia EDR3 - Coordination Unit 5</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/edr3-startrails"  class="" data-senna-off="true" >Gaia EDR3 - Star Trails</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/edr3-cu3"  class="" data-senna-off="true" >Gaia EDR3 - Coordination Unit 3</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/edr3-acceleration-solar-system"  class="" data-senna-off="true" >Gaia EDR3 - Acceleration of the solar system</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/edr3-gcns"  class="" data-senna-off="true" >Gaia EDR3 - Gaia Catalogue of Nearby Stars</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/edr3-structure-magellanic-clouds"  class="" data-senna-off="true" >Gaia EDR3 - Structure of the Magellanic Clouds</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/edr3-vs-dr2"  class="" data-senna-off="true" >Gaia EDR3 - Gaia EDR3 vs Gaia DR2</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/edr3-questions-answers"  class="" data-senna-off="true" >Gaia EDR3 - Questions and Answers</a>
+        </li>
+                </ul>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/data-release-2"  class="" data-senna-off="true" >Data Release 2</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/data-release-2"  class="" data-senna-off="true" >Gaia DR2 overview</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr2"  class="" data-senna-off="true" >Gaia DR2 content</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr2-papers"  class="" data-senna-off="true" >Gaia DR2 papers</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://gea.esac.esa.int/archive/documentation/GDR2/index.html"  class="" data-senna-off="true" >Gaia DR2 documentation</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr2-known-issues"  class="" data-senna-off="true" >Gaia DR2 known issues</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaia-dr2-primer"  class="" data-senna-off="true" >Gaia DR2 primer</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/iow_20180316"  class="" data-senna-off="true" >Gaia DR2 passbands</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaia-dr2-auxiliary-data"  class="" data-senna-off="true" >Gaia DR2 auxiliary data</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://archives.esac.esa.int/gaia/"  class="" data-senna-off="true" >Gaia DR2 data</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaia-dr2-in-depth-stories"  class="" data-senna-off="true" >Gaia DR2 stories</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/data-release-1"  class="" data-senna-off="true" >Data Release 1</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/data-release-1"  class="" data-senna-off="true" >Gaia DR1 overview</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr1"  class="" data-senna-off="true" >Gaia DR1 content</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr1-papers"  class="" data-senna-off="true" >Gaia DR1 papers</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://gea.esac.esa.int/archive/documentation/GDR1/index.html"  class="" data-senna-off="true" >Gaia DR1 documentation</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr1-known-issues"  class="" data-senna-off="true" >Gaia DR1 known issues</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/transmissionwithoriginal"  class="" data-senna-off="true" >Pre-launch passbands</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaia-dr1-auxiliary-data"  class="" data-senna-off="true" >Gaia DR1  auxiliary data</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/release"  class="" data-senna-off="true" >Data Release Schedule</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/follow-up"  class="" data-senna-off="true" >Gaia Alerts</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="http://gsaweb.ast.cam.ac.uk/alerts/home" target="_blank" class="" data-senna-off="true" >Gaia Photometric Science Alerts</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://gaiafunsso.imcce.fr/" target="_blank" class="" data-senna-off="true" >Gaia Follow-Up Network for Solar System Objects</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/auxiliary-data"  class="" data-senna-off="true" >Gaia Auxiliary Data</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr3-auxiliary-data"  class="" data-senna-off="true" >Gaia (E)DR3  auxiliary data</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr2-auxiliary-data"  class="" data-senna-off="true" >Gaia DR2 auxiliary data</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dr1-auxiliary-data"  class="" data-senna-off="true" >Gaia DR1 auxiliary data</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/general-auxiliary-data"  class="" data-senna-off="true" >General auxiliary data</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/tools"  class="" data-senna-off="true" >Gaia Tools</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaia-bhthree"  class="" data-senna-off="true" >Gaia BH3 tools</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaia-dr3-software-tools"  class="" data-senna-off="true" >Gaia DR3 software tools</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/community-tools"  class="" data-senna-off="true" >Gaia Community Tools</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://gaia.esac.esa.int/gost/"  class="" data-senna-off="true" >Gaia Observation Forecast Tool</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaia-sky"  class="" data-senna-off="true" >Gaia Sky</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaia-gosa-service"  class="" data-senna-off="true" >Gaia-GOSA service</a>
+        </li>
+                </ul>
+        </li>
+                            </ul>
+                    </li>
+                    <li>
+                        <a href="https://www.cosmos.esa.int/web/gaia/the-mission"  data-senna-off="true" class="">Mission</a>
+                            <ul>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/mission-numbers"  class="" data-senna-off="true" >Mission status</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/science"  class="" data-senna-off="true" >Science</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/science-objectives"  class="" data-senna-off="true" >Science Objectives</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/science-performance"  class="" data-senna-off="true" >Science Performance</a>
+                <ul>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/transmissionwithoriginal"  class="" data-senna-off="true" >Transmission Profiles of all Instruments</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/resolution"  class="" data-senna-off="true" >Dispersion of the Photometric Instrument</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/table-2-with-ascii"  class="" data-senna-off="true" >Sky Variations</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/science-topics"  class="" data-senna-off="true" >Science Topics - Information Sheets</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/spacecraft-instruments"  class="" data-senna-off="true" >Spacecraft &amp; Instruments</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/instruments"  class="" data-senna-off="true" >Instruments</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/astrometric-instrument"  class="" data-senna-off="true" >Astrometric Instrument</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/photometric-instrument"  class="" data-senna-off="true" >Photometric Instrument</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/radial-velocity-spectrometer"  class="" data-senna-off="true" >Spectroscopic Instrument</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/payload-module"  class="" data-senna-off="true" >Payload Module</a>
+                <ul>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/focal-plane"  class="" data-senna-off="true" >Focal Plane</a>
+        </li>
+                </ul>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/launch"  class="" data-senna-off="true" >Launch</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/launch-sequence"  class="" data-senna-off="true" >Launch sequence</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaia-s-4th-launch-anniversary"  class="" data-senna-off="true" >Gaia&#39;s 4th launch anniversary</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaia-s-launch-anniversary-10-years-in-space"  class="" data-senna-off="true" >Gaia&#39;s launch anniversary - 10 years in space</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/operations"  class="" data-senna-off="true" >Operations</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/mission-operations-esoc"  class="" data-senna-off="true" >Mission Operations (ESOC)</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/science-operations-esac"  class="" data-senna-off="true" >Science Operations (ESAC)</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/scanning-law"  class="" data-senna-off="true" >Scanning Law</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/l2"  class="" data-senna-off="true" >Lagrange Point L2</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/end-of-observations"  class="" data-senna-off="true" >Gaia end of observations</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/technology-tests"  class="" data-senna-off="true" >Technology tests</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/observe-gaia"  class="" data-senna-off="true" >Observe Gaia from the ground</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/ground-based-observations-of-gaia-spacecraft-2025"  class="" data-senna-off="true" >Gaia spacecraft observations 2025</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/spacecraft-passivation"  class="" data-senna-off="true" >Spacecraft passivation</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/data-processing"  class="" data-senna-off="true" >Data Processing</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/mission-extension"  class="" data-senna-off="true" >Mission Extension</a>
+        </li>
+                            </ul>
+                    </li>
+                    <li>
+                        <a href="https://www.cosmos.esa.int/web/gaia/who_is_who"  data-senna-off="true" class="">People &amp; Institutes</a>
+                            <ul>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dpac"  class="" data-senna-off="true" >Data Processing and Analysis Consortium</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaia-dpac-executive"  class="" data-senna-off="true" >Gaia DPAC Executive</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/project-office"  class="" data-senna-off="true" >Project Office</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/coordination-units"  class="" data-senna-off="true" >Coordination Units</a>
+                <ul>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dpac/system-architecture"  class="" data-senna-off="true" >System architecture</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dpac/data-simulations"  class="" data-senna-off="true" >Data simulations</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dpac/core-processing"  class="" data-senna-off="true" >Core processing</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dpac/object-processing"  class="" data-senna-off="true" >Object processing</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dpac/photometric-processing"  class="" data-senna-off="true" >Photometric processing</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dpac/spectroscopic-reduction"  class="" data-senna-off="true" >Spectroscopic reduction</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dpac/variability-processing"  class="" data-senna-off="true" >Variability processing</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dpac/astrophysical-parameters"  class="" data-senna-off="true" >Astrophysical parameters</a>
+        </li>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dpac/catalogue-access"  class="" data-senna-off="true" >Catalogue access</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/data-processing-centres"  class="" data-senna-off="true" >Data Processing Centres</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dpac/institutes"  class="" data-senna-off="true" >List of Institutes involved in DPAC</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dpac/newsletter"  class="" data-senna-off="true" >DPAC Newsletter</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dpac-coc"  class="" data-senna-off="true" >DPAC Code of Conduct</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaia-people"  class="" data-senna-off="true" >Gaia People</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaia-science-team"  class="" data-senna-off="true" >Gaia Science Team</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/esa-team"  class="" data-senna-off="true" >ESA teams</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/industry-involvement"  class="" data-senna-off="true" >Industry involvement</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/vacancies1"  class="" data-senna-off="true" >Vacancies</a>
+        </li>
+                            </ul>
+                    </li>
+                    <li>
+                        <a href="https://www.cosmos.esa.int/web/gaia/news-calendars"  data-senna-off="true" class="">News &amp; stories</a>
+                            <ul>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/news"  class="" data-senna-off="true" >News</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/news-2026"  class="" data-senna-off="true" >News 2026</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/news-2025"  class="" data-senna-off="true" >News 2025</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/news-2023"  class="" data-senna-off="true" >News 2023</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/news-2022"  class="" data-senna-off="true" >News 2022</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/news-2021"  class="" data-senna-off="true" >News 2021</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/news-2020"  class="" data-senna-off="true" >News 2020</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/news-2019"  class="" data-senna-off="true" >News 2019</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/news-2018"  class="" data-senna-off="true" >News 2018</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/news-2017"  class="" data-senna-off="true" >News 2017</a>
+                <ul>
+
+
+        <li class="level-2 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/news_20170710"  class="" data-senna-off="true" >20170710 Gaia wishes New Horizons success (20170710)</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/news-2016"  class="" data-senna-off="true" >News 2016</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/news-2015"  class="" data-senna-off="true" >News 2015</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/news-2014"  class="" data-senna-off="true" >News 2014</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/news-2013"  class="" data-senna-off="true" >News 2013</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/news-archive"  class="" data-senna-off="true" >News archive</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/stories"  class="" data-senna-off="true" >Stories</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/image-of-the-week"  class="" data-senna-off="true" >Image of the week</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="http://sci.esa.int/gaia/"  class="" data-senna-off="true" >Gaia on ESA Science &amp; Technology</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.esa.int/Science_Exploration/Space_Science/Gaia"  class="" data-senna-off="true" >Gaia on ESA.int</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="http://blogs.esa.int/gaia/" target="_blank" class="" data-senna-off="true" >ESA Gaia blog</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/calendars"  class="" data-senna-off="true" >Calendar / Conferences</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/bulletin"  class="" data-senna-off="true" >Gaia Bulletin</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://esacontact.esa.int/Gaia-bulletin-subscribe/"  class="" data-senna-off="true" >Subscribe</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/bulletin-archive"  class="" data-senna-off="true" >Gaia Bulletin Archive</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/newsletter"  class="" data-senna-off="true" >Gaia Newsletter (discontinued)</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/newsletter/contents"  class="" data-senna-off="true" >Gaia Newsletter Archive</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/media"  class="" data-senna-off="true" >Gaia in the Media</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/vacancies"  class="" data-senna-off="true" >Vacancies</a>
+        </li>
+                            </ul>
+                    </li>
+                    <li>
+                        <a href="https://www.cosmos.esa.int/web/gaia/science-results"  data-senna-off="true" class="">Science Results</a>
+                            <ul>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/peer-reviewed-journals"  class="" data-senna-off="true" >Gaia Publications in Peer-Reviewed Journals</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia-users/credits"  class="" data-senna-off="true" >Publishing guidelines</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/communicating-your-results"  class="" data-senna-off="true" >Communicating your results</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/science-impact"  class="" data-senna-off="true" >Gaia&#39;s impact on science</a>
+                <ul>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/highlights-of-gaia-dr3"  class="" data-senna-off="true" >Highlights of Gaia DR3</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/highlights-of-gaia-edr3"  class="" data-senna-off="true" >Highlights of Gaia EDR3</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/highlights-of-gaia-dr2"  class="" data-senna-off="true" >Highlights of Gaia DR2</a>
+        </li>
+
+
+        <li class="level-1 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/highlights-of-gaia-dr1"  class="" data-senna-off="true" >Highlights of Gaia DR1</a>
+        </li>
+                </ul>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/milky-way"  class="" data-senna-off="true" >Milky Way</a>
+        </li>
+                            </ul>
+                    </li>
+                    <li>
+                        <a href="https://www.cosmos.esa.int/web/gaia/outreach"  data-senna-off="true" class="">Resources</a>
+                            <ul>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/media-gallery/images"  class="" data-senna-off="true" >Images</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/media-gallery/videos"  class="" data-senna-off="true" >Videos</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/brochures"  class="" data-senna-off="true" >Brochures</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/education-materials"  class="" data-senna-off="true" >Education Materials</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/public-dpac-documents"  class="" data-senna-off="true" >Gaia Public Documents</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/presentations"  class="" data-senna-off="true" >Presentations</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaia-app"  class="" data-senna-off="true" >Gaia Applications</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/dpac-outreach"  class="" data-senna-off="true" >DPAC Outreach</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/posters-flyers"  class="" data-senna-off="true" >Posters &amp; Flyers</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/selected-papers-articles-reports"  class="" data-senna-off="true" >Selected Reports and Conference Proceedings</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/phd-theses"  class="" data-senna-off="true" >Phd Theses</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/links"  class="" data-senna-off="true" >Links</a>
+        </li>
+                            </ul>
+                    </li>
+                    <li>
+                        <a href="https://www.cosmos.esa.int/web/gaia/questions"  data-senna-off="true" class="">Questions</a>
+                            <ul>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/gaia-helpdesk"  class="" data-senna-off="true" >Gaia Helpdesk</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia-users/archive"  class="" data-senna-off="true" >Archive Help</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/web/gaia/faqs"  class="" data-senna-off="true" >FAQs on Gaia mission and data</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://tools.cosmos.esa.int/privacy/index.php"  class="" data-senna-off="true" >Privacy Settings</a>
+        </li>
+
+
+        <li class="level-0 ">
+        <a  href="https://www.cosmos.esa.int/documents/29201/0/Gaia+COOKIES+NOTICE_Version1.pdf/9ede2471-24f7-5a2c-4e71-f196ae46c142?t=1729681975975"  class="" data-senna-off="true" >Cookie notice</a>
+        </li>
+                            </ul>
+                    </li>
+
+            </ul>
+        </nav>
+<section id="motd" class="cosmos-development">
+
+    
+
+</section></section>
+
+	<section id="content" class="js-scroll-content">
+		<h2 class="hide-accessible" role="heading" aria-level="1">Gaia Data Release 3 overview - Gaia</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cosmos1007030100" id="main-content" role="main">
+
+	<div class="portlet-layout">
+
+		<!-- First row 100% -->
+		<div class="row">
+			<div class="portlet-column portlet-column-only col-md-12" id="column-1">
+				<div class="portlet-dropzone portlet-column-content portlet-column-content-only" id="layout-column_column-1">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+	<div class="portlet-boundary portlet-boundary_com_liferay_journal_content_web_portlet_JournalContentPortlet_  portlet-static portlet-static-end portlet-decorate portlet-journal-content " id="p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_TgheuvKaTaz5_">
+		<span id="p_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_TgheuvKaTaz5"></span>
+
+
+
+
+	
+
+	
+		
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+		
+<section class="portlet" id="portlet_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_TgheuvKaTaz5">
+
+
+	<div class="portlet-content">
+
+		<div class="autofit-float autofit-row portlet-header">
+
+			<div class="autofit-col autofit-col-end">
+				<div class="autofit-section">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="visible-interaction">
+	
+		
+
+		
+
+		
+
+		
+	
+</div>				</div>
+			</div>
+		</div>
+
+		
+			<div class=" portlet-content-container">
+				
+
+
+	<div class="portlet-body">
+
+
+
+	
+		
+			
+				
+					
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+				
+
+				
+					
+						
+
+
+	
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+		
+			
+			
+				
+					
+					
+					
+
+						
+
+						<div class="" data-fragments-editor-item-id="10108-1788095" data-fragments-editor-item-type="fragments-editor-mapped-item" >
+							
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+	
+		<div class="journal-content-article " data-analytics-asset-id="1788093" data-analytics-asset-title="Gaia Data Release 3 - banner" data-analytics-asset-type="web-content">
+			
+
+			
+      <p>
+    <style type="text/css">#DR3background { background-image:url(https://www.cosmos.esa.int/documents/29201/5432054/GIFSkyMaps_shortened_large_rectangular.gif/b295db65-cd7a-2cf4-1ae0-c98c329976ec?t=1686220920176); background-size: cover; background-repeat: no-repeat; background-position: 50% 50%; min-height: 240px; }</style>
+  </p>
+  <div id="DR3background">
+  <p class="text-center">&nbsp;</p>
+  <h1 style="padding: 3%; " class="text-center"><a href="/web/gaia" target="_self"><picture data-fileentryid="5064822"><source media="(max-width:128px)" srcset="/o/adaptive-media/image/5064822/Thumbnail-128x128/Logo_Gaia.png?t=1611916662960" /><source media="(max-width:500px) and (min-width:128px)" srcset="/o/adaptive-media/image/5064822/thumbnail-500x500/Logo_Gaia.png?t=1611916662960, /o/adaptive-media/image/5064822/Preview-1000x0/Logo_Gaia.png?t=1611916662960 2x" /><source media="(max-width:1000px) and (min-width:500px)" srcset="/o/adaptive-media/image/5064822/Preview-1000x0/Logo_Gaia.png?t=1611916662960" /><img alt="" src="/documents/29201/0/Gaia_logo.png/62960d22-cdd9-02a2-c9d0-1bda19ab67cf?t=1607347628590" style="width: 80px; " class="float-left" /></picture></a><strong><a href="/web/gaia/data-release-3"><span style="font-size: 20px; color: rgb(255, 255, 255); background-color: #c0392b; ">&nbsp; Gaia Data Release 3 &nbsp; </span></a></strong><a href="https://archives.esac.esa.int/gaia/" target="_blank"><picture data-fileentryid="1094220"><source media="(max-width:128px)" srcset="/o/adaptive-media/image/1094220/Thumbnail-128x128/Logo_Gaia_Archive.png?t=1611916612804" /><source media="(max-width:500px) and (min-width:128px)" srcset="/o/adaptive-media/image/1094220/thumbnail-500x500/Logo_Gaia_Archive.png?t=1611916612804" /><source media="(max-width:756px) and (min-width:500px)" srcset="/o/adaptive-media/image/1094220/Preview-1000x0/Logo_Gaia_Archive.png?t=1611916612804" /><img alt="" height="59" src="/documents/29201/29222/Gaia+Archive+logo.png/167275a5-9577-4d20-b0e0-a97625a73e0b?t=1469109633000" width="60" class="float-right" /></picture></a></h1>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p class="text-center"><strong><a href="/web/gaia/data-release-3"><span style="font-size: 18px; color: rgb(255, 255, 255); background-color: #c0392b; ">&nbsp; 13 June 2022 &nbsp; </span></a></strong></p>
+  <p class="text-center">&nbsp;</p>
+  <p class="text-right"><span style="color: #ffffff; ">ESA/Gaia/DPAC</span></p>
+</div><div class="sanitized-content d-none"><div class="alert alert-primary my-3" role="alert">Sanitized for DXP 7.3<ul class="updated-list"><li class="d-none"><span></span></li><li><span>Removed a total of (4) style text-align:center;</span></li><li><span>Removed a total of (1) style text-align:right;</span></li><li><span>Removed a total of (1) style float:left;</span></li><li><span>Removed a total of (1) style float:right;</span></li></ul></div></div>
+
+		</div>
+
+		
+
+	
+
+
+
+
+							
+						</div>
+					
+				
+			
+		
+	
+
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+
+	
+	
+					
+				
+			
+		
+	
+	
+
+
+	</div>
+
+			</div>
+		
+	</div>
+</section>
+	
+
+		
+		
+
+
+
+
+
+
+
+	</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+	<div class="portlet-boundary portlet-boundary_com_liferay_journal_content_web_portlet_JournalContentPortlet_  portlet-static portlet-static-end portlet-decorate portlet-journal-content " id="p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_3nGEJvOVuQ43_">
+		<span id="p_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_3nGEJvOVuQ43"></span>
+
+
+
+
+	
+
+	
+		
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+		
+<section class="portlet" id="portlet_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_3nGEJvOVuQ43">
+
+
+	<div class="portlet-content">
+
+		<div class="autofit-float autofit-row portlet-header">
+
+			<div class="autofit-col autofit-col-end">
+				<div class="autofit-section">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="visible-interaction">
+	
+		
+
+		
+
+		
+
+		
+	
+</div>				</div>
+			</div>
+		</div>
+
+		
+			<div class=" portlet-content-container">
+				
+
+
+	<div class="portlet-body">
+
+
+
+	
+		
+			
+				
+					
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+				
+
+				
+					
+						
+
+
+	
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+		
+			
+			
+				
+					
+					
+					
+
+						
+
+						<div class="" data-fragments-editor-item-id="10108-5148390" data-fragments-editor-item-type="fragments-editor-mapped-item" >
+							
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+	
+		<div class="journal-content-article " data-analytics-asset-id="5148388" data-analytics-asset-title="Gaia DR3 overview page contents" data-analytics-asset-type="web-content">
+			
+
+			
+      <p><br>
+   &nbsp;</p>
+  <table width="100%" class="mx-auto">
+  <tbody>
+    <tr>
+      <td style="word-wrap: break-word; " width="24%" class="text-center align-top">
+        <h2><a href="/web/gaia/dr3">Gaia DR3 contents</a></h2>
+        <p>Information on Gaia Data Release 3 contents, completeness and limitations.</p>
+      </td>
+      <td width="1%">&nbsp;</td>
+      <td style="word-wrap: break-word; " width="24%" class="text-center align-top">
+        <h2><a href="/web/gaia/dr3-papers">Gaia DR3 papers</a></h2>
+        <p>The papers describing the data processing and verifying the science performance of Gaia Data Release 3 are published and an overview is available <a href="/web/gaia/dr3-papers">here</a>.</p>
+      </td>
+      <td width="1%">&nbsp;</td>
+      <td style="word-wrap: break-word; " width="24%" class="text-center align-top">
+        <h2><a href="/web/gaia-users/archive">Gaia DR3 documentation</a></h2>
+        <p>The data release documentation for Gaia Data Release 3, describing the processing of the data from raw to Gaia DR3 is available from both <a href="https://gea.esac.esa.int/archive/documentation/GDR3/index.html">webpages</a> and <a href="/web/gaia-users/archive/gdr3-documentation-pdf">a downloadable PDF-file</a>.</p>
+      </td>
+      <td style="word-wrap: break-word; " width="1%" class="text-center align-top">&nbsp;</td>
+      <td style="word-wrap: break-word; " width="24%" class="text-center align-top">
+        <h2><a href="https://archives.esac.esa.int/gaia" target="_blank">Gaia DR3 data</a></h2>
+        <p>Gaia Data Release 3 data is available from the <a href="http://archives.esac.esa.int/gaia">Gaia Archive</a> and <a href="https://www.cosmos.esa.int/web/gaia/data-access#PartnerDataCentres">its partner data centres</a></p>
+      </td>
+    </tr>
+    <tr height="5">
+    </tr>
+    <tr>
+      <td style="word-wrap: break-word; " width="24%" class="text-center align-top">
+        <h2><a href="https://gea.esac.esa.int/archive/documentation/GDR3/Gaia_archive/chap_datamodel/">Gaia DR3 data model</a></h2>
+        <p>The Gaia DR3 data model explains in further details the tables and columns providing the Gaia data.</p>
+      </td>
+      <td width="1%">&nbsp;</td>
+      <td style="word-wrap: break-word; " width="24%" class="text-center align-top">
+        <h2><a href="/web/gaia/dr3-known-issues">Gaia DR3 Known issues</a></h2>
+        <p>Find here the issues found with Gaia DR3 data after publication. If you find an issue with the data please contact the <a href="/web/gaia/gaia-helpdesk">Gaia Helpdesk</a>.</p>
+      </td>
+      <td width="1%">&nbsp;</td>
+      <td style="word-wrap: break-word; " width="24%" class="text-center align-top">
+        <h2><a href="/web/gaia/dr3-auxiliary-data">Gaia DR3 Auxiliary data</a></h2>
+        <p>Passbands, extinction law, ... with additions on the release day for the G<sub>RVS </sub>passband, exoplanet list, solar analogue spectrum from SSOs and more.</p>
+      </td>
+      <td style="word-wrap: break-word; " width="1%" class="text-center align-top">&nbsp;</td>
+      <td style="word-wrap: break-word; " width="24%" class="text-center align-top">
+        <h2><a href="/web/gaia/dr3-previews">Gaia DR3 Previews</a></h2>
+        <p>Explore some previews of Gaia Data Release 3.</p>
+      </td>
+    </tr>
+    <tr height="5">
+    </tr>
+    <tr>
+      <td style="word-wrap: break-word; " width="24%" class="text-center align-top">
+        <h2><a href="https://astroquery.readthedocs.io/en/latest/gaia/gaia.html">Python access</a></h2>
+        <p>Gaia data can be accessed using Python. Learn more about the astroquery package for Gaia <a href="https://astroquery.readthedocs.io/en/latest/gaia/gaia.html">here</a>.</p>
+      </td>
+      <td width="1%">&nbsp;</td>
+      <td style="word-wrap: break-word; " width="24%" class="text-center align-top">
+        <h2><a href="/web/gaia-users/archive" target="_blank">Tutorials and Help</a></h2>
+        <p>Help is available to guide you through the process of getting the data you need. Extensive information on writing <a href="https://www.cosmos.esa.int/web/gaia-users/archive/writing-queries" target="_blank">ADQL Queries</a> is provided as well to bring the code to your data.</p>
+      </td>
+      <td width="1%">&nbsp;</td>
+      <td style="word-wrap: break-word; " width="24%" class="text-center align-top">
+        <h2><a href="/web/gaia-users/credits" target="_blank">Gaia Data Credits</a></h2>
+        <p>When using Gaia DR3 data, please acknowledge the work of the people involved and provide credits and necessary citations. Each release comes with its <a href="/web/gaia-users/credits">own credit lines and DOI</a>.</p>
+      </td>
+      <td style="word-wrap: break-word; " width="1%" class="text-center align-top">&nbsp;</td>
+      <td style="word-wrap: break-word; " width="24%" class="text-center align-top">
+        <h2><a href="/web/gaia/dr3-software-tools">Gaia DR3 software tools</a></h2>
+        <p>The <strong><a href="/web/gaia/iow_20220519">GaiaXPy tool</a></strong><span style="font-size: 14px; "><strong><a href="/web/gaia/iow_20220519"> </a></strong></span>has been releaed now. More software code accompanying certain data products is published <a href="/web/gaia/dr3-software-tools">here</a>.</p>
+      </td>
+    </tr>
+    <tr height="5">
+    </tr>
+    <tr>
+      <td style="word-wrap: break-word; " width="24%" class="text-center align-top">
+        <h2><a href="http://esa.int/gaia/" target="_blank">Public outreach Material</a></h2>
+        <p>An overview of news and stories on the Gaia Mission and Gaia science are given here. The press release by ESA on Gaia DR3 can be found here as well.</p>
+      </td>
+      <td width="1%">&nbsp;</td>
+      <td style="word-wrap: break-word; " width="24%" class="text-center align-top">
+        <h2><a href="/web/gaia/dr3-stories">Gaia DR3 stories</a></h2>
+        <p>A selection of stories on the processing towards Gaia Data Release 3 and the science potential of the data is published <a href="/web/gaia/dr3-stories">here</a>.</p>
+      </td>
+      <td width="1%">&nbsp;</td>
+      <td style="word-wrap: break-word; " width="24%" class="text-center align-top">
+        <h2><a href="/web/gaia/dr3-events">Gaia DR3 data release events</a></h2>
+        <p>Overview of the Gaia DR3 release events can be found <a href="/web/gaia/dr3-events">here</a>. Events were planned in many countries in many different languages.</p>
+      </td>
+      <td style="word-wrap: break-word; " width="1%" class="text-center align-top">&nbsp;</td>
+      <td style="word-wrap: break-word; " width="24%" class="text-center align-top">
+        <h2><a href="/web/gaia/gaia-helpdesk" target="_self">Questions</a></h2>
+        <p>Read our <a href="/web/gaia-users/archive/faq">FAQ</a> or contact the <a href="/web/gaia/gaia-helpdesk">Gaia Helpdesk.</a></p>
+      </td>
+    </tr>
+    <tr height="5">
+    </tr>
+  </tbody>
+</table><div class="sanitized-content d-none"><div class="alert alert-primary my-3" role="alert">Sanitized for DXP 7.3<ul class="updated-list"><li class="d-none"><span></span></li><li><span>Removed a total of (20) style text-align:center;</span></li><li><span>Removed a total of (20) align=top;</span></li><li><span>Removed a total of (1) align=center.</span></li><li><span>Removed a total of (1) border attribute.</span></li><li><span>Removed a total of (1) cellpadding attribute.</span></li><li><span>Removed a total of (1) cellspacing attribute.</span></li></ul></div></div>
+
+		</div>
+
+		
+
+	
+
+
+
+
+							
+						</div>
+					
+				
+			
+		
+	
+
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+
+	
+	
+					
+				
+			
+		
+	
+	
+
+
+	</div>
+
+			</div>
+		
+	</div>
+</section>
+	
+
+		
+		
+
+
+
+
+
+
+
+	</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+	<div class="portlet-boundary portlet-boundary_com_liferay_journal_content_web_portlet_JournalContentPortlet_  portlet-static portlet-static-end portlet-decorate portlet-journal-content " id="p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_bx362u5ku04A_">
+		<span id="p_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_bx362u5ku04A"></span>
+
+
+
+
+	
+
+	
+		
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+		
+<section class="portlet" id="portlet_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_bx362u5ku04A">
+
+
+	<div class="portlet-content">
+
+		<div class="autofit-float autofit-row portlet-header">
+
+			<div class="autofit-col autofit-col-end">
+				<div class="autofit-section">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="visible-interaction">
+	
+		
+
+		
+
+		
+
+		
+	
+</div>				</div>
+			</div>
+		</div>
+
+		
+			<div class=" portlet-content-container">
+				
+
+
+	<div class="portlet-body">
+
+
+
+	
+		
+			
+				
+					
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+				
+
+				
+					
+						
+
+
+	
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+		
+			
+			
+				
+					
+					
+					
+
+						
+
+						<div class="" data-fragments-editor-item-id="10108-4885324" data-fragments-editor-item-type="fragments-editor-mapped-item" >
+							
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+	
+		<div class="journal-content-article " data-analytics-asset-id="4885322" data-analytics-asset-title="Both logos (Gaia + DPAC)" data-analytics-asset-type="web-content">
+			
+
+			
+    <div><a href="/documents/29201/29222/dpac_logo.png/a1f85bef-bdda-432d-937b-5fd981894700?t=1372231714000"><picture data-fileentryid="29301"><source media="(max-width:128px)" srcset="/o/adaptive-media/image/29301/Thumbnail-128x128/Logo_DPAC.png?t=1611916557197" /><source media="(max-width:151px) and (min-width:128px)" srcset="/o/adaptive-media/image/29301/Preview-1000x0/Logo_DPAC.png?t=1611916557197" /><source media="(max-width:151px) and (min-width:151px)" srcset="/o/adaptive-media/image/29301/thumbnail-500x500/Logo_DPAC.png?t=1611916557197" /><img alt="" src="/documents/29201/29222/dpac_logo.png/a1f85bef-bdda-432d-937b-5fd981894700?t=1372231714000" style="width: 120px; height: 51px; margin-top: 10px; margin-bottom: 0px; " class="float-right" /></picture></a>​​​​​​​<a href="/documents/29201/0/Gaia_logo.png/62960d22-cdd9-02a2-c9d0-1bda19ab67cf?t=1607347628590"><picture data-fileentryid="5064822"><source media="(max-width:128px)" srcset="/o/adaptive-media/image/5064822/Thumbnail-128x128/Logo_Gaia.png?t=1611916662960" /><source media="(max-width:500px) and (min-width:128px)" srcset="/o/adaptive-media/image/5064822/thumbnail-500x500/Logo_Gaia.png?t=1611916662960, /o/adaptive-media/image/5064822/Preview-1000x0/Logo_Gaia.png?t=1611916662960 2x" /><source media="(max-width:1000px) and (min-width:500px)" srcset="/o/adaptive-media/image/5064822/Preview-1000x0/Logo_Gaia.png?t=1611916662960" /><img src="/documents/29201/0/Gaia_logo.png/62960d22-cdd9-02a2-c9d0-1bda19ab67cf?t=1607347628590" style="height: 70px; width: 70px; " /></picture></a>​​​​​​​</div><div class="sanitized-content d-none"><div class="alert alert-primary my-3" role="alert">Sanitized for DXP 7.3<ul class="updated-list"><li class="d-none"><span></span></li><li><span>Removed a total of (1) style float:right;</span></li></ul></div></div>
+
+		</div>
+
+		
+
+	
+
+
+
+
+							
+						</div>
+					
+				
+			
+		
+	
+
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+
+	
+	
+					
+				
+			
+		
+	
+	
+
+
+	</div>
+
+			</div>
+		
+	</div>
+</section>
+	
+
+		
+		
+
+
+
+
+
+
+
+	</div>
+
+
+
+
+
+
+</div>
+			</div>
+		</div>
+
+		<!-- Second row with vertical split 70% 30% -->
+		<div class="row">
+			<div class="portlet-column portlet-column-first col-md-70perc" id="column-2">
+				<div class="empty portlet-dropzone portlet-column-content portlet-column-content-first" id="layout-column_column-2"></div>
+			</div>
+			<div class="portlet-column portlet-column-last col-md-30perc" id="column-3">
+				<div class="empty portlet-dropzone portlet-column-content portlet-column-content-last" id="layout-column_column-3"></div>
+			</div>
+		</div>
+
+		<!-- Third row 100% -->
+		<div class="row">
+			<div class="portlet-column portlet-column-only col-md-12" id="column-4">
+				<div class="empty portlet-dropzone portlet-column-content portlet-column-content-only" id="layout-column_column-4"></div>
+			</div>
+		</div>
+
+	</div>
+
+</div>
+
+
+<form action="#" aria-hidden="true" class="hide" id="hrefFm" method="post" name="hrefFm"><span></span><button hidden type="submit">Hidden</button></form>
+
+	
+
+
+
+	</section>
+
+<footer id="footer-cosmos" class="cosmos-development" role="contentinfo">
+    <section id="footer">
+                <div class="container-fluid">
+
+            <div class="row">
+
+
+
+
+
+            <div class="col col-xl-5ths col-lg-5ths col-md-4 col-sm-6 col-xs-12">
+                <div class="footer-column">
+                    <h4 class="text-corp-red">SCI Directorate</h4>
+                    <ul class="nav nav-stacked">
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/science-advisory-structure" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">Science Advisory Structure
+                        </a>
+                    </li>
+
+
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/science-announcement-of-opportunities" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">Announcements and Calls
+                        </a>
+                    </li>
+
+
+
+
+
+
+                    <li class="nav-item">
+                        <a href="http://www.esa.int/About_Us/Careers_at_ESA" target="_blank">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">Job Vacancies
+<svg class="lexicon-icon lexicon-icon-shortcut" role="presentation" viewBox="0 0 512 512" style="height: 0.7em;" ><use xlink:href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/clay/icons.svg#shortcut" /></svg>                        </a>
+                    </li>
+
+
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/guest/contact-details" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">Contact our Directorate
+                        </a>
+                    </li>
+
+
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/guest/about-sci" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">About SCI
+                        </a>
+                    </li>
+
+
+
+
+                            </ul>
+                        </div>
+                    </div>
+
+            <div class="col col-xl-5ths col-lg-5ths col-md-4 col-sm-6 col-xs-12">
+                <div class="footer-column">
+                    <h4 class="text-corp-green">Science Resources</h4>
+                    <ul class="nav nav-stacked">
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/esdc" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">Science Archives
+                        </a>
+                    </li>
+
+
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/guest/document-portal" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">Document Portal
+                        </a>
+                    </li>
+
+
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/guest/mission-publications" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">Mission Publications
+                        </a>
+                    </li>
+
+
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/conferences" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">Conferences & Workshops
+                        </a>
+                    </li>
+
+
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/sci-s/tech-talks" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">Tech-Talks
+                        </a>
+                    </li>
+
+
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/guest/mailing-lists-overview" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">Mailing Lists
+                        </a>
+                    </li>
+
+
+
+
+                            </ul>
+                        </div>
+                    </div>
+
+            <div class="col col-xl-5ths col-lg-5ths col-md-4 col-sm-6 col-xs-12">
+                <div class="footer-column">
+                    <h4 class="text-corp-blue">Science Faculty</h4>
+                    <ul class="nav nav-stacked">
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/space-science-faculty" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">Space Science Faculty
+                        </a>
+                    </li>
+
+
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/space-science-faculty/opportunities/research-fellowships" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">Research Fellowships
+                        </a>
+                    </li>
+
+
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/space-science-faculty/events/seminars" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">Science Seminars
+                        </a>
+                    </li>
+
+
+
+
+                            </ul>
+                        </div>
+                    </div>
+
+            <div class="col col-xl-5ths col-lg-5ths col-md-4 col-sm-6 col-xs-12">
+                <div class="footer-column">
+                    <h4 class="text-corp-orange">Visiting us</h4>
+                    <ul class="nav nav-stacked">
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/eduroam" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">EDUROAM
+                        </a>
+                    </li>
+
+
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/guest/visit-estec" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">ESTEC
+                        </a>
+                    </li>
+
+
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/guest/visit-esac" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">ESAC
+                        </a>
+                    </li>
+
+
+
+
+                            </ul>
+                        </div>
+                    </div>
+
+            <div class="col col-xl-5ths col-lg-5ths col-md-4 col-sm-6 col-xs-12">
+                <div class="footer-column">
+                    <h4 class="text-corp-purple">Support</h4>
+                    <ul class="nav nav-stacked">
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/situ" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">SciOps IT Services (SITU)
+                        </a>
+                    </li>
+
+
+
+
+
+
+                    <li class="nav-item">
+                        <a href="https://support.cosmos.esa.int/situ-service-desk/servicedesk/customer/portal/1" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">SITU Service Desk
+                        </a>
+                    </li>
+
+
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/cosmos-help" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">Cosmos Portal Help & FAQ
+                        </a>
+                    </li>
+
+
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/esac-csa" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">Cross Mission Activities
+                        </a>
+                    </li>
+
+
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/esac-pa-qa" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">SciOps Product Assurance
+                        </a>
+                    </li>
+
+
+
+
+
+
+                    <li class="nav-item">
+                        <a href="/web/cosmos-help/privacy-policy" target="">
+                            <img class="esa-arrow esa-arrow-footer" src="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/ESA_Arrow.svg">Privacy Policy
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+
+
+        </div>
+
+        </div>
+
+    </section>
+    <section id="footer-cosmos-bottom" class="bg-white p-5">
+        <div class="container-fluid">
+            <div class="row">
+                <span class="footer__signature">European Space Agency</span>
+            </div>
+        </div>
+    </section>
+</footer>
+
+<div>
+    <a class="icon-monospaced icon-2x help-icon help-icon-default icon-arrow-up" id="scroll-to-top" href="#"
+       role="button"></a>
+</div>
+
+
+<div
+        aria-labelledby="myAccountModalLabel"
+        class="fade modal"
+        id="myAccountModal"
+        role="dialog"
+        tabindex="-1"
+        aria-hidden="true"
+        style="display: none;"
+>
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-title" id="myAccountModalLabel">
+                    My account
+                </div>
+                <button
+                        aria-label="Close"
+                        title="Close"
+                        class="close"
+                        data-dismiss="modal"
+                        role="button"
+                        type="button"
+                >
+                    <svg
+                            class="lexicon-icon lexicon-icon-times"
+                            focusable="false"
+                            role="presentation"
+                    >
+                        <use href="https://www.cosmos.esa.int/o/esa-cosmos-theme/images/assets/icons.svg#times"></use>
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-body">
+                <h4><code>placeholder <strong>PeopleEditorPersonalDetails</strong> portlet</code></h4>
+            </div>
+            <div class="modal-footer">
+                <div class="modal-item-last">
+                    <div class="btn-group">
+                        <div class="btn-group-item">
+                            <button
+                                    class="btn btn-secondary"
+                                    data-dismiss="modal"
+                                    type="button"
+                            >
+                                Close
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+
+<div id="cookie_loc" class="hidden-print" style="display: none;" >
+    <div class="cc-cookies">ESA uses cookies to track visits to our website only, no personal information is collected.
+        By continuing to use the site you are agreeing to our use of cookies.
+        <br />
+        <a href="#" class="cc-cookie-accept">OK</a>
+        <br />
+        <a href="/cookie-policy" title="Our cookie policy" class="text-white">Find out more about our cookie policy.</a>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+	
+
+
+
+
+
+	
+
+
+
+	
+
+
+
+
+
+
+
+
+
+	
+
+	
+
+
+
+
+
+	
+
+
+
+	
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+// <![CDATA[
+
+	
+		
+
+			
+
+			
+		
+	
+
+// ]]>
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+	// <![CDATA[
+
+		
+
+		Liferay.currentURL = '\x2fweb\x2fgaia\x2fdata-release-3';
+		Liferay.currentURLEncoded = '\x252Fweb\x252Fgaia\x252Fdata-release-3';
+
+	// ]]>
+</script>
+
+
+
+	
+
+	
+
+	<script type="text/javascript">
+		// <![CDATA[
+			
+				
+
+				
+
+				
+			
+		// ]]>
+	</script>
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+	
+
+		
+
+		
+	
+
+
+<script type="text/javascript">
+// <![CDATA[
+(function() {var $ = AUI.$;var _ = AUI._;
+	var onVote = function (event) {
+		if (window.Analytics) {
+			Analytics.send('VOTE', 'Ratings', {
+				className: event.className,
+				classPK: event.classPK,
+				ratingType: event.ratingType,
+				score: event.score,
+			});
+		}
+	};
+
+	var onDestroyPortlet = function () {
+		Liferay.detach('ratings:vote', onVote);
+		Liferay.detach('destroyPortlet', onDestroyPortlet);
+	};
+
+	Liferay.on('ratings:vote', onVote);
+	Liferay.on('destroyPortlet', onDestroyPortlet);
+})();(function() {var $ = AUI.$;var _ = AUI._;
+	var onShare = function (data) {
+		if (window.Analytics) {
+			Analytics.send('shared', 'SocialBookmarks', {
+				className: data.className,
+				classPK: data.classPK,
+				type: data.type,
+				url: data.url,
+			});
+		}
+	};
+
+	var onDestroyPortlet = function () {
+		Liferay.detach('socialBookmarks:share', onShare);
+		Liferay.detach('destroyPortlet', onDestroyPortlet);
+	};
+
+	Liferay.on('socialBookmarks:share', onShare);
+	Liferay.on('destroyPortlet', onDestroyPortlet);
+})();(function() {var $ = AUI.$;var _ = AUI._;
+	var onDestroyPortlet = function () {
+		Liferay.detach('messagePosted', onMessagePosted);
+		Liferay.detach('destroyPortlet', onDestroyPortlet);
+	};
+
+	Liferay.on('destroyPortlet', onDestroyPortlet);
+
+	var onMessagePosted = function (event) {
+		if (window.Analytics) {
+			Analytics.send('posted', 'Comment', {
+				className: event.className,
+				classPK: event.classPK,
+				commentId: event.commentId,
+				text: event.text,
+			});
+		}
+	};
+
+	Liferay.on('messagePosted', onMessagePosted);
+})();
+	var pathnameRegexp = /\/documents\/(\d+)\/(\d+)\/(.+?)\/([^&]+)/;
+
+	function sendAnalyticsEvent(anchor) {
+		var fileEntryId =
+			anchor.dataset.analyticsFileEntryId ||
+			(anchor.parentElement &&
+				anchor.parentElement.dataset.analyticsFileEntryId);
+
+		var title =
+			anchor.dataset.analyticsFileEntryTitle ||
+			(anchor.parentElement &&
+				anchor.parentElement.dataset.analyticsFileEntryTitle);
+
+		var getParameterValue = (parameterName) => {
+			var result = null;
+
+			anchor.search
+				.substr(1)
+				.split('&')
+				.forEach((item) => {
+					var tmp = item.split('=');
+
+					if (tmp[0] === parameterName) {
+						result = decodeURIComponent(tmp[1]);
+					}
+				});
+
+			return result;
+		};
+
+		var match = pathnameRegexp.exec(anchor.pathname);
+
+		if (fileEntryId && match) {
+			Analytics.send('documentDownloaded', 'Document', {
+				groupId: match[1],
+				fileEntryId,
+				preview: !!window._com_liferay_document_library_analytics_isViewFileEntry,
+				title: title || decodeURIComponent(match[3].replace(/\+/gi, ' ')),
+				version: getParameterValue('version'),
+			});
+		}
+	}
+
+	function handleDownloadClick(event) {
+		if (window.Analytics) {
+			if (event.target.nodeName.toLowerCase() === 'a') {
+				sendAnalyticsEvent(event.target);
+			}
+			else if (
+				event.target.parentNode &&
+				event.target.parentNode.nodeName.toLowerCase() === 'a'
+			) {
+				sendAnalyticsEvent(event.target.parentNode);
+			}
+			else if (
+				event.target.querySelector('.lexicon-icon-download') ||
+				event.target.classList.contains('lexicon-icon-download') ||
+				(event.target.parentNode &&
+					(event.target.parentNode.classList.contains(
+						'lexicon-icon-download'
+					) ||
+						event.target.parentNode.dataset.action === 'download'))
+			) {
+				var selectedFiles = document.querySelectorAll(
+					'.portlet-document-library .entry-selector:checked'
+				);
+
+				selectedFiles.forEach(({value}) => {
+					var selectedFile = document.querySelector(
+						'[data-analytics-file-entry-id="' + value + '"]'
+					);
+
+					sendAnalyticsEvent(selectedFile);
+				});
+			}
+		}
+	}
+
+	Liferay.once('destroyPortlet', () => {
+		document.body.removeEventListener('click', handleDownloadClick);
+	});
+
+	Liferay.once('portletReady', () => {
+		document.body.addEventListener('click', handleDownloadClick);
+	});
+(function() {var $ = AUI.$;var _ = AUI._;
+	function showDialog(uri, title) {
+		Liferay.Util.openModal({
+			id: 'sharingDialog',
+			iframeBodyCssClass: 'sharing-dialog',
+			height: 475,
+			size: 'md',
+			title: Liferay.Util.escapeHTML(title),
+			url: uri,
+		});
+	}
+
+	var Sharing = {
+		manageCollaborators: function (classNameId, classPK) {
+			var manageCollaboratorsParameters = {
+				classNameId: classNameId,
+				classPK: classPK,
+			};
+
+			var manageCollaboratorsURL = Liferay.Util.PortletURL.createPortletURL(
+				'https://www.cosmos.esa.int/group/gaia/~/control_panel/manage?p_p_id=com_liferay_sharing_web_portlet_ManageCollaboratorsPortlet&p_p_lifecycle=0&p_p_state=pop_up&p_p_auth=pbBqKO7L',
+				manageCollaboratorsParameters
+			);
+
+			showDialog(
+				manageCollaboratorsURL.toString(),
+				'Manage Collaborators'
+			);
+		},
+
+		share: function (classNameId, classPK, title) {
+			var sharingParameters = {
+				classNameId: classNameId,
+				classPK: classPK,
+			};
+
+			var sharingURL = Liferay.Util.PortletURL.createPortletURL(
+				'https://www.cosmos.esa.int/group/gaia/~/control_panel/manage?p_p_id=com_liferay_sharing_web_portlet_SharingPortlet&p_p_lifecycle=0&p_p_state=pop_up&p_p_auth=jzPK265c',
+				sharingParameters
+			);
+
+			showDialog(sharingURL.toString(), title);
+		},
+	};
+
+	Liferay.Sharing = Sharing;
+})();
+	if (window.svg4everybody && Liferay.Data.ICONS_INLINE_SVG) {
+		svg4everybody(
+			{
+				polyfill: true,
+				validate: function (src, svg, use) {
+					return !src || !src.startsWith('#');
+				}
+			}
+		);
+	}
+
+	
+		Liferay.Portlet.register('com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_TgheuvKaTaz5');
+	
+
+	Liferay.Portlet.onLoad(
+		{
+			canEditTitle: false,
+			columnPos: 0,
+			isStatic: 'end',
+			namespacedId: 'p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_TgheuvKaTaz5_',
+			portletId: 'com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_TgheuvKaTaz5',
+			refreshURL: '\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d1788081\x26p_p_id\x3dcom_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_TgheuvKaTaz5\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dcolumn-1\x26p_p_col_pos\x3d0\x26p_p_col_count\x3d3\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fweb\x252Fgaia\x252Fdata-release-3',
+			refreshURLData: {}
+		}
+	);
+
+	
+		Liferay.Portlet.register('com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_bx362u5ku04A');
+	
+
+	Liferay.Portlet.onLoad(
+		{
+			canEditTitle: false,
+			columnPos: 2,
+			isStatic: 'end',
+			namespacedId: 'p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_bx362u5ku04A_',
+			portletId: 'com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_bx362u5ku04A',
+			refreshURL: '\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d1788081\x26p_p_id\x3dcom_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_bx362u5ku04A\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dcolumn-1\x26p_p_col_pos\x3d2\x26p_p_col_count\x3d3\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fweb\x252Fgaia\x252Fdata-release-3',
+			refreshURLData: {}
+		}
+	);
+
+	
+		Liferay.Portlet.register('com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_3nGEJvOVuQ43');
+	
+
+	Liferay.Portlet.onLoad(
+		{
+			canEditTitle: false,
+			columnPos: 1,
+			isStatic: 'end',
+			namespacedId: 'p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_3nGEJvOVuQ43_',
+			portletId: 'com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_3nGEJvOVuQ43',
+			refreshURL: '\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d1788081\x26p_p_id\x3dcom_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_3nGEJvOVuQ43\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dcolumn-1\x26p_p_col_pos\x3d1\x26p_p_col_count\x3d3\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fweb\x252Fgaia\x252Fdata-release-3',
+			refreshURLData: {}
+		}
+	);
+Liferay.Loader.require('metal-dom/src/all/dom', 'frontend-js-web/liferay/toast/commands/OpenToast.es', function(metalDomSrcAllDom, frontendJsWebLiferayToastCommandsOpenToastEs) {
+try {
+(function() {
+var dom = metalDomSrcAllDom;
+var $ = AUI.$;var _ = AUI._;
+	var focusInPortletHandler = dom.delegate(
+		document,
+		'focusin',
+		'.portlet',
+		function(event) {
+			dom.addClasses(dom.closest(event.delegateTarget, '.portlet'), 'open');
+		}
+	);
+
+	var focusOutPortletHandler = dom.delegate(
+		document,
+		'focusout',
+		'.portlet',
+		function(event) {
+			dom.removeClasses(dom.closest(event.delegateTarget, '.portlet'), 'open');
+		}
+	);
+
+})();
+(function() {
+var toastCommands = frontendJsWebLiferayToastCommandsOpenToastEs;
+var $ = AUI.$;var _ = AUI._;
+			AUI().use(
+				'liferay-session',
+				function() {
+					Liferay.Session = new Liferay.SessionBase(
+						{
+							autoExtend: true,
+							redirectOnExpire: false,
+							redirectUrl: 'https\x3a\x2f\x2fwww\x2ecosmos\x2eesa\x2eint\x2fweb\x2fguest',
+							sessionLength: 900,
+							sessionTimeoutOffset: 60,
+							warningLength: 0
+						}
+					);
+
+					
+				}
+			);
+		
+})();
+} catch (err) {
+	console.error(err);
+}
+});AUI().use('liferay-menu', 'aui-base', function(A) {(function() {var $ = AUI.$;var _ = AUI._;
+	if (A.UA.mobile) {
+		Liferay.Util.addInputCancel();
+	}
+})();(function() {var $ = AUI.$;var _ = AUI._;
+	new Liferay.Menu();
+
+	var liferayNotices = Liferay.Data.notices;
+
+	for (var i = 0; i < liferayNotices.length; i++) {
+		Liferay.Util.openToast(liferayNotices[i]);
+	}
+
+})();});
+// ]]>
+</script>
+
+
+
+
+
+
+
+
+
+<script src="https://www.cosmos.esa.int/o/esa-cosmos-theme/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=en_GB&amp;t=1781765754000" type="text/javascript"></script>
+
+
+
+
+<script type="text/javascript">
+	// <![CDATA[
+		AUI().use(
+			'aui-base',
+			function(A) {
+				var frameElement = window.frameElement;
+
+				if (frameElement && frameElement.getAttribute('id') === 'simulationDeviceIframe') {
+					A.getBody().addClass('lfr-has-simulation-panel');
+				}
+			}
+		);
+	// ]]>
+</script><script type="text/javascript">
+// <![CDATA[
+Liferay.Loader.require('frontend-js-alert-support-web@1.0.11/index', function(frontendJsAlertSupportWeb1011Index) {
+try {
+(function() {
+var AlertProvider = frontendJsAlertSupportWeb1011Index;
+AlertProvider.default()
+})();
+} catch (err) {
+	console.error(err);
+}
+});
+// ]]>
+</script><script type="text/javascript">
+// <![CDATA[
+Liferay.Loader.require('frontend-js-tabs-support-web@1.0.12/index', function(frontendJsTabsSupportWeb1012Index) {
+try {
+(function() {
+var TabsProvider = frontendJsTabsSupportWeb1012Index;
+TabsProvider.default()
+})();
+} catch (err) {
+	console.error(err);
+}
+});
+// ]]>
+</script><script type="text/javascript">
+// <![CDATA[
+Liferay.Loader.require('frontend-js-tooltip-support-web@3.0.8/index', function(frontendJsTooltipSupportWeb308Index) {
+try {
+(function() {
+var TooltipSupport = frontendJsTooltipSupportWeb308Index;
+TooltipSupport.default()
+})();
+} catch (err) {
+	console.error(err);
+}
+});
+// ]]>
+</script><script type="text/javascript">
+// <![CDATA[
+Liferay.Loader.require('frontend-js-dropdown-support-web@1.0.12/index', function(frontendJsDropdownSupportWeb1012Index) {
+try {
+(function() {
+var DropdownProvider = frontendJsDropdownSupportWeb1012Index;
+DropdownProvider.default()
+})();
+} catch (err) {
+	console.error(err);
+}
+});
+// ]]>
+</script><script type="text/javascript">
+// <![CDATA[
+Liferay.Loader.require('remote-app-support-web@1.0.9/index', function(remoteAppSupportWeb109Index) {
+try {
+(function() {
+var RemoteAppSupport = remoteAppSupportWeb109Index;
+RemoteAppSupport.default()
+})();
+} catch (err) {
+	console.error(err);
+}
+});
+// ]]>
+</script><script type="text/javascript">
+// <![CDATA[
+Liferay.Loader.require('frontend-js-collapse-support-web@1.0.16/index', function(frontendJsCollapseSupportWeb1016Index) {
+try {
+(function() {
+var CollapseProvider = frontendJsCollapseSupportWeb1016Index;
+CollapseProvider.default()
+})();
+} catch (err) {
+	console.error(err);
+}
+});
+// ]]>
+</script>
+</body>
+
+</html>
+		
+	
+

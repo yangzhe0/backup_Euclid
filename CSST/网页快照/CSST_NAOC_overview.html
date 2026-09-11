@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="robots" content="index,follow">
+<meta name="author" content="liwen@cashq.ac.cn">
+<meta name="description" content="NAOC, LAMOST, TMT, FAST, cosmological large-scale structures, the formation and evolution of galaxies and stars, high-energy astrophysics, solar magnetism and activity, lunar and deep space exploration"> 
+<meta name="keywords" content="NAOC’s main research involves cosmological large-scale structures, the formation and evolution of galaxies and stars, high-energy astrophysics, solar magnetism and activity, lunar and deep space exploration, and astronomical instrumentation."> 
+<title>China Space Station Telescope science application group----National Astronomical Observatories, Chinese Academy of Sciences</title>
+<link href="http://cdn.bootcss.com/font-awesome/4.5.0/css/font-awesome.css" rel="stylesheet" type="text/css">
+<link href="../../../../images/normalize.css" rel="stylesheet" type="text/css">
+<link href="../../../../images/style.css" rel="stylesheet" type="text/css">
+<link href="../../../../images/top.css" rel="stylesheet" type="text/css">
+<link href="../../../../images/app.css" rel="stylesheet" type="text/css">
+
+<script type="text/javascript" src="../../../../images/jquery-1.11.3.min.js"></script>
+</head>
+
+<body>
+<div class="navbar-general-wrapper" role="navigation">
+<div class="top"><div class="box">
+  <div class="tleft" style="margin-top:12px;"><a href="#"><img src="http://english.nao.cas.cn/images/nao_logo.png" alt="National Astronomical Observatories, Chinese Academy of Sciences" /></a></div>
+  <div class="tright" style="margin-top:22px;">
+           <div class="toplink"><a href="http://english.nao.cas.cn/About_Us2015/Contact_Us2015/" target="_top">Contact</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="http://english.nao.cas.cn/s_p2015/" target="_top">Site Map</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="http://www.nao.cas.cn/" target="_blank">Chinese</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="http://english.cas.cn/" target="_blank">CAS</a></div>
+           <FORM name="searchform" action="http://search.cas.cn/search" method="post" onSubmit="return search_check()" target="_top">
+		  <input type="hidden" name="channelid" value="58198" />
+		  <input type="hidden" name="headurl" value="http://english.nao.cas.cn/include_tw2015/jstmb2015/search_head.html" />
+		<input type="hidden" name="footurl" value="http://english.nao.cas.cn/include_tw2015/jswmb2015/search_bottom.html" />
+		<input type="hidden" name="headwidth" value="100%" />
+		<input type="hidden" name="headheight" value="153" />
+		<input type="hidden" name="footwidth" value="100%" />
+		<input type="hidden" name="footheight" value="130" />
+		<input type="hidden" name="htmlurl" value="http://english.igg.cas.cn/" />
+		  <input type="hidden" name="option" value="ideosingle" />
+		  <input type="hidden" name="searchword" value="" /> 
+		  <input type="hidden" name="preKeyword" value="" />
+           <div class="TopSearch">
+           <input type="text" class="SearchText" name="iptSword" id="iptSword" onClick="javascript:if(this.value=='') this.value=''" value="" /> 
+		   <input name="button" type="submit" id="button" class="SearchBtn" value="" />
+           
+           </div>
+           </form>
+<script type="text/javascript">
+function escapeTrs(str){//转义trs关键字
+	var arr = new Array("\\\\","!","@","#","\\$","\%","\\^","\&","\\*","\\(","\\)","\\_","\\+","\-","\=","\\{","\\}","\\|","\\[","\\]",";","'",":","\"","\<","\>","\\?","\,","\\.","\/");
+	
+	for(var i=0;i<arr.length;i++){
+	 var re = new RegExp(arr[i],"img");
+	 str = str.replace(re, '\\' + arr[i]);
+	}
+	
+	return str;
+}
+function dealKeywords(sword, relation)
+{	
+	var sTemp = "";
+	var swordtemp = ""; 
+	var sArray;
+
+	if(sword.indexOf("*")<0&&sword.indexOf("+")<0&&sword.indexOf(")")<0&&sword.indexOf("(")<0&&sword.indexOf("\\")<0)
+	{
+		sword = escapeTrs(sword);
+		//不含trs关键字
+		sArray = sword.split(" ");//输入框空格处理,空格表示 relation 关系
+		for(var i=0; i<sArray.length;i++)
+		{	
+			sTemp = sArray[i].replace(/^\s+|\s+$/g,"");//去掉sword前后空格
+			if(sTemp!="")
+			{
+				swordtemp += "'"+ sTemp + "' "+relation+" ";/*加上''符号,处理trs带运算符的检索词报错的问题*/
+			}					
+		}
+		if(swordtemp.lastIndexOf(" "+relation+" ")!=-1)//去掉relation结尾
+		{
+			swordtemp = swordtemp.substring(0,swordtemp.length-relation.length-2);
+		} 
+	}
+	
+	else//包含trs关键字
+	{    
+		 if(sword.indexOf("\\")!=-1){
+		 	var re = new RegExp("\\\\","img");
+	 		sword = sword.replace(re, '\\\\');
+		 }
+		 swordtemp = "'"+sword+"'";
+	}
+	return swordtemp;	
+} 
+
+function search_check() {
+	var sword =document.getElementById("iptSword").value.replace(/^\s+|\s+$/g,"");
+	
+	if (sword=='' || sword=='Please enter keywords') {
+		alert('Please enter keywords!');
+		return false;
+	} else {	
+		document.searchform.searchword.value = dealKeywords(sword, "and");
+		document.searchform.preKeyword.value = encodeURI(document.getElementById("iptSword").value);//传参前进行编码
+		document.searchform.submit();
+	}
+}
+</script>
+  </div>
+</div></div>
+</div>
+<nav class="main-menu-wrapper" role="navigation">
+<div class="main-menu">
+
+<ul class="level0 mainmenu-aim">
+  <li>
+  <a href="http://english.nao.cas.cn/Home/" target="_top">Home<span class="fa fa-angle-down level0-children-arrows"></span></a>
+  </li>
+  <li>
+  <a href="http://english.nao.cas.cn/About_Us2015/" target="_top">About Us<span class="fa fa-angle-down level0-children-arrows"></span></a>
+  <div class="level1-wrapper">
+  <div class="level1">
+  <ul class="submenu-aim">
+    <li class="submenu"><a href="http://english.nao.cas.cn/About_Us2015/General_Introduction2015/" target="_top">General Introduction<span class="desktop-children topmenu-arrow fa fa-angle-right"></span></a>	
+      <ul class="submenu-aim sublevel">
+      
+      <li><a href="http://english.nao.cas.cn/About_Us2015/General_Introduction2015/Introduction2015/" target="_top">Introduction</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/About_Us2015/General_Introduction2015/History2015/" target="_top">History</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/About_Us2015/General_Introduction2015/Observatories_Distribution/" target="_top">Observatories Distribution</a></li>
+      
+      </ul>
+    </li>
+	<li><a href="http://english.nao.cas.cn/About_Us2015/Directors_Message2015/" target="_top">Director's Message</a></li>
+    <li><a href="http://english.nao.cas.cn/About_Us2015/Directors_Message2015/" target="_top">Directors</a></li>
+    <li><a href="http://english.nao.cas.cn/About_Us2015/aiao2015/" target="_top">Affiliated Institutes and Observatories</a></li>
+    <li class="submenu"><a href="http://english.nao.cas.cn/About_Us2015/Organization2015/" target="_top">Organization<span class="desktop-children topmenu-arrow fa fa-angle-right"></span></a>	
+      <ul class="submenu-aim sublevel">
+      
+      <li><a href="http://english.nao.cas.cn/About_Us2015/Organization2015/oc2015/" target="_top">Organization Chart</a></li>
+      
+      </ul>
+    </li>
+    <li class="submenu"><a href="http://english.nao.cas.cn/About_Us2015/Contact_Us2015/" target="_top">Contact Us<span class="desktop-children topmenu-arrow fa fa-angle-right"></span></a> 
+      <ul class="submenu-aim sublevel">
+      
+      <li><a href="http://english.nao.cas.cn/About_Us2015/Contact_Us2015/Direction2015/" target="_top">Direction</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/About_Us2015/Contact_Us2015/Chinese_Visa2015/" target="_top">Chinese Visa</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/About_Us2015/Contact_Us2015/Traveling_Tips2015/" target="_top">Traveling Tips</a></li>
+      
+      </ul>
+    </li>
+    <!--<li><a href="http://english.nao.cas.cn/About_Us2015/Directors_Message2015/" target="_top">backup</a></li> -->
+  </ul></div></div></li>
+  <li>
+  <a href="http://english.nao.cas.cn/Research2015/" target="_top">Research<span class="fa fa-angle-down level0-children-arrows"></span></a>
+  <div class="level1-wrapper">
+  <div class="level1">
+  <ul class="submenu-aim">
+    <li><a href="http://english.nao.cas.cn/Research2015/Research_Divisions2015/" target="_top">Research Divisions</a></li>
+    <li><a href="http://english.nao.cas.cn/Research2015/ckl2015/" target="_top">CAS Key Laboratories</a></li>
+    <li><a href="http://english.nao.cas.cn/Research2015/Stations2015/" target="_top">Satellite Observatories</a></li>
+    <li class="submenu"><a href="http://english.nao.cas.cn/Research2015/Facilities2015/" target="_top">Facilities<span class="desktop-children topmenu-arrow fa fa-angle-right"></span></a>	
+      <ul class="submenu-aim sublevel">
+      
+      <li><a href="http://english.nao.cas.cn/Research2015/Facilities2015/Telescopes2015/" target="_top">Telescopes</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/Research2015/Facilities2015/Labs2015/" target="_top">Labs</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/Research2015/Facilities2015/Virtual_Observatory/" target="_top">Virtual Observatory</a></li>
+      
+      </ul>
+    </li>
+    <li><a href="http://english.nao.cas.cn/Research2015/rp2015/" target="_top">Research Programs</a></li>
+  </ul></div></div></li>
+  <li>
+  <a href="http://english.nao.cas.cn/Scientist2015/" target="_top">Scientist<span class="fa fa-angle-down level0-children-arrows"></span></a>
+  <div class="level1-wrapper">
+  <div class="level1">
+  <ul class="submenu-aim">
+    
+      <li><a href="http://english.nao.cas.cn/Scientist2015/Scientists2015/" target="_top">Scientists</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/Scientist2015/vs2015/" target="_top">Visiting Scholars</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/Scientist2015/ge2015/" target="_top">Guest Experts</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/Scientist2015/casmembers2020/" target="_top">CAS Members</a></li>
+      
+  </ul></div></div></li>
+  <li>
+  <a href="http://english.nao.cas.cn/ic2015/" target="_top">International Cooperation<span class="fa fa-angle-down level0-children-arrows"></span></a>
+  <div class="level1-wrapper">
+  <div class="level1">
+  <ul class="submenu-aim">
+    
+      <li><a href="http://english.nao.cas.cn/ic2015/isatp2015/" target="_top">Platforms</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/ic2015/icp2015/" target="_top">Projects</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/ic2015/PIFI_Fellowship/" target="_top">PIFI Fellowship</a></li>
+      
+  </ul></div></div></li>
+  <li>
+  <a href="http://english.nao.cas.cn/ne2015/" target="_top">News&Events<span class="fa fa-angle-down level0-children-arrows"></span></a>
+  <div class="level1-wrapper">
+  <div class="level1">
+  <ul class="submenu-aim">
+    
+      <li><a href="http://english.nao.cas.cn/ne2015/cas2015/" target="_top">Colloquia and Seminar</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/ne2015/Conference2015/" target="_top">Conference</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/ne2015/rn2015/" target="_top">Research Progress</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/ne2015/News2015/" target="_top">News</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/ne2015/mr/" target="_top">Media Report</a></li>
+      
+  </ul></div></div></li>
+  <li>
+  <a href="http://english.nao.cas.cn/et2015/" target="_top">Education & Training<span class="fa fa-angle-down level0-children-arrows"></span></a>
+  </li>
+  <li>
+  <a href="http://english.nao.cas.cn/ju2015/" target="_top">Join Us<span class="fa fa-angle-down level0-children-arrows"></span></a>
+  <div class="level1-wrapper">
+  <div class="level1">
+  <ul class="submenu-aim">
+    
+      <li><a href="http://english.nao.cas.cn/ju2015/Jobs2015/" target="_top">Jobs</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/ju2015/vsa2015/" target="_top">Visiting Scholar & Adjunct</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/ju2015/pd2015/" target="_top">Post Doc</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/ju2015/is2015/" target="_top">International Students</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/ju2015/fs2015/" target="_top">Financial Supports</a></li>
+      
+  </ul></div></div></li>
+  <li>
+  <a href="http://english.nao.cas.cn/sp2015/" target="_top">Societies & Publications<span class="fa fa-angle-down level0-children-arrows"></span></a>
+  <div class="level1-wrapper">
+  <div class="level1">
+  <ul class="submenu-aim">
+    
+      <li><a href="http://english.nao.cas.cn/sp2015/RAA2015/" target="_top">RAA</a></li>
+      
+      <li><a href="http://english.nao.cas.cn/sp2015/llatestpub/" target="_top">Current Issue</a></li>
+      
+  </ul></div></div></li>
+  <li>
+  <a href="http://english.nao.cas.cn/Resources2015/" target="_top">Resources<span class="fa fa-angle-down level0-children-arrows"></span></a>
+  <div class="level1-wrapper">
+  <div class="level1">
+  <ul class="submenu-aim">
+    
+      <li><a href="http://english.nao.cas.cn/Resources2015/Gallery2015/" target="_top">Gallery</a></li>
+      
+      <li class="submenu"><a href="http://english.nao.cas.cn/Resources2015/Multimedia2015/" target="_top">Multimedia<span class="desktop-children topmenu-arrow fa fa-angle-right"></span></a> 
+      <ul class="submenu-aim sublevel">
+      
+      <li><a href="http://vod.nao.cas.cn/EnglishMultimedia/Vision400/" target="_top">Vision400, Visual Tour</a></li>
+      
+      </ul>
+    </li>
+  </ul></div></div></li>
+</ul></div></nav>
+
+<div id="content">
+  <div class="contents">
+     <div class="location"><div class="link hei">Location: <a href="../../../../" title="Home" class="CurrChnlCls">Home</a>&nbsp;>&nbsp;<a href="../../../" title="Research" class="CurrChnlCls">Research</a>&nbsp;>&nbsp;<a href="../../" title="Research Divisions" class="CurrChnlCls">Research Divisions</a>&nbsp;>&nbsp;<a href="../" title="Space Science Division" class="CurrChnlCls">Space Science Division</a></div></div>
+     <div class="module">
+     <div class="module-a">
+         <div class="lanmu">
+         <div class="lanmu_l">Research Divisions</div>
+         </div>
+         <div id="contentLeft">
+         <ul id="leftNavigation">
+           
+            <li class="clickable"><a href="../../optical/"><i class="fa fa-chevron-right leftNavIcon"></i>Optical Astronomy Division</a></li>
+            
+            <li class="clickable"><a href="../../radio/"><i class="fa fa-chevron-right leftNavIcon"></i>Radio Astronomy Division</a></li>
+            
+            <li class="clickable"><a href="../../galaxy/"><i class="fa fa-chevron-right leftNavIcon"></i>Galaxy and Cosmology Division</a></li>
+            
+            <li class="clickable"><a href="../../lunar/"><i class="fa fa-chevron-right leftNavIcon"></i>Lunar and Deep Space Exploration Division</a></li>
+            
+            <li class="clickable"><a href="../"><i class="fa fa-chevron-right leftNavIcon"></i>Space Science Division</a></li>
+            
+            <li class="clickable"><a href="../../solar/"><i class="fa fa-chevron-right leftNavIcon"></i>Solar Physics Division</a></li>
+            
+            <li class="clickable"><a href="../../applied/"><i class="fa fa-chevron-right leftNavIcon"></i>Applied Astronomy Division</a></li>
+            
+        </ul>
+        </div>    
+    </div>
+    <div class="module-c">
+      <div class="mlanmu" style="height:auto;line-height:30px;"><!--文章标题-->China Space Station Telescope science application group<!--文章标题--></div>
+      <div class="column_nr mt26 mb36 nrhei1">
+          <!--文章正文-->
+          <div class=TRS_Editor><div class="Custom_UnionStyle"><p align="justify"><span>China Space Station Telescope is the largest optical space facility of China. It will focus on a broad range of astrophysical questions including cosmology, galaxies, the Milky Way and local group, stellar physics, exoplanets and solar system. CSST has a 2-meter aperture with field of view larger than 1.1 square degree. One of the most important instruments installed on CSST is the survey camera, which is composed of 30 </span><span>9</span><span>kx9k detectors. It can take photometry for 6-7 bands and slitless spectroscopy for 3 bands covering from 255 to 1000nm simultaneously. </span></p><p align="justify">&nbsp;</p><p align="justify"><span>CSST will conduct a 10-year survey covering 17500 square degree with limiting magnitude of about 26 mag in photometry and 23 mag in slitless spectroscopy. More than 3 PB raw images are expected to be transformed back. The final reduced images will reach ~20 PB after correcting instrumental effects, subtracting the background, and flux calibrated.</span></p><p align="justify">&nbsp;</p><p align="justify"><span>The responsibility of our group is to lead the development of three software including the data processing software, which can automatically and parallelly reduce and process this large amount of data, the observation planning software, which will be used to plan the observations of CSST, and the image simulation software, which can simulate CSST optical and instrumental effects and produce mock images. All three software are developed in corporation with other groups at NAOC and many other institutes.</span></p><p align="justify">&nbsp;</p><p align="center"><span><img style="border-right-width: 0px; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px" alt="" oldsrc="W020201216533464468029.png" complete="complete" src="./W020201216533464468029.png" /></span></p><p align="center"><span>csst group member</span></p><p align="center">&nbsp;</p><p align="center"><span><img style="border-right-width: 0px; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px" alt="" oldsrc="W020201216533464682834.png" complete="complete" src="./W020201216533464682834.png" /></span></p><p align="center"><span>China Space Station Telescope (csst)</span></p></div></div>
+          <!--文章正文-->
+           <table width="96%" border="0" align="center" cellpadding="1" cellspacing="1" class="fj_table margin10" id="hidden">
+        <tr>
+          <th>Related accessories</th>
+        </tr>
+        <tr><td></td></tr>
+      </table>
+         <script type="text/javascript">
+	  	var app = '';
+		if (app != ''){
+			document.getElementById("hidden").style.display = "block";
+		}else{
+		    document.getElementById("hidden").style.display="none";
+		}
+	  </script>
+
+      <table width="96%" border="0" align="center" cellpadding="1" cellspacing="1" class="fj_table" id="hidden1">
+        <tr>
+          <th>Related documents</th>
+        </tr>
+        
+       <script type="text/javascript">
+	  	var doc = '';
+		if (doc != ''){
+			document.getElementById("hidden1").style.display = "block";
+		}else{
+		    document.getElementById("hidden1").style.display="none";
+		}
+	  </script>
+
+        </table>
+<div>
+<script language="JavaScript">									
+    createPageHTML(1, 0, "t20201216_256739", "html");	
+ </script></div>
+ 
+        </div>
+    </div>
+    </div>
+  </div>
+<div class="foot"><div class="footbox">
+   <div class="logo"><img src="http://english.nao.cas.cn/images/nao_logo1.png" alt="National Astronomical Observatories, Chinese Academy of Sciences" /></div>
+   <div class="info bai_foot">Copyright &copy; National Astronomical Observatories, Chinese Academy of Sciences<br />
+Address: 20A Datun Road, Chaoyang District, Beijing, China　code: 100012<br />
+Tel: 010-64888708　E-mail: <a href="mailto:naoc@nao.cas.cn" class="bai_foot">naoc@nao.cas.cn</a></div>
+   <div class="backtop"><a href="#" id="top_btn"><img src="http://english.nao.cas.cn/images/backtop02.png" /></a></div>
+</div></div>
+   <script>
+
+$(document).ready(function(){
+    
+    $("#leftsead a").hover(function(){
+        if($(this).prop("className")=="youhui"){
+            $(this).children("img.hides").show();
+        }else{
+            $(this).children("div.hides").show();
+            $(this).children("img.shows").hide();
+            $(this).children("div.hides").animate({marginRight:'0px'},'0'); 
+        }
+    },function(){ 
+        if($(this).prop("className")=="youhui"){
+            $(this).children("img.hides").hide();
+        }else{
+            $(this).children("div.hides").animate({marginRight:'-163px'},0,function(){$(this).hide();$(this).next("img.shows").show();});
+        }
+    });
+
+    $("#top_btn").click(function(){if(scroll=="off") return;$("html,body").animate({scrollTop: 0}, 600);});
+
+	    //右侧导航 - 二维码
+        $(".youhui").mouseover(function(){
+            $(this).children(".2wm").show();
+        })
+        $(".youhui").mouseout(function(){
+            $(this).children(".2wm").hide();
+        });
+
+
+});
+
+
+</script>
+</div>
+
+<script type="text/javascript" src="../../../../images/main.js"></script>
+<script type="text/javascript" src="../../../../images/jquery.ssd-vertical-navigation.min.js"></script>
+<script type="text/javascript" src="../../../../images/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "doc_to_md.py",
+  "conversion_type": "docx",
+  "source": {
+    "path": "压缩_一次性项目建议——巡天特展.docx",
+    "name": "压缩_一次性项目建议——巡天特展.docx",
+    "suffix": ".docx",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 563627
+  },
+  "outputs": {
+    "markdown": "压缩_一次性项目建议——巡天特展.md",
+    "asset_dir": "压缩_一次性项目建议——巡天特展_files",
+    "image_manifest": "压缩_一次性项目建议——巡天特展_files/image_manifest.json",
+    "image_count": 41
+  },
+  "markdown": {
+    "line_count": 586,
+    "char_count": 17691,
+    "heading_count": 10,
+    "table_count": 2,
+    "image_ref_count": 41,
+    "link_count": 17
+  },
+  "warnings": []
+}

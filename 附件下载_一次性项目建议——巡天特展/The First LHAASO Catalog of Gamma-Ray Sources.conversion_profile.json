@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "pdf_to_md.py",
+  "conversion_type": "pdf",
+  "source": {
+    "path": "The First LHAASO Catalog of Gamma-Ray Sources.pdf",
+    "name": "The First LHAASO Catalog of Gamma-Ray Sources.pdf",
+    "suffix": ".pdf",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 2765376
+  },
+  "outputs": {
+    "markdown": "The First LHAASO Catalog of Gamma-Ray Sources.md",
+    "asset_dir": "The First LHAASO Catalog of Gamma-Ray Sources_files",
+    "image_manifest": "The First LHAASO Catalog of Gamma-Ray Sources_files/image_manifest.json",
+    "image_count": 13
+  },
+  "markdown": {
+    "line_count": 3315,
+    "char_count": 118539,
+    "heading_count": 2,
+    "table_count": 0,
+    "image_ref_count": 13,
+    "link_count": 0
+  },
+  "warnings": []
+}
